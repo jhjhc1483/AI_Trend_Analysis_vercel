@@ -1,208 +1,152 @@
 [
   {
-    "title": "국방부장관, 육군 동원사단 드론실증부대 현장점검",
-    "link": "https://www.mnd.go.kr/mnd/167/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDUlMkZEUElNXzEyNTQyOCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
-    "category": "육군",
+    "title": "유발 하라리 〃AI 최대 위협은 ＇집단적 치매＇...인류, 세상 이해 못할 것〃",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217900",
+    "site": "AITIMES",
+    "category": "해외",
     "score": 3,
-    "reason": "국방부장관이 육군 드론 부대의 AI 기반 실증 현장을 점검함.",
+    "reason": "AI 기술 급발전으로 인한 인류의 인지 능력 저하 우려",
     "keywords": [
-      "국방부",
-      "드론 실증",
+      "유발 하라리",
+      "집단적 치매"
+    ]
+  },
+  {
+    "title": "샤오펑 〃휴머노이드 가격 전기차 수준〃...자동차 기술로 양산·수익화",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217899",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "샤오펑이 전기차 기술을 활용한 저가 휴머노이드 양산 발표",
+    "keywords": [
+      "샤오펑",
+      "휴머노이드",
+      "피지컬 AI"
+    ]
+  },
+  {
+    "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217897",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 3,
+    "reason": "스페이스X의 우주 AI 데이터센터 구축 계획에 따른 과학계 반발",
+    "keywords": [
+      "스페이스X",
+      "데이터센터"
+    ]
+  },
+  {
+    "title": "사카나 AI, 30B급 추론 모델 ＇나마즈 스몰＇ 공개...웹 검색서 120B 모델 압도",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "사카나 AI가 소형 모델로 고효율 추론 성능을 입증함",
+    "keywords": [
+      "사카나 AI",
+      "나마즈 스몰"
+    ]
+  },
+  {
+    "title": "프리즘ML, 5.9GB AI 모델 ＇본사이 2.5＇ 출시...코딩·에이전트 성능 대폭 향상",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+    "site": "AITIMES",
+    "category": "민간",
+    "score": 3,
+    "reason": "프리즘ML의 경량화된 고성능 코딩 에이전트 모델 공개",
+    "keywords": [
+      "프리즘ML",
+      "본사이 2.5"
+    ]
+  },
+  {
+    "title": "바이트댄스, AI 에이전트 강화학습 도구 ＇라미나＇ 공개...GPU 사용 시간 64% 절감",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 3,
+    "reason": "바이트댄스의 AI 에이전트 강화학습 효율화 기술 공개",
+    "keywords": [
+      "바이트댄스",
+      "라미나",
+      "AI 에이전트"
+    ]
+  },
+  {
+    "title": "오픈AI, 애플에 맞소송…〃협력업체 압박해 AI 기기 생산 방해〃",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217889",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "오픈AI와 애플 간 AI 기기 생산 방해 관련 법적 공방",
+    "keywords": [
+      "오픈AI",
+      "애플",
+      "소송"
+    ]
+  },
+  {
+    "title": "텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217890",
+    "site": "AITIMES",
+    "category": "민간",
+    "score": 3,
+    "reason": "텐센트가 AI를 활용해 신약 후보물질 설계 성공",
+    "keywords": [
+      "텐센트",
+      "신약개발",
       "AI"
     ]
   },
   {
-    "title": "연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42928",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "ETRI가 개발한 디지털 트윈 프레임워크로 통합 분석 예측 지원.",
-    "keywords": [
-      "ETRI",
-      "디지털 트윈",
-      "AI"
-    ]
-  },
-  {
-    "title": "산업부, 피지컬 AI 경쟁력 높인다…로봇 학습 데이터 국가표준 선제 제정 추진",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42920",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "산업부가 피지컬 AI 로봇 학습 데이터 국가표준 제정을 추진함.",
-    "keywords": [
-      "산업부",
-      "피지컬 AI",
-      "국가표준"
-    ]
-  },
-  {
-    "title": "정부, 국가연구데이터를 AI 시대 전략자산으로…생산부터 개방·활용까지 전주기 관리체계 구축",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42919",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "정부가 국가연구데이터를 AI 전략자산으로 관리하는 체계 구축.",
-    "keywords": [
-      "과기정통부",
-      "연구데이터",
-      "AI 전략자산"
-    ]
-  },
-  {
-    "title": "피지컬 AI ＇공존의 법제＇ 모색…“로봇 진흥 규범도 진화해야”",
-    "link": "https://www.etnews.com/20261127000329",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "피지컬 AI 확산에 따른 로봇 진흥 법제도 정비 논의 필요성.",
-    "keywords": [
-      "피지컬 AI",
-      "규제 혁신",
-      "법제"
-    ]
-  },
-  {
-    "title": "코난테크놀로지, 경남 제조AX기술센터 연다…방산·제조 AX 지원",
-    "link": "https://www.etnews.com/20261127000327",
-    "site": "ETNEWS",
-    "category": "국방",
-    "score": 4,
-    "reason": "코난테크놀로지가 경남 제조AX기술센터를 통해 방산 AI를 지원.",
-    "keywords": [
-      "코난테크놀로지",
-      "방산",
-      "제조AX"
-    ]
-  },
-  {
-    "title": "뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217875",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 5,
-    "reason": "뉴럴링크가 미 최초로 BCI 임상시험 승인을 획득해 상용화 착수.",
-    "keywords": [
-      "뉴럴링크",
-      "BCI",
-      "의료AI"
-    ]
-  },
-  {
-    "title": "앤트로픽, MCP 서버에 ＇스킬＇ 도입…에이전트에 업무 노하우 전달",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217847",
+    "title": "미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217888",
     "site": "AITIMES",
     "category": "해외",
     "score": 4,
-    "reason": "앤트로픽이 AI 에이전트에 업무 노하우를 전달하는 스킬 기능 도입.",
+    "reason": "AI 기술 고도화에 따른 디지털 인프라 보안 취약성 부각",
     "keywords": [
-      "앤트로픽",
-      "AI 에이전트",
-      "MCP"
+      "사이버보안",
+      "디지털 인프라"
     ]
   },
   {
-    "title": "스위스 정부 〃AI 에이전트 활용 사이버 공격 5건 확인…4건 침해 성공〃",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217851",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 5,
-    "reason": "스위스 정부가 AI 에이전트 기반 사이버 공격 피해 사례 공식 확인.",
-    "keywords": [
-      "사이버 공격",
-      "AI 에이전트",
-      "사이버 보안"
-    ]
-  },
-  {
-    "title": "포시에스, 전자문서에 AI 에이전트 결합…기업 지식 자산화 시장 공략",
-    "link": "https://www.etnews.com/20261127000355",
+    "title": "AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽",
+    "link": "https://www.etnews.com/20261128000032",
     "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "포시에스가 전자문서에 AI 에이전트를 결합하여 기업 자산화 지원.",
-    "keywords": [
-      "포시에스",
-      "AI 에이전트",
-      "전자문서"
-    ]
-  },
-  {
-    "title": "스페이스뱅크, 사족보행로봇·무인지상차량 활용한 통합 원격 임무 교육",
-    "link": "https://www.etnews.com/20261127000058",
-    "site": "ETNEWS",
-    "category": "육군",
+    "category": "기관",
     "score": 4,
-    "reason": "사족보행로봇과 무인차량을 활용한 군의 통합 원격 임무 교육 사례",
+    "reason": "GS가 동해에 대규모 AI 데이터센터 착공하며 인프라 구축 본격화",
     "keywords": [
-      "스페이스뱅크",
-      "사족보행로봇",
-      "무인차량"
+      "GS",
+      "데이터센터",
+      "AIDC"
     ]
   },
   {
-    "title": "어드밴텍, 로봇·피지컬 AI를 위한 통합 카메라 아키텍처 ＇UniCAM＇ 선보여",
-    "link": "https://www.etnews.com/20261127000036",
+    "title": "동의대 ＇피지컬 AI 협의체＇ 결성…로봇 학습 데이터 생산·검증 시동",
+    "link": "https://www.etnews.com/20261128000003",
     "site": "ETNEWS",
-    "category": "민간",
+    "category": "기관",
     "score": 3,
-    "reason": "로봇 및 피지컬 AI 환경을 위한 통합 카메라 기술 아키텍처",
+    "reason": "동의대 주도로 로봇용 피지컬 AI 데이터 생태계 조성",
     "keywords": [
-      "어드밴텍",
+      "동의대",
       "피지컬 AI",
-      "UniCAM"
+      "로봇 데이터"
     ]
   },
   {
-    "title": "디에스앤지, 차세대 AI 데이터센터 구축 전략 제시…글로벌 기술 협력 강화",
-    "link": "https://www.etnews.com/20261127000029",
+    "title": "문어, AI 기반 인테리어 견적서 분석 서비스 공개…계약 전 위험 요소 진단",
+    "link": "https://www.etnews.com/20261127000332",
     "site": "ETNEWS",
     "category": "민간",
     "score": 3,
-    "reason": "차세대 AI 데이터센터 구축 및 글로벌 기술 협력 강화 전략",
+    "reason": "인테리어 계약 단계의 위험 요소를 분석하는 AI 서비스 등장",
     "keywords": [
-      "디에스앤지",
-      "AI 데이터센터"
-    ]
-  },
-  {
-    "title": "엔비디아, 동남아 4개국 AI 서버 출하 중단…美 ＇中 우회 접근＇ 차단 여파",
-    "link": "https://www.etnews.com/20261127000010",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 5,
-    "reason": "미국의 대중국 AI 칩 수출 규제 및 우회 접근 차단 조치 심화",
-    "keywords": [
-      "엔비디아",
-      "수출 규제",
-      "AI 서버"
-    ]
-  },
-  {
-    "title": "제5회 K-디지털 그랜드 챔피언십 개최… 대한민국 대표 인공지능 창업 초기 기업 발굴‧육성",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188024&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "대한민국 대표 AI 창업 초기 기업 발굴 및 육성 프로그램 개최",
-    "keywords": [
-      "과기정통부",
-      "K-디지털",
-      "AI 창업"
-    ]
-  },
-  {
-    "title": "인공지능 시대 연구개발 경쟁력의 핵심, ‘국가연구데이터’ 생태계 기반 마련",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188016&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "AI 시대 연구개발 경쟁력 확보를 위한 국가 연구데이터 생태계 조성",
-    "keywords": [
-      "국가연구데이터",
-      "AI 생태계"
+      "문어",
+      "AI 분석"
     ]
   }
 ]

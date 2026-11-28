@@ -1,75 +1,48 @@
-📢26.11.28 AI 일일 동향📢
+📢26.11.29 AI 일일 동향📢
 
 📰 오늘의 기사
-[국방]
-◾ 코난테크놀로지, 경남 제조AX기술센터 연다…방산·제조 AX 지원
-https://www.etnews.com/20261127000327
-
-[육군]
-◾ 국방부장관, 육군 동원사단 드론실증부대 현장점검
-https://www.mnd.go.kr/mnd/167/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDUlMkZEUElNXzEyNTQyOCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ 스페이스뱅크, 사족보행로봇·무인지상차량 활용한 통합 원격 임무 교육
-https://www.etnews.com/20261127000058
-
 [민간]
-◾ 포시에스, 전자문서에 AI 에이전트 결합…기업 지식 자산화 시장 공략
-https://www.etnews.com/20261127000355
+◾ 프리즘ML, 5.9GB AI 모델 ＇본사이 2.5＇ 출시...코딩·에이전트 성능 대폭 향상
+https://www.aitimes.com/news/articleView.html?idxno=217893
 
-◾ 어드밴텍, 로봇·피지컬 AI를 위한 통합 카메라 아키텍처 ＇UniCAM＇ 선보여
-https://www.etnews.com/20261127000036
+◾ 텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과
+https://www.aitimes.com/news/articleView.html?idxno=217890
 
-◾ 디에스앤지, 차세대 AI 데이터센터 구축 전략 제시…글로벌 기술 협력 강화
-https://www.etnews.com/20261127000029
+◾ 문어, AI 기반 인테리어 견적서 분석 서비스 공개…계약 전 위험 요소 진단
+https://www.etnews.com/20261127000332
 
 [기관]
-◾ 연합 디지털 트윈 프레임워크 ‘페딧’ 오픈소스 공개…ETRI, 개별 디지털 트윈 연결해 통합 분석·예측
-https://www.aitimes.kr/news/articleView.html?idxno=42928
+◾ AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽
+https://www.etnews.com/20261128000032
 
-◾ 산업부, 피지컬 AI 경쟁력 높인다…로봇 학습 데이터 국가표준 선제 제정 추진
-https://www.aitimes.kr/news/articleView.html?idxno=42920
-
-◾ 정부, 국가연구데이터를 AI 시대 전략자산으로…생산부터 개방·활용까지 전주기 관리체계 구축
-https://www.aitimes.kr/news/articleView.html?idxno=42919
-
-◾ 피지컬 AI ＇공존의 법제＇ 모색…“로봇 진흥 규범도 진화해야”
-https://www.etnews.com/20261127000329
-
-◾ 제5회 K-디지털 그랜드 챔피언십 개최… 대한민국 대표 인공지능 창업 초기 기업 발굴‧육성
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188024&searchOpt=ALL&searchTxt=
-
-◾ 인공지능 시대 연구개발 경쟁력의 핵심, ‘국가연구데이터’ 생태계 기반 마련
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188016&searchOpt=ALL&searchTxt=
+◾ 동의대 ＇피지컬 AI 협의체＇ 결성…로봇 학습 데이터 생산·검증 시동
+https://www.etnews.com/20261128000003
 
 [해외]
-◾ 뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입
-https://www.aitimes.com/news/articleView.html?idxno=217875
+◾ 유발 하라리 〃AI 최대 위협은 ＇집단적 치매＇...인류, 세상 이해 못할 것〃
+https://www.aitimes.com/news/articleView.html?idxno=217900
 
-◾ 앤트로픽, MCP 서버에 ＇스킬＇ 도입…에이전트에 업무 노하우 전달
-https://www.aitimes.com/news/articleView.html?idxno=217847
+◾ 샤오펑 〃휴머노이드 가격 전기차 수준〃...자동차 기술로 양산·수익화
+https://www.aitimes.com/news/articleView.html?idxno=217899
 
-◾ 스위스 정부 〃AI 에이전트 활용 사이버 공격 5건 확인…4건 침해 성공〃
-https://www.aitimes.com/news/articleView.html?idxno=217851
+◾ 스페이스X 우주 데이터센터 100만기 승인에 과학계 반발
+https://www.aitimes.com/news/articleView.html?idxno=217897
 
-◾ 엔비디아, 동남아 4개국 AI 서버 출하 중단…美 ＇中 우회 접근＇ 차단 여파
-https://www.etnews.com/20261127000010
+◾ 사카나 AI, 30B급 추론 모델 ＇나마즈 스몰＇ 공개...웹 검색서 120B 모델 압도
+https://www.aitimes.com/news/articleView.html?idxno=217892
 
-📚 간행물
-◾ 2026 개인정보 이슈 심층 분석 보고서(VOL.7) - AI 거버넌스와 책임
-https://www.kisa.or.kr/20202/form?postSeq=493&page=1
+◾ 바이트댄스, AI 에이전트 강화학습 도구 ＇라미나＇ 공개...GPU 사용 시간 64% 절감
+https://www.aitimes.com/news/articleView.html?idxno=217894
 
-◾ [KISA Insight 2026 Vol.01] 리더들이 전망하는 2027년 사이버보안 이슈
-https://www.kisa.or.kr/20301/form?postSeq=35&page=1
+◾ 오픈AI, 애플에 맞소송…〃협력업체 압박해 AI 기기 생산 방해〃
+https://www.aitimes.com/news/articleView.html?idxno=217889
 
-◾ [AI Policy Insights 2026-7] 스마트안경과 생성형 AI는 어디까지 허용하는가
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30234&parentSeq=30234
-
-◾ [AI Policy Insights 2026-6] 미 스탠포드대 AI 경제지표 분석 및 시사점
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30230&parentSeq=30230
-
-◾ 익스트림 MIMO(Extreme-MIMO), 어디까지 진화했나? : Massive MIMO 기술 고도화 동향 및 시사점
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99959&bcIdx=30229&parentSeq=30229
+◾ 미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나
+https://www.aitimes.com/news/articleView.html?idxno=217888
 
 
-🎧오디오 듣기 https://ai-trend-analysis.vercel.app/public/bf.html
+🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
 (링크를 꾹 누른 후 '열기'를 누르면 백그라운드 재생이 가능합니다.(안드로이드 기준))
+
+
+✅위 내용은 GEMINI에 의해 작성됨.

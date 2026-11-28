@@ -44392,5 +44392,343 @@
     },
     "briefing": "- 국방부 장관이 육군 동원사단의 드론실증부대 현장을 점검하며 군의 드론 운용 및 실증 현황을 확인했습니다.\n- 스페이스뱅크가 사족보행로봇과 무인지상차량을 활용한 통합 원격 임무 교육 방안을 제시했습니다.\n- 산업통상자원부가 로봇의 피지컬 AI 경쟁력을 확보하기 위해 로봇 학습 데이터에 대한 국가 표준 제정을 추진하고 있습니다.",
     "edited_at": "2026-11-28T08:07:43+09:00"
+  },
+  "26.11.29": {
+    "ai_pick": [
+      {
+        "title": "유발 하라리 〃AI 최대 위협은 ＇집단적 치매＇...인류, 세상 이해 못할 것〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217900",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "AI 기술 급발전으로 인한 인류의 인지 능력 저하 우려",
+        "keywords": [
+          "유발 하라리",
+          "집단적 치매"
+        ]
+      },
+      {
+        "title": "샤오펑 〃휴머노이드 가격 전기차 수준〃...자동차 기술로 양산·수익화",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217899",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "샤오펑이 전기차 기술을 활용한 저가 휴머노이드 양산 발표",
+        "keywords": [
+          "샤오펑",
+          "휴머노이드",
+          "피지컬 AI"
+        ]
+      },
+      {
+        "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217897",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "스페이스X의 우주 AI 데이터센터 구축 계획에 따른 과학계 반발",
+        "keywords": [
+          "스페이스X",
+          "데이터센터"
+        ]
+      },
+      {
+        "title": "사카나 AI, 30B급 추론 모델 ＇나마즈 스몰＇ 공개...웹 검색서 120B 모델 압도",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "사카나 AI가 소형 모델로 고효율 추론 성능을 입증함",
+        "keywords": [
+          "사카나 AI",
+          "나마즈 스몰"
+        ]
+      },
+      {
+        "title": "프리즘ML, 5.9GB AI 모델 ＇본사이 2.5＇ 출시...코딩·에이전트 성능 대폭 향상",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "프리즘ML의 경량화된 고성능 코딩 에이전트 모델 공개",
+        "keywords": [
+          "프리즘ML",
+          "본사이 2.5"
+        ]
+      },
+      {
+        "title": "바이트댄스, AI 에이전트 강화학습 도구 ＇라미나＇ 공개...GPU 사용 시간 64% 절감",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "바이트댄스의 AI 에이전트 강화학습 효율화 기술 공개",
+        "keywords": [
+          "바이트댄스",
+          "라미나",
+          "AI 에이전트"
+        ]
+      },
+      {
+        "title": "오픈AI, 애플에 맞소송…〃협력업체 압박해 AI 기기 생산 방해〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217889",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "오픈AI와 애플 간 AI 기기 생산 방해 관련 법적 공방",
+        "keywords": [
+          "오픈AI",
+          "애플",
+          "소송"
+        ]
+      },
+      {
+        "title": "텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217890",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "텐센트가 AI를 활용해 신약 후보물질 설계 성공",
+        "keywords": [
+          "텐센트",
+          "신약개발",
+          "AI"
+        ]
+      },
+      {
+        "title": "미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217888",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "AI 기술 고도화에 따른 디지털 인프라 보안 취약성 부각",
+        "keywords": [
+          "사이버보안",
+          "디지털 인프라"
+        ]
+      },
+      {
+        "title": "AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽",
+        "link": "https://www.etnews.com/20261128000032",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "GS가 동해에 대규모 AI 데이터센터 착공하며 인프라 구축 본격화",
+        "keywords": [
+          "GS",
+          "데이터센터",
+          "AIDC"
+        ]
+      },
+      {
+        "title": "동의대 ＇피지컬 AI 협의체＇ 결성…로봇 학습 데이터 생산·검증 시동",
+        "link": "https://www.etnews.com/20261128000003",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "동의대 주도로 로봇용 피지컬 AI 데이터 생태계 조성",
+        "keywords": [
+          "동의대",
+          "피지컬 AI",
+          "로봇 데이터"
+        ]
+      },
+      {
+        "title": "문어, AI 기반 인테리어 견적서 분석 서비스 공개…계약 전 위험 요소 진단",
+        "link": "https://www.etnews.com/20261127000332",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "인테리어 계약 단계의 위험 요소를 분석하는 AI 서비스 등장",
+        "keywords": [
+          "문어",
+          "AI 분석"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-11-29T04:11:30+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-11-28",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 55
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 28,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 12,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "해외": [
+        {
+          "title": "유발 하라리 〃AI 최대 위협은 ＇집단적 치매＇...인류, 세상 이해 못할 것〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217900",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "AI 기술 급발전으로 인한 인류의 인지 능력 저하 우려",
+          "keywords": [
+            "유발 하라리",
+            "집단적 치매"
+          ]
+        },
+        {
+          "title": "샤오펑 〃휴머노이드 가격 전기차 수준〃...자동차 기술로 양산·수익화",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217899",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "샤오펑이 전기차 기술을 활용한 저가 휴머노이드 양산 발표",
+          "keywords": [
+            "샤오펑",
+            "휴머노이드",
+            "피지컬 AI"
+          ]
+        },
+        {
+          "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217897",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "스페이스X의 우주 AI 데이터센터 구축 계획에 따른 과학계 반발",
+          "keywords": [
+            "스페이스X",
+            "데이터센터"
+          ]
+        },
+        {
+          "title": "사카나 AI, 30B급 추론 모델 ＇나마즈 스몰＇ 공개...웹 검색서 120B 모델 압도",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "사카나 AI가 소형 모델로 고효율 추론 성능을 입증함",
+          "keywords": [
+            "사카나 AI",
+            "나마즈 스몰"
+          ]
+        },
+        {
+          "title": "바이트댄스, AI 에이전트 강화학습 도구 ＇라미나＇ 공개...GPU 사용 시간 64% 절감",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "바이트댄스의 AI 에이전트 강화학습 효율화 기술 공개",
+          "keywords": [
+            "바이트댄스",
+            "라미나",
+            "AI 에이전트"
+          ]
+        },
+        {
+          "title": "오픈AI, 애플에 맞소송…〃협력업체 압박해 AI 기기 생산 방해〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217889",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "오픈AI와 애플 간 AI 기기 생산 방해 관련 법적 공방",
+          "keywords": [
+            "오픈AI",
+            "애플",
+            "소송"
+          ]
+        },
+        {
+          "title": "미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217888",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "AI 기술 고도화에 따른 디지털 인프라 보안 취약성 부각",
+          "keywords": [
+            "사이버보안",
+            "디지털 인프라"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "프리즘ML, 5.9GB AI 모델 ＇본사이 2.5＇ 출시...코딩·에이전트 성능 대폭 향상",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "프리즘ML의 경량화된 고성능 코딩 에이전트 모델 공개",
+          "keywords": [
+            "프리즘ML",
+            "본사이 2.5"
+          ]
+        },
+        {
+          "title": "텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217890",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "텐센트가 AI를 활용해 신약 후보물질 설계 성공",
+          "keywords": [
+            "텐센트",
+            "신약개발",
+            "AI"
+          ]
+        },
+        {
+          "title": "문어, AI 기반 인테리어 견적서 분석 서비스 공개…계약 전 위험 요소 진단",
+          "link": "https://www.etnews.com/20261127000332",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "인테리어 계약 단계의 위험 요소를 분석하는 AI 서비스 등장",
+          "keywords": [
+            "문어",
+            "AI 분석"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽",
+          "link": "https://www.etnews.com/20261128000032",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "GS가 동해에 대규모 AI 데이터센터 착공하며 인프라 구축 본격화",
+          "keywords": [
+            "GS",
+            "데이터센터",
+            "AIDC"
+          ]
+        },
+        {
+          "title": "동의대 ＇피지컬 AI 협의체＇ 결성…로봇 학습 데이터 생산·검증 시동",
+          "link": "https://www.etnews.com/20261128000003",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "동의대 주도로 로봇용 피지컬 AI 데이터 생태계 조성",
+          "keywords": [
+            "동의대",
+            "피지컬 AI",
+            "로봇 데이터"
+          ]
+        }
+      ]
+    }
   }
 }
