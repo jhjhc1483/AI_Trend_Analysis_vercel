@@ -44731,5 +44731,355 @@
       ]
     },
     "briefing": "- GS건설이 동해에 1.2GW 규모의 AI 데이터센터 구축을 위한 첫 삽을 뜨며 대규모 데이터센터 프로젝트를 본격화했습니다.\n- 미국과 유럽을 겨냥한 사이버 공격이 잇따르면서 AI 시대의 핵심인 디지털 인프라 취약성에 대한 우려가 제기되었습니다.\n- 바이트댄스가 AI 에이전트의 강화학습 효율을 높여 GPU 사용 시간을 64% 절감할 수 있는 도구 '라미나'를 공개했습니다."
+  },
+  "26.11.30": {
+    "ai_pick": [
+      {
+        "title": "“AI·빅데이터 기반 맞춤형 체력관리를”",
+        "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTQ2MSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 3,
+        "reason": "AI와 빅데이터를 활용한 병사 체력관리 체계 도입을 추진함.",
+        "keywords": [
+          "AI",
+          "빅데이터",
+          "체력관리"
+        ]
+      },
+      {
+        "title": "“순직 영웅·유가족, AI 영상으로 만난다”",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 3,
+        "reason": "AI 영상 복원 기술을 통해 순직 영웅과 유가족을 연결하는 추모 사업.",
+        "keywords": [
+          "AI 영상",
+          "추모",
+          "국방"
+        ]
+      },
+      {
+        "title": "미 공군 핵심 클라우드 플랫폼 해킹",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+        "site": "kookbang",
+        "category": "해외",
+        "score": 5,
+        "reason": "미 공군 핵심 클라우드 플랫폼의 AI 기반 인프라 해킹 사건.",
+        "keywords": [
+          "미 공군",
+          "클라우드",
+          "사이버보안"
+        ]
+      },
+      {
+        "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "구글 딥마인드가 질량분석 데이터를 AI 에이전트로 해석하는 도구 공개.",
+        "keywords": [
+          "구글 딥마인드",
+          "AI 에이전트"
+        ]
+      },
+      {
+        "title": "푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42940",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "러시아가 2036 국가 AI 전략을 에이전트와 피지컬 AI 중심으로 재편.",
+        "keywords": [
+          "러시아",
+          "국가 AI 전략",
+          "에이전트"
+        ]
+      },
+      {
+        "title": "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42939",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "트럼프 정부의 초지능 기반 범정부 핵심 인프라 사이버보안 강화.",
+        "keywords": [
+          "초지능",
+          "사이버보안",
+          "미국"
+        ]
+      },
+      {
+        "title": "GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "GS가 동해에 1.2GW 규모 대형 AI 데이터센터 구축 본격 착공.",
+        "keywords": [
+          "GS",
+          "AI 데이터센터",
+          "인프라"
+        ]
+      },
+      {
+        "title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "UAE가 공무원 대상 에이전트 교육 및 국가 AI 인프라 전환 추진.",
+        "keywords": [
+          "UAE",
+          "에이전트 AI",
+          "소버린 AI"
+        ]
+      },
+      {
+        "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "오픈AI 에이전트 기술 유출 의혹과 중국 AI 진영의 고도화 추적.",
+        "keywords": [
+          "오픈AI",
+          "에이전트",
+          "중국"
+        ]
+      },
+      {
+        "title": "텐센트, AI 추론 가속 기술 ＇DFly2＇ 오픈소스로 공개...처리량 최대 81% 증가",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "텐센트가 AI 추론 속도를 높이는 가속 기술을 오픈소스로 공개함.",
+        "keywords": [
+          "텐센트",
+          "AI 추론",
+          "오픈소스"
+        ]
+      },
+      {
+        "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217906",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "유니트리가 휴머노이드 움직임을 실시간 복제하는 원격제어 기술 공개.",
+        "keywords": [
+          "유니트리",
+          "휴머노이드",
+          "원격제어"
+        ]
+      },
+      {
+        "title": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188020&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "과기정통부 주관 2026 소프트웨어 주간 개최로 국가 AI 역량 결집.",
+        "keywords": [
+          "과기정통부",
+          "소프트웨어 주간",
+          "AI 경쟁력"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-11-30T04:16:02+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-11-29",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 47
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 68,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 10
+      },
+      "selected": {
+        "articles": 12,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "“AI·빅데이터 기반 맞춤형 체력관리를”",
+          "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTQ2MSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 3,
+          "reason": "AI와 빅데이터를 활용한 병사 체력관리 체계 도입을 추진함.",
+          "keywords": [
+            "AI",
+            "빅데이터",
+            "체력관리"
+          ]
+        },
+        {
+          "title": "“순직 영웅·유가족, AI 영상으로 만난다”",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 3,
+          "reason": "AI 영상 복원 기술을 통해 순직 영웅과 유가족을 연결하는 추모 사업.",
+          "keywords": [
+            "AI 영상",
+            "추모",
+            "국방"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "미 공군 핵심 클라우드 플랫폼 해킹",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+          "site": "kookbang",
+          "category": "해외",
+          "score": 5,
+          "reason": "미 공군 핵심 클라우드 플랫폼의 AI 기반 인프라 해킹 사건.",
+          "keywords": [
+            "미 공군",
+            "클라우드",
+            "사이버보안"
+          ]
+        },
+        {
+          "title": "푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42940",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "러시아가 2036 국가 AI 전략을 에이전트와 피지컬 AI 중심으로 재편.",
+          "keywords": [
+            "러시아",
+            "국가 AI 전략",
+            "에이전트"
+          ]
+        },
+        {
+          "title": "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42939",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "트럼프 정부의 초지능 기반 범정부 핵심 인프라 사이버보안 강화.",
+          "keywords": [
+            "초지능",
+            "사이버보안",
+            "미국"
+          ]
+        },
+        {
+          "title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "UAE가 공무원 대상 에이전트 교육 및 국가 AI 인프라 전환 추진.",
+          "keywords": [
+            "UAE",
+            "에이전트 AI",
+            "소버린 AI"
+          ]
+        },
+        {
+          "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "오픈AI 에이전트 기술 유출 의혹과 중국 AI 진영의 고도화 추적.",
+          "keywords": [
+            "오픈AI",
+            "에이전트",
+            "중국"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "구글 딥마인드가 질량분석 데이터를 AI 에이전트로 해석하는 도구 공개.",
+          "keywords": [
+            "구글 딥마인드",
+            "AI 에이전트"
+          ]
+        },
+        {
+          "title": "텐센트, AI 추론 가속 기술 ＇DFly2＇ 오픈소스로 공개...처리량 최대 81% 증가",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "텐센트가 AI 추론 속도를 높이는 가속 기술을 오픈소스로 공개함.",
+          "keywords": [
+            "텐센트",
+            "AI 추론",
+            "오픈소스"
+          ]
+        },
+        {
+          "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217906",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "유니트리가 휴머노이드 움직임을 실시간 복제하는 원격제어 기술 공개.",
+          "keywords": [
+            "유니트리",
+            "휴머노이드",
+            "원격제어"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "GS가 동해에 1.2GW 규모 대형 AI 데이터센터 구축 본격 착공.",
+          "keywords": [
+            "GS",
+            "AI 데이터센터",
+            "인프라"
+          ]
+        },
+        {
+          "title": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188020&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "과기정통부 주관 2026 소프트웨어 주간 개최로 국가 AI 역량 결집.",
+          "keywords": [
+            "과기정통부",
+            "소프트웨어 주간",
+            "AI 경쟁력"
+          ]
+        }
+      ]
+    }
   }
 }

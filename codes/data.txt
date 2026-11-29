@@ -1,44 +1,45 @@
-📢26.11.29 AI 일일 동향📢
+📢26.11.30 AI 일일 동향📢
 
 📰 오늘의 기사
+[국방]
+◾ “AI·빅데이터 기반 맞춤형 체력관리를”
+https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTQ2MSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+◾ “순직 영웅·유가족, AI 영상으로 만난다”
+https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293
+
 [민간]
-◾ 프리즘ML, 5.9GB AI 모델 ＇본사이 2.5＇ 출시...코딩·에이전트 성능 대폭 향상
-https://www.aitimes.com/news/articleView.html?idxno=217893
+◾ 구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개
+https://www.aitimes.kr/news/articleView.html?idxno=42941
 
-◾ 텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과
-https://www.aitimes.com/news/articleView.html?idxno=217890
+◾ 텐센트, AI 추론 가속 기술 ＇DFly2＇ 오픈소스로 공개...처리량 최대 81% 증가
+https://www.aitimes.com/news/articleView.html?idxno=217904
 
-◾ 문어, AI 기반 인테리어 견적서 분석 서비스 공개…계약 전 위험 요소 진단
-https://www.etnews.com/20261127000332
+◾ 유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개
+https://www.aitimes.com/news/articleView.html?idxno=217906
 
 [기관]
-◾ AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽
-https://www.etnews.com/20261128000032
+◾ GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막
+https://www.aitimes.kr/news/articleView.html?idxno=42936
 
-◾ 동의대 ＇피지컬 AI 협의체＇ 결성…로봇 학습 데이터 생산·검증 시동
-https://www.etnews.com/20261128000003
+◾ 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188020&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 유발 하라리 〃AI 최대 위협은 ＇집단적 치매＇...인류, 세상 이해 못할 것〃
-https://www.aitimes.com/news/articleView.html?idxno=217900
+◾ 미 공군 핵심 클라우드 플랫폼 해킹
+https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293
 
-◾ 샤오펑 〃휴머노이드 가격 전기차 수준〃...자동차 기술로 양산·수익화
-https://www.aitimes.com/news/articleView.html?idxno=217899
+◾ 푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편
+https://www.aitimes.kr/news/articleView.html?idxno=42940
 
-◾ 스페이스X 우주 데이터센터 100만기 승인에 과학계 반발
-https://www.aitimes.com/news/articleView.html?idxno=217897
+◾ 트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원
+https://www.aitimes.kr/news/articleView.html?idxno=42939
 
-◾ 사카나 AI, 30B급 추론 모델 ＇나마즈 스몰＇ 공개...웹 검색서 120B 모델 압도
-https://www.aitimes.com/news/articleView.html?idxno=217892
+◾ 아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축
+https://www.aitimes.kr/news/articleView.html?idxno=42935
 
-◾ 바이트댄스, AI 에이전트 강화학습 도구 ＇라미나＇ 공개...GPU 사용 시간 64% 절감
-https://www.aitimes.com/news/articleView.html?idxno=217894
-
-◾ 오픈AI, 애플에 맞소송…〃협력업체 압박해 AI 기기 생산 방해〃
-https://www.aitimes.com/news/articleView.html?idxno=217889
-
-◾ 미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나
-https://www.aitimes.com/news/articleView.html?idxno=217888
+◾ 오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
+https://www.aitimes.com/news/articleView.html?idxno=217911
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
