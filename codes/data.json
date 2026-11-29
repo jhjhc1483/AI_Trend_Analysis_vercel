@@ -44740,46 +44740,19 @@
         "site": "MND",
         "category": "국방",
         "score": 3,
-        "reason": "AI와 빅데이터를 활용한 병사 체력관리 체계 도입을 추진함.",
+        "reason": "국방부가 AI와 빅데이터를 활용한 장병 체력 관리 도입을 검토함",
         "keywords": [
-          "AI",
-          "빅데이터",
-          "체력관리"
-        ]
-      },
-      {
-        "title": "“순직 영웅·유가족, AI 영상으로 만난다”",
-        "link": "https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
-        "site": "kookbang",
-        "category": "국방",
-        "score": 3,
-        "reason": "AI 영상 복원 기술을 통해 순직 영웅과 유가족을 연결하는 추모 사업.",
-        "keywords": [
-          "AI 영상",
-          "추모",
-          "국방"
-        ]
-      },
-      {
-        "title": "미 공군 핵심 클라우드 플랫폼 해킹",
-        "link": "https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
-        "site": "kookbang",
-        "category": "해외",
-        "score": 5,
-        "reason": "미 공군 핵심 클라우드 플랫폼의 AI 기반 인프라 해킹 사건.",
-        "keywords": [
-          "미 공군",
-          "클라우드",
-          "사이버보안"
+          "국방부",
+          "AI 체력관리"
         ]
       },
       {
         "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
         "link": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
         "site": "AINEWS",
-        "category": "민간",
-        "score": 4,
-        "reason": "구글 딥마인드가 질량분석 데이터를 AI 에이전트로 해석하는 도구 공개.",
+        "category": "해외",
+        "score": 3,
+        "reason": "구글 딥마인드가 질량분석 연구에 특화된 AI 에이전트 도구 공개",
         "keywords": [
           "구글 딥마인드",
           "AI 에이전트"
@@ -44790,12 +44763,12 @@
         "link": "https://www.aitimes.kr/news/articleView.html?idxno=42940",
         "site": "AINEWS",
         "category": "해외",
-        "score": 5,
-        "reason": "러시아가 2036 국가 AI 전략을 에이전트와 피지컬 AI 중심으로 재편.",
+        "score": 4,
+        "reason": "러시아가 국가 AI 전략을 2036년까지 피지컬 AI 중심으로 대폭 개편",
         "keywords": [
           "러시아",
-          "국가 AI 전략",
-          "에이전트"
+          "AI 전략",
+          "피지컬 AI"
         ]
       },
       {
@@ -44804,11 +44777,11 @@
         "site": "AINEWS",
         "category": "해외",
         "score": 4,
-        "reason": "트럼프 정부의 초지능 기반 범정부 핵심 인프라 사이버보안 강화.",
+        "reason": "트럼프 정부가 초지능 기반의 범정부 사이버보안 체계 구축 추진",
         "keywords": [
-          "초지능",
+          "트럼프",
           "사이버보안",
-          "미국"
+          "초지능"
         ]
       },
       {
@@ -44816,12 +44789,11 @@
         "link": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
         "site": "AINEWS",
         "category": "기관",
-        "score": 4,
-        "reason": "GS가 동해에 1.2GW 규모 대형 AI 데이터센터 구축 본격 착공.",
+        "score": 5,
+        "reason": "GS가 동해에 국내 최대 규모의 1.2GW AI 데이터센터 착공",
         "keywords": [
           "GS",
-          "AI 데이터센터",
-          "인프라"
+          "AI 데이터센터"
         ]
       },
       {
@@ -44830,50 +44802,160 @@
         "site": "AINEWS",
         "category": "해외",
         "score": 4,
-        "reason": "UAE가 공무원 대상 에이전트 교육 및 국가 AI 인프라 전환 추진.",
+        "reason": "UAE가 정부 업무의 절반을 에이전틱 AI로 전환하는 국가 프로젝트 가동",
         "keywords": [
           "UAE",
-          "에이전트 AI",
-          "소버린 AI"
+          "에이전틱 AI"
         ]
       },
       {
-        "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
-        "link": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+        "title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "K-AI 얼라이언스가 회원사 100개 및 기업가치 100조 생태계 구축 추진",
+        "keywords": [
+          "K-AI 얼라이언스",
+          "SK",
+          "AI 생태계"
+        ]
+      },
+      {
+        "title": "＇AI 천재＇ 아셴브레너의 새 예측...〃엔비디아 쇠퇴하고 앤트로픽 급성장〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217910",
         "site": "AITIMES",
         "category": "해외",
         "score": 3,
-        "reason": "오픈AI 에이전트 기술 유출 의혹과 중국 AI 진영의 고도화 추적.",
+        "reason": "AI 전문가 아셴브레너가 엔비디아의 정체와 앤트로픽의 성장을 전망",
         "keywords": [
-          "오픈AI",
-          "에이전트",
-          "중국"
+          "아셴브레너",
+          "엔비디아",
+          "앤트로픽"
         ]
       },
       {
-        "title": "텐센트, AI 추론 가속 기술 ＇DFly2＇ 오픈소스로 공개...처리량 최대 81% 증가",
-        "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
-        "site": "AITIMES",
-        "category": "민간",
+        "title": "도로공사, AI로 고속도로 관리 생산성 높인다…연 141억 절감 기대",
+        "link": "https://www.etnews.com/20261129000004",
+        "site": "ETNEWS",
+        "category": "기관",
         "score": 3,
-        "reason": "텐센트가 AI 추론 속도를 높이는 가속 기술을 오픈소스로 공개함.",
+        "reason": "도로공사가 AI를 도입하여 고속도로 관리 생산성 향상 추진",
         "keywords": [
-          "텐센트",
-          "AI 추론",
-          "오픈소스"
+          "한국도로공사",
+          "AI 도입"
         ]
       },
       {
-        "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
-        "link": "https://www.aitimes.com/news/articleView.html?idxno=217906",
-        "site": "AITIMES",
+        "title": "네이블, 폐쇄망 AI ＇NEOKA＇ 고도화… 기업용 AI 에이전트 시장 공략",
+        "link": "https://www.etnews.com/20261128000027",
+        "site": "ETNEWS",
         "category": "민간",
         "score": 3,
-        "reason": "유니트리가 휴머노이드 움직임을 실시간 복제하는 원격제어 기술 공개.",
+        "reason": "네이블이 기업용 폐쇄망 AI 에이전트 'NEOKA' 고도화 발표",
         "keywords": [
-          "유니트리",
-          "휴머노이드",
-          "원격제어"
+          "네이블",
+          "NEOKA",
+          "AI 에이전트"
+        ]
+      },
+      {
+        "title": "SK, ＇K-AI 얼라이언스＇ 100개 회원사·100조원 생태계로 확장한다",
+        "link": "https://www.etnews.com/20261129000065",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "SK가 K-AI 얼라이언스를 100조 규모의 AI 생태계로 확장",
+        "keywords": [
+          "SK",
+          "K-AI 얼라이언스"
+        ]
+      },
+      {
+        "title": "클로봇, MIT와 117억원 규모 제조 AI 기술 개발 착수",
+        "link": "https://www.etnews.com/20261129000044",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "클로봇이 MIT와 함께 제조 AI 기술 공동 개발 착수",
+        "keywords": [
+          "클로봇",
+          "MIT",
+          "제조 AI"
+        ]
+      },
+      {
+        "title": "내년 농림식품 R&D 1조원 투입…피지컬 AI·첨단바이오 집중 투자",
+        "link": "https://www.etnews.com/20261129000040",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "정부가 내년 농림식품 R&D에 1조원을 투입하며 피지컬 AI 집중 투자",
+        "keywords": [
+          "농림식품부",
+          "피지컬 AI"
+        ]
+      },
+      {
+        "title": "전주, 도심융합특구 타고 피지컬AI 허브로 도약…AI 산업생태계 완성 나선다",
+        "link": "https://www.etnews.com/20261126000122",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "전주시의 피지컬 AI 허브 육성 전략 발표",
+        "keywords": [
+          "전주",
+          "피지컬 AI"
+        ]
+      },
+      {
+        "title": "NH농협은행, 2027년 ＇에이전틱 AI 뱅크＇ 도약…5대 핵심 전략 가동",
+        "link": "https://www.etnews.com/20261129000013",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "NH농협은행의 에이전틱 AI 도입 전략 발표",
+        "keywords": [
+          "NH농협은행",
+          "에이전틱 AI"
+        ]
+      },
+      {
+        "title": "대만, ＇탈원전 폐기＇ 국민투표 가결…반도체·AI 시대 원전 부활 청신호",
+        "link": "https://www.etnews.com/20261129000011",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 3,
+        "reason": "대만의 원전 부활이 반도체와 AI 산업에 미치는 영향",
+        "keywords": [
+          "대만",
+          "AI",
+          "원전"
+        ]
+      },
+      {
+        "title": "“순직 영웅·유가족, AI 영상으로 만난다”",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+        "site": "kookbang",
+        "category": "육군",
+        "score": 3,
+        "reason": "순직 영웅 기림을 위한 AI 영상 복원 기술 활용",
+        "keywords": [
+          "AI 영상",
+          "순직 영웅"
+        ]
+      },
+      {
+        "title": "미 공군 핵심 클라우드 플랫폼 해킹",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+        "site": "kookbang",
+        "category": "해외",
+        "score": 5,
+        "reason": "미 공군 클라우드 플랫폼 해킹으로 인한 보안 경각심 고조",
+        "keywords": [
+          "미 공군",
+          "클라우드",
+          "해킹"
         ]
       },
       {
@@ -44882,17 +44964,16 @@
         "site": "MSIT",
         "category": "기관",
         "score": 4,
-        "reason": "과기정통부 주관 2026 소프트웨어 주간 개최로 국가 AI 역량 결집.",
+        "reason": "인공지능 경쟁력 확보를 위한 2026 소프트웨어 주간 개최",
         "keywords": [
           "과기정통부",
-          "소프트웨어 주간",
-          "AI 경쟁력"
+          "소프트웨어 주간"
         ]
       }
     ],
     "ai_meta": {
-      "generated_at": "2026-11-30T04:16:02+09:00",
-      "trigger": "auto",
+      "generated_at": "2026-11-30T06:42:23+09:00",
+      "trigger": "manual",
       "model": "gemini-3.1-flash-lite",
       "target_date": "2026-11-29",
       "article_prompt": {
@@ -44904,7 +44985,7 @@
       },
       "publication_prompt": {},
       "candidates": {
-        "articles": 68,
+        "articles": 115,
         "publications": 0
       },
       "skipped": {
@@ -44912,7 +44993,7 @@
         "duplicate": 10
       },
       "selected": {
-        "articles": 12,
+        "articles": 19,
         "publications": 0
       }
     },
@@ -44924,39 +45005,24 @@
           "site": "MND",
           "category": "국방",
           "score": 3,
-          "reason": "AI와 빅데이터를 활용한 병사 체력관리 체계 도입을 추진함.",
+          "reason": "국방부가 AI와 빅데이터를 활용한 장병 체력 관리 도입을 검토함",
           "keywords": [
-            "AI",
-            "빅데이터",
-            "체력관리"
-          ]
-        },
-        {
-          "title": "“순직 영웅·유가족, AI 영상으로 만난다”",
-          "link": "https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
-          "site": "kookbang",
-          "category": "국방",
-          "score": 3,
-          "reason": "AI 영상 복원 기술을 통해 순직 영웅과 유가족을 연결하는 추모 사업.",
-          "keywords": [
-            "AI 영상",
-            "추모",
-            "국방"
+            "국방부",
+            "AI 체력관리"
           ]
         }
       ],
       "해외": [
         {
-          "title": "미 공군 핵심 클라우드 플랫폼 해킹",
-          "link": "https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
-          "site": "kookbang",
+          "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
+          "site": "AINEWS",
           "category": "해외",
-          "score": 5,
-          "reason": "미 공군 핵심 클라우드 플랫폼의 AI 기반 인프라 해킹 사건.",
+          "score": 3,
+          "reason": "구글 딥마인드가 질량분석 연구에 특화된 AI 에이전트 도구 공개",
           "keywords": [
-            "미 공군",
-            "클라우드",
-            "사이버보안"
+            "구글 딥마인드",
+            "AI 에이전트"
           ]
         },
         {
@@ -44964,12 +45030,12 @@
           "link": "https://www.aitimes.kr/news/articleView.html?idxno=42940",
           "site": "AINEWS",
           "category": "해외",
-          "score": 5,
-          "reason": "러시아가 2036 국가 AI 전략을 에이전트와 피지컬 AI 중심으로 재편.",
+          "score": 4,
+          "reason": "러시아가 국가 AI 전략을 2036년까지 피지컬 AI 중심으로 대폭 개편",
           "keywords": [
             "러시아",
-            "국가 AI 전략",
-            "에이전트"
+            "AI 전략",
+            "피지컬 AI"
           ]
         },
         {
@@ -44978,11 +45044,11 @@
           "site": "AINEWS",
           "category": "해외",
           "score": 4,
-          "reason": "트럼프 정부의 초지능 기반 범정부 핵심 인프라 사이버보안 강화.",
+          "reason": "트럼프 정부가 초지능 기반의 범정부 사이버보안 체계 구축 추진",
           "keywords": [
-            "초지능",
+            "트럼프",
             "사이버보안",
-            "미국"
+            "초지능"
           ]
         },
         {
@@ -44991,64 +45057,49 @@
           "site": "AINEWS",
           "category": "해외",
           "score": 4,
-          "reason": "UAE가 공무원 대상 에이전트 교육 및 국가 AI 인프라 전환 추진.",
+          "reason": "UAE가 정부 업무의 절반을 에이전틱 AI로 전환하는 국가 프로젝트 가동",
           "keywords": [
             "UAE",
-            "에이전트 AI",
-            "소버린 AI"
+            "에이전틱 AI"
           ]
         },
         {
-          "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+          "title": "＇AI 천재＇ 아셴브레너의 새 예측...〃엔비디아 쇠퇴하고 앤트로픽 급성장〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217910",
           "site": "AITIMES",
           "category": "해외",
           "score": 3,
-          "reason": "오픈AI 에이전트 기술 유출 의혹과 중국 AI 진영의 고도화 추적.",
+          "reason": "AI 전문가 아셴브레너가 엔비디아의 정체와 앤트로픽의 성장을 전망",
           "keywords": [
-            "오픈AI",
-            "에이전트",
-            "중국"
-          ]
-        }
-      ],
-      "민간": [
-        {
-          "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
-          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
-          "site": "AINEWS",
-          "category": "민간",
-          "score": 4,
-          "reason": "구글 딥마인드가 질량분석 데이터를 AI 에이전트로 해석하는 도구 공개.",
-          "keywords": [
-            "구글 딥마인드",
-            "AI 에이전트"
+            "아셴브레너",
+            "엔비디아",
+            "앤트로픽"
           ]
         },
         {
-          "title": "텐센트, AI 추론 가속 기술 ＇DFly2＇ 오픈소스로 공개...처리량 최대 81% 증가",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
-          "site": "AITIMES",
-          "category": "민간",
+          "title": "대만, ＇탈원전 폐기＇ 국민투표 가결…반도체·AI 시대 원전 부활 청신호",
+          "link": "https://www.etnews.com/20261129000011",
+          "site": "ETNEWS",
+          "category": "해외",
           "score": 3,
-          "reason": "텐센트가 AI 추론 속도를 높이는 가속 기술을 오픈소스로 공개함.",
+          "reason": "대만의 원전 부활이 반도체와 AI 산업에 미치는 영향",
           "keywords": [
-            "텐센트",
-            "AI 추론",
-            "오픈소스"
+            "대만",
+            "AI",
+            "원전"
           ]
         },
         {
-          "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217906",
-          "site": "AITIMES",
-          "category": "민간",
-          "score": 3,
-          "reason": "유니트리가 휴머노이드 움직임을 실시간 복제하는 원격제어 기술 공개.",
+          "title": "미 공군 핵심 클라우드 플랫폼 해킹",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+          "site": "kookbang",
+          "category": "해외",
+          "score": 5,
+          "reason": "미 공군 클라우드 플랫폼 해킹으로 인한 보안 경각심 고조",
           "keywords": [
-            "유니트리",
-            "휴머노이드",
-            "원격제어"
+            "미 공군",
+            "클라우드",
+            "해킹"
           ]
         }
       ],
@@ -45058,12 +45109,72 @@
           "link": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
           "site": "AINEWS",
           "category": "기관",
-          "score": 4,
-          "reason": "GS가 동해에 1.2GW 규모 대형 AI 데이터센터 구축 본격 착공.",
+          "score": 5,
+          "reason": "GS가 동해에 국내 최대 규모의 1.2GW AI 데이터센터 착공",
           "keywords": [
             "GS",
-            "AI 데이터센터",
-            "인프라"
+            "AI 데이터센터"
+          ]
+        },
+        {
+          "title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "K-AI 얼라이언스가 회원사 100개 및 기업가치 100조 생태계 구축 추진",
+          "keywords": [
+            "K-AI 얼라이언스",
+            "SK",
+            "AI 생태계"
+          ]
+        },
+        {
+          "title": "도로공사, AI로 고속도로 관리 생산성 높인다…연 141억 절감 기대",
+          "link": "https://www.etnews.com/20261129000004",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "도로공사가 AI를 도입하여 고속도로 관리 생산성 향상 추진",
+          "keywords": [
+            "한국도로공사",
+            "AI 도입"
+          ]
+        },
+        {
+          "title": "SK, ＇K-AI 얼라이언스＇ 100개 회원사·100조원 생태계로 확장한다",
+          "link": "https://www.etnews.com/20261129000065",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "SK가 K-AI 얼라이언스를 100조 규모의 AI 생태계로 확장",
+          "keywords": [
+            "SK",
+            "K-AI 얼라이언스"
+          ]
+        },
+        {
+          "title": "내년 농림식품 R&D 1조원 투입…피지컬 AI·첨단바이오 집중 투자",
+          "link": "https://www.etnews.com/20261129000040",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "정부가 내년 농림식품 R&D에 1조원을 투입하며 피지컬 AI 집중 투자",
+          "keywords": [
+            "농림식품부",
+            "피지컬 AI"
+          ]
+        },
+        {
+          "title": "전주, 도심융합특구 타고 피지컬AI 허브로 도약…AI 산업생태계 완성 나선다",
+          "link": "https://www.etnews.com/20261126000122",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "전주시의 피지컬 AI 허브 육성 전략 발표",
+          "keywords": [
+            "전주",
+            "피지컬 AI"
           ]
         },
         {
@@ -45072,11 +45183,64 @@
           "site": "MSIT",
           "category": "기관",
           "score": 4,
-          "reason": "과기정통부 주관 2026 소프트웨어 주간 개최로 국가 AI 역량 결집.",
+          "reason": "인공지능 경쟁력 확보를 위한 2026 소프트웨어 주간 개최",
           "keywords": [
             "과기정통부",
-            "소프트웨어 주간",
-            "AI 경쟁력"
+            "소프트웨어 주간"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "네이블, 폐쇄망 AI ＇NEOKA＇ 고도화… 기업용 AI 에이전트 시장 공략",
+          "link": "https://www.etnews.com/20261128000027",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "네이블이 기업용 폐쇄망 AI 에이전트 'NEOKA' 고도화 발표",
+          "keywords": [
+            "네이블",
+            "NEOKA",
+            "AI 에이전트"
+          ]
+        },
+        {
+          "title": "클로봇, MIT와 117억원 규모 제조 AI 기술 개발 착수",
+          "link": "https://www.etnews.com/20261129000044",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "클로봇이 MIT와 함께 제조 AI 기술 공동 개발 착수",
+          "keywords": [
+            "클로봇",
+            "MIT",
+            "제조 AI"
+          ]
+        },
+        {
+          "title": "NH농협은행, 2027년 ＇에이전틱 AI 뱅크＇ 도약…5대 핵심 전략 가동",
+          "link": "https://www.etnews.com/20261129000013",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "NH농협은행의 에이전틱 AI 도입 전략 발표",
+          "keywords": [
+            "NH농협은행",
+            "에이전틱 AI"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "“순직 영웅·유가족, AI 영상으로 만난다”",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293",
+          "site": "kookbang",
+          "category": "육군",
+          "score": 3,
+          "reason": "순직 영웅 기림을 위한 AI 영상 복원 기술 활용",
+          "keywords": [
+            "AI 영상",
+            "순직 영웅"
           ]
         }
       ]
