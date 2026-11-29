@@ -1570,12 +1570,11 @@
     },
     "etnews.py": {
       "name": "전자신문",
-      "status": "FAILED",
-      "fetched": 0,
-      "new": 0,
-      "total": 0,
-      "attempts": 1,
-      "error": "타임아웃 초과 (300초)"
+      "status": "SUCCESS",
+      "fetched": 100,
+      "new": 52,
+      "total": 16711,
+      "attempts": 2
     },
     "AInews.py": {
       "name": "인공지능신문",

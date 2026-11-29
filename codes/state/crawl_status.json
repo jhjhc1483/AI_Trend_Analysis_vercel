@@ -38,10 +38,10 @@
     },
     "etnews.py": {
       "name": "전자신문",
-      "status": "FAILED",
-      "new_count": 0,
-      "fetched_count": 0,
-      "elapsed": 300.01
+      "status": "SUCCESS",
+      "new_count": 52,
+      "fetched_count": 100,
+      "elapsed": 95.75
     },
     "AInews.py": {
       "name": "인공지능신문",
@@ -296,9 +296,9 @@
       {
         "date": "26.11.30",
         "name": "전자신문",
-        "status": "FAILED",
-        "fetched": 0,
-        "new": 0
+        "status": "SUCCESS",
+        "fetched": 100,
+        "new": 52
       }
     ],
     "aitimes.py": [
@@ -1604,5 +1604,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-30T04:15:35+09:00"
+  "updated_at": "2026-11-30T06:40:15+09:00"
 }
