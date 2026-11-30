@@ -45246,5 +45246,697 @@
       ]
     },
     "briefing": "- 육군이 순직 영웅과 유가족을 AI 영상으로 구현해 추모하는 사업을 추진합니다.\n- 국방 분야에서 AI와 빅데이터 기술을 활용해 장병의 맞춤형 체력관리를 지원해야 한다는 목소리가 나옵니다.\n- 미 공군이 운용하는 핵심 클라우드 플랫폼에서 해킹 사고가 발생해 보안 대책 강화의 중요성이 제기되었습니다."
+  },
+  "26.12.01": {
+    "ai_pick": [
+      {
+        "title": "미래전 승패, 인간과 로봇의 ‘협업 전투력’에",
+        "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTUwMyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "미래 전장에서 로봇과 인간의 협업 전투력이 승패를 좌우함을 강조",
+        "keywords": [
+          "로봇",
+          "협업",
+          "전투력"
+        ]
+      },
+      {
+        "title": "육군5사단 표범여단, 드론경연 종합 우승",
+        "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTUxMyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "육군",
+        "score": 3,
+        "reason": "육군 5사단이 드론 경연에서 우승하며 드론 운용 역량을 입증함",
+        "keywords": [
+          "육군",
+          "드론",
+          "드론경연"
+        ]
+      },
+      {
+        "title": "해군해양정보단, 데이터 융합·분석 능력 높인다",
+        "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTUyNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "해군 해양정보단이 데이터 융합 및 AI 기반 분석 능력 강화에 나섬",
+        "keywords": [
+          "해군",
+          "데이터 융합",
+          "데이터 분석"
+        ]
+      },
+      {
+        "title": "해군특수전전단, ‘장병 속으로’ AI 강연",
+        "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTUyNCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 3,
+        "reason": "해군 특수전전단에서 장병 대상 AI 전문 강연을 통해 인식 확산",
+        "keywords": [
+          "해군",
+          "특수전전단",
+          "AI 강연"
+        ]
+      },
+      {
+        "title": "네이버클라우드, 해군 해양정보에 AI 접목…작전 의사결정부터 조난자 수색구조까지",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42945",
+        "site": "AINEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "네이버클라우드가 해군 정보체계에 AI를 접목해 작전 효율 향상",
+        "keywords": [
+          "네이버클라우드",
+          "해군",
+          "AX"
+        ]
+      },
+      {
+        "title": "네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217937",
+        "site": "AITIMES",
+        "category": "국방",
+        "score": 4,
+        "reason": "네이버-해군-한남대 간 해군 인공지능 전환(AX) 추진 제휴",
+        "keywords": [
+          "네이버",
+          "해군",
+          "AX"
+        ]
+      },
+      {
+        "title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42960",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "美 FFR의 피지컬 AI '옴니마인드'가 글로벌 벤치마크 1위 기록",
+        "keywords": [
+          "피지컬 AI",
+          "옴니마인드",
+          "벤치마크"
+        ]
+      },
+      {
+        "title": "록히드마틴, 우주에서 로봇이 직접 용접한다…달 기지·우주 구조물 건설 및 수리 기술 실증",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42953",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "록히드마틴이 우주 로봇 용접 기술을 실증하며 우주 국방 기술 선도",
+        "keywords": [
+          "록히드마틴",
+          "우주 로봇",
+          "용접"
+        ]
+      },
+      {
+        "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "중국 딥시크가 자체 AI 모델에 대한 독립기관 외부 검증 공개",
+        "keywords": [
+          "딥시크",
+          "AI 안전성",
+          "외부 검증"
+        ]
+      },
+      {
+        "title": "젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217930",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "젠슨 황 엔비디아 CEO가 미 의회에 출석하여 중국 AI 칩 유출 건 증언",
+        "keywords": [
+          "엔비디아",
+          "젠슨 황",
+          "수출 통제"
+        ]
+      },
+      {
+        "title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42956",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "부울경 대학·기관들이 산업 AI 대전환을 위한 초광역 플랫폼 구축",
+        "keywords": [
+          "부울경",
+          "산업 AI",
+          "협력 플랫폼"
+        ]
+      },
+      {
+        "title": "('26. 11. 30.) 국가AI전략위, 충북서  ‘제조 AX·첨단 연구인프라’ 정책현장 방문",
+        "link": "https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1170",
+        "site": "AIKOREA",
+        "category": "기관",
+        "score": 4,
+        "reason": "국가AI전략위가 충북에서 제조 AX 및 연구 인프라 정책 현장 점검",
+        "keywords": [
+          "국가AI전략위",
+          "제조 AX",
+          "인프라"
+        ]
+      },
+      {
+        "title": "개인정보위, 의결서 초안 작성·민원 답변 돕는 AI 개발",
+        "link": "https://www.etnews.com/20261130000494",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "개인정보보호위원회가 의결서 작성 및 민원 대응을 돕는 AI 개발",
+        "keywords": [
+          "개인정보위",
+          "AI 개발",
+          "공공 AI"
+        ]
+      },
+      {
+        "title": "‘바이브 코딩’ 한계 넘어 에이전틱 엔지니어링으로…베이직인터내셔널, 기업 SI 전 주기 AI 자동화",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42947",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "베이직인터내셔널이 기업 SI 전 주기에 AI 자동화 적용",
+        "keywords": [
+          "AI 자동화",
+          "SI",
+          "에이전틱 엔지니어링"
+        ]
+      },
+      {
+        "title": "‘저장만 하던 SSD의 반란’…KAIST, AI 연산까지 맡겨 온디바이스 AI 추론 속도 4.06배 높였다",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=42943",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "KAIST가 SSD 내 AI 연산을 수행하여 추론 속도를 4배 이상 향상",
+        "keywords": [
+          "KAIST",
+          "온디바이스 AI",
+          "SSD"
+        ]
+      },
+      {
+        "title": "네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목",
+        "link": "https://www.etnews.com/20261130000201",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "해군 해양정보 업무에 네이버클라우드 AI 기술을 접목하여 정보분석 역량 강화",
+        "keywords": [
+          "네이버클라우드",
+          "해군",
+          "해양정보 AI"
+        ]
+      },
+      {
+        "title": "엔코아, 국방정보본부 AI 민간자문기업 위촉...국방 데이터 표준화·AI 역량 강화 지원",
+        "link": "https://www.etnews.com/20261130000197",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "국방정보본부의 AI 역량 강화를 위해 민간 전문 기업 엔코아 자문단 위촉",
+        "keywords": [
+          "엔코아",
+          "국방정보본부",
+          "AI 자문"
+        ]
+      },
+      {
+        "title": "대규모 사상자 처치법 예측 AI 개발, 세계가 ‘엄지 척’",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261201/4/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=imgt2Za8yB0IZXSVqrL_1Injfyjtuuy7wEilX8R9X93r-Kdlufut!965578293",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 4,
+        "reason": "군 의료 분야에서 대규모 사상자 처치법을 예측하는 AI 기술 개발 성과",
+        "keywords": [
+          "군 의료",
+          "AI 예측",
+          "사상자 처치"
+        ]
+      },
+      {
+        "title": "“GPU 1008장 45평에”…네이버클라우드, ＇베라 루빈＇에 맞춰 서버실 다시 짠다",
+        "link": "https://www.etnews.com/20261130000347",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "네이버클라우드가 초대규모 AI 인프라를 위해 GPU 서버실을 전면 재설계함",
+        "keywords": [
+          "네이버클라우드",
+          "GPU",
+          "AI 인프라"
+        ]
+      },
+      {
+        "title": "구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인",
+        "link": "https://www.etnews.com/20261130000308",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "구글 딥마인드가 제미나이 차기 모델 개발에 AI가 직접 참여하는 재귀적 개선 단계 진입",
+        "keywords": [
+          "구글 딥마인드",
+          "제미나이4",
+          "재귀적 개선"
+        ]
+      },
+      {
+        "title": "[단독] 내년 공공 AI 사업 수요 미리 본다…＇SW 수요예보＇서 첫 별도 공개",
+        "link": "https://www.etnews.com/20261130000215",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "내년 공공부문 AI 사업 수요를 SW 수요예보를 통해 사전에 공개하여 생태계 지원",
+        "keywords": [
+          "공공 AI",
+          "SW 수요예보",
+          "정부 정책"
+        ]
+      },
+      {
+        "title": "전남광주시, AI도시전략위원회 출범…AI정책 컨트롤타워 가동",
+        "link": "https://www.etnews.com/20261130000436",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "전남광주시가 AI 정책 컨트롤타워 역할을 할 AI도시전략위원회 출범",
+        "keywords": [
+          "광주시",
+          "AI 전략위원회",
+          "지역 AI"
+        ]
+      },
+      {
+        "title": "[제1318호] 양자정보통신 기술 표준화 동향",
+        "link": "https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1318%ED%98%B8%5D%20%EC%96%91%EC%9E%90%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%20%EA%B8%B0%EC%88%A0%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%8F%99%ED%96%A5",
+        "site": "TTA",
+        "category": "간행물",
+        "score": 5,
+        "reason": "양자정보통신은 미래 국방 보안의 핵심 기술로 표준화 동향 파악이 필수적임",
+        "keywords": [
+          "양자정보통신",
+          "표준화",
+          "국방보안"
+        ]
+      },
+      {
+        "title": "글로벌 블록체인 기술·정책·산업 동향분석(2026년 11월 2주차)",
+        "link": "https://www.kisa.or.kr/20202/form?postSeq=508&page=1",
+        "site": "KISA",
+        "category": "간행물",
+        "score": 3,
+        "reason": "블록체인 기반의 보안 체계 및 디지털 인프라 동향을 확인할 수 있음",
+        "keywords": [
+          "블록체인",
+          "보안기술"
+        ]
+      },
+      {
+        "title": "(2026년 9월 말 기준) 유·무선통신서비스 가입 현황 및 무선데이터 트래픽 통계",
+        "link": "https://www.iitp.kr/web/lay1/program/S1T14C61/itfind/view.do?seq=02-008-261130-000001&cpage=1&rows=10&searchTarget=all",
+        "site": "IITP",
+        "category": "간행물",
+        "score": 3,
+        "reason": "통신 데이터 트래픽 현황을 통해 국방 통신 인프라 설계 기초 자료로 활용 가능함",
+        "keywords": [
+          "무선데이터",
+          "통신 인프라"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-01T04:16:02+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-11-30",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 47
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 208,
+        "publications": 12
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 29
+      },
+      "selected": {
+        "articles": 22,
+        "publications": 3
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "미래전 승패, 인간과 로봇의 ‘협업 전투력’에",
+          "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTUwMyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "미래 전장에서 로봇과 인간의 협업 전투력이 승패를 좌우함을 강조",
+          "keywords": [
+            "로봇",
+            "협업",
+            "전투력"
+          ]
+        },
+        {
+          "title": "해군해양정보단, 데이터 융합·분석 능력 높인다",
+          "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTUyNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "해군 해양정보단이 데이터 융합 및 AI 기반 분석 능력 강화에 나섬",
+          "keywords": [
+            "해군",
+            "데이터 융합",
+            "데이터 분석"
+          ]
+        },
+        {
+          "title": "해군특수전전단, ‘장병 속으로’ AI 강연",
+          "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTUyNCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 3,
+          "reason": "해군 특수전전단에서 장병 대상 AI 전문 강연을 통해 인식 확산",
+          "keywords": [
+            "해군",
+            "특수전전단",
+            "AI 강연"
+          ]
+        },
+        {
+          "title": "네이버클라우드, 해군 해양정보에 AI 접목…작전 의사결정부터 조난자 수색구조까지",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42945",
+          "site": "AINEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "네이버클라우드가 해군 정보체계에 AI를 접목해 작전 효율 향상",
+          "keywords": [
+            "네이버클라우드",
+            "해군",
+            "AX"
+          ]
+        },
+        {
+          "title": "네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217937",
+          "site": "AITIMES",
+          "category": "국방",
+          "score": 4,
+          "reason": "네이버-해군-한남대 간 해군 인공지능 전환(AX) 추진 제휴",
+          "keywords": [
+            "네이버",
+            "해군",
+            "AX"
+          ]
+        },
+        {
+          "title": "네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목",
+          "link": "https://www.etnews.com/20261130000201",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "해군 해양정보 업무에 네이버클라우드 AI 기술을 접목하여 정보분석 역량 강화",
+          "keywords": [
+            "네이버클라우드",
+            "해군",
+            "해양정보 AI"
+          ]
+        },
+        {
+          "title": "엔코아, 국방정보본부 AI 민간자문기업 위촉...국방 데이터 표준화·AI 역량 강화 지원",
+          "link": "https://www.etnews.com/20261130000197",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "국방정보본부의 AI 역량 강화를 위해 민간 전문 기업 엔코아 자문단 위촉",
+          "keywords": [
+            "엔코아",
+            "국방정보본부",
+            "AI 자문"
+          ]
+        },
+        {
+          "title": "대규모 사상자 처치법 예측 AI 개발, 세계가 ‘엄지 척’",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261201/4/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=imgt2Za8yB0IZXSVqrL_1Injfyjtuuy7wEilX8R9X93r-Kdlufut!965578293",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 4,
+          "reason": "군 의료 분야에서 대규모 사상자 처치법을 예측하는 AI 기술 개발 성과",
+          "keywords": [
+            "군 의료",
+            "AI 예측",
+            "사상자 처치"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "육군5사단 표범여단, 드론경연 종합 우승",
+          "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTUxMyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "육군",
+          "score": 3,
+          "reason": "육군 5사단이 드론 경연에서 우승하며 드론 운용 역량을 입증함",
+          "keywords": [
+            "육군",
+            "드론",
+            "드론경연"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42960",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "美 FFR의 피지컬 AI '옴니마인드'가 글로벌 벤치마크 1위 기록",
+          "keywords": [
+            "피지컬 AI",
+            "옴니마인드",
+            "벤치마크"
+          ]
+        },
+        {
+          "title": "록히드마틴, 우주에서 로봇이 직접 용접한다…달 기지·우주 구조물 건설 및 수리 기술 실증",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42953",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "록히드마틴이 우주 로봇 용접 기술을 실증하며 우주 국방 기술 선도",
+          "keywords": [
+            "록히드마틴",
+            "우주 로봇",
+            "용접"
+          ]
+        },
+        {
+          "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "중국 딥시크가 자체 AI 모델에 대한 독립기관 외부 검증 공개",
+          "keywords": [
+            "딥시크",
+            "AI 안전성",
+            "외부 검증"
+          ]
+        },
+        {
+          "title": "젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217930",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "젠슨 황 엔비디아 CEO가 미 의회에 출석하여 중국 AI 칩 유출 건 증언",
+          "keywords": [
+            "엔비디아",
+            "젠슨 황",
+            "수출 통제"
+          ]
+        },
+        {
+          "title": "구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인",
+          "link": "https://www.etnews.com/20261130000308",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "구글 딥마인드가 제미나이 차기 모델 개발에 AI가 직접 참여하는 재귀적 개선 단계 진입",
+          "keywords": [
+            "구글 딥마인드",
+            "제미나이4",
+            "재귀적 개선"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42956",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "부울경 대학·기관들이 산업 AI 대전환을 위한 초광역 플랫폼 구축",
+          "keywords": [
+            "부울경",
+            "산업 AI",
+            "협력 플랫폼"
+          ]
+        },
+        {
+          "title": "('26. 11. 30.) 국가AI전략위, 충북서  ‘제조 AX·첨단 연구인프라’ 정책현장 방문",
+          "link": "https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1170",
+          "site": "AIKOREA",
+          "category": "기관",
+          "score": 4,
+          "reason": "국가AI전략위가 충북에서 제조 AX 및 연구 인프라 정책 현장 점검",
+          "keywords": [
+            "국가AI전략위",
+            "제조 AX",
+            "인프라"
+          ]
+        },
+        {
+          "title": "개인정보위, 의결서 초안 작성·민원 답변 돕는 AI 개발",
+          "link": "https://www.etnews.com/20261130000494",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "개인정보보호위원회가 의결서 작성 및 민원 대응을 돕는 AI 개발",
+          "keywords": [
+            "개인정보위",
+            "AI 개발",
+            "공공 AI"
+          ]
+        },
+        {
+          "title": "[단독] 내년 공공 AI 사업 수요 미리 본다…＇SW 수요예보＇서 첫 별도 공개",
+          "link": "https://www.etnews.com/20261130000215",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "내년 공공부문 AI 사업 수요를 SW 수요예보를 통해 사전에 공개하여 생태계 지원",
+          "keywords": [
+            "공공 AI",
+            "SW 수요예보",
+            "정부 정책"
+          ]
+        },
+        {
+          "title": "전남광주시, AI도시전략위원회 출범…AI정책 컨트롤타워 가동",
+          "link": "https://www.etnews.com/20261130000436",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "전남광주시가 AI 정책 컨트롤타워 역할을 할 AI도시전략위원회 출범",
+          "keywords": [
+            "광주시",
+            "AI 전략위원회",
+            "지역 AI"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "‘바이브 코딩’ 한계 넘어 에이전틱 엔지니어링으로…베이직인터내셔널, 기업 SI 전 주기 AI 자동화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42947",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "베이직인터내셔널이 기업 SI 전 주기에 AI 자동화 적용",
+          "keywords": [
+            "AI 자동화",
+            "SI",
+            "에이전틱 엔지니어링"
+          ]
+        },
+        {
+          "title": "‘저장만 하던 SSD의 반란’…KAIST, AI 연산까지 맡겨 온디바이스 AI 추론 속도 4.06배 높였다",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=42943",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "KAIST가 SSD 내 AI 연산을 수행하여 추론 속도를 4배 이상 향상",
+          "keywords": [
+            "KAIST",
+            "온디바이스 AI",
+            "SSD"
+          ]
+        },
+        {
+          "title": "“GPU 1008장 45평에”…네이버클라우드, ＇베라 루빈＇에 맞춰 서버실 다시 짠다",
+          "link": "https://www.etnews.com/20261130000347",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "네이버클라우드가 초대규모 AI 인프라를 위해 GPU 서버실을 전면 재설계함",
+          "keywords": [
+            "네이버클라우드",
+            "GPU",
+            "AI 인프라"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "[제1318호] 양자정보통신 기술 표준화 동향",
+          "link": "https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1318%ED%98%B8%5D%20%EC%96%91%EC%9E%90%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%20%EA%B8%B0%EC%88%A0%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%8F%99%ED%96%A5",
+          "site": "TTA",
+          "category": "간행물",
+          "score": 5,
+          "reason": "양자정보통신은 미래 국방 보안의 핵심 기술로 표준화 동향 파악이 필수적임",
+          "keywords": [
+            "양자정보통신",
+            "표준화",
+            "국방보안"
+          ]
+        },
+        {
+          "title": "글로벌 블록체인 기술·정책·산업 동향분석(2026년 11월 2주차)",
+          "link": "https://www.kisa.or.kr/20202/form?postSeq=508&page=1",
+          "site": "KISA",
+          "category": "간행물",
+          "score": 3,
+          "reason": "블록체인 기반의 보안 체계 및 디지털 인프라 동향을 확인할 수 있음",
+          "keywords": [
+            "블록체인",
+            "보안기술"
+          ]
+        },
+        {
+          "title": "(2026년 9월 말 기준) 유·무선통신서비스 가입 현황 및 무선데이터 트래픽 통계",
+          "link": "https://www.iitp.kr/web/lay1/program/S1T14C61/itfind/view.do?seq=02-008-261130-000001&cpage=1&rows=10&searchTarget=all",
+          "site": "IITP",
+          "category": "간행물",
+          "score": 3,
+          "reason": "통신 데이터 트래픽 현황을 통해 국방 통신 인프라 설계 기초 자료로 활용 가능함",
+          "keywords": [
+            "무선데이터",
+            "통신 인프라"
+          ]
+        }
+      ]
+    }
   }
 }

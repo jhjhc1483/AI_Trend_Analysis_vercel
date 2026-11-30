@@ -1,67 +1,86 @@
-📢26.11.30 AI 일일 동향📢
+📢26.12.01 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ “AI·빅데이터 기반 맞춤형 체력관리를”
-https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTQ2MSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 미래전 승패, 인간과 로봇의 ‘협업 전투력’에
+https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTUwMyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+◾ 해군해양정보단, 데이터 융합·분석 능력 높인다
+https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTUyNyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+◾ 해군특수전전단, ‘장병 속으로’ AI 강연
+https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTUyNCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+◾ 네이버클라우드, 해군 해양정보에 AI 접목…작전 의사결정부터 조난자 수색구조까지
+https://www.aitimes.kr/news/articleView.html?idxno=42945
+
+◾ 네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴
+https://www.aitimes.com/news/articleView.html?idxno=217937
+
+◾ 네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목
+https://www.etnews.com/20261130000201
+
+◾ 엔코아, 국방정보본부 AI 민간자문기업 위촉...국방 데이터 표준화·AI 역량 강화 지원
+https://www.etnews.com/20261130000197
+
+◾ 대규모 사상자 처치법 예측 AI 개발, 세계가 ‘엄지 척’
+https://kookbang.dema.mil.kr/newsWeb/20261201/4/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=imgt2Za8yB0IZXSVqrL_1Injfyjtuuy7wEilX8R9X93r-Kdlufut!965578293
 
 [육군]
-◾ “순직 영웅·유가족, AI 영상으로 만난다”
-https://kookbang.dema.mil.kr/newsWeb/20261129/2/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293
+◾ 육군5사단 표범여단, 드론경연 종합 우승
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTUxMyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
 [민간]
-◾ 네이블, 폐쇄망 AI ＇NEOKA＇ 고도화… 기업용 AI 에이전트 시장 공략
-https://www.etnews.com/20261128000027
+◾ ‘바이브 코딩’ 한계 넘어 에이전틱 엔지니어링으로…베이직인터내셔널, 기업 SI 전 주기 AI 자동화
+https://www.aitimes.kr/news/articleView.html?idxno=42947
 
-◾ 클로봇, MIT와 117억원 규모 제조 AI 기술 개발 착수
-https://www.etnews.com/20261129000044
+◾ ‘저장만 하던 SSD의 반란’…KAIST, AI 연산까지 맡겨 온디바이스 AI 추론 속도 4.06배 높였다
+https://www.aitimes.kr/news/articleView.html?idxno=42943
 
-◾ NH농협은행, 2027년 ＇에이전틱 AI 뱅크＇ 도약…5대 핵심 전략 가동
-https://www.etnews.com/20261129000013
+◾ “GPU 1008장 45평에”…네이버클라우드, ＇베라 루빈＇에 맞춰 서버실 다시 짠다
+https://www.etnews.com/20261130000347
 
 [기관]
-◾ GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막
-https://www.aitimes.kr/news/articleView.html?idxno=42936
+◾ 부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축
+https://www.aitimes.kr/news/articleView.html?idxno=42956
 
-◾ K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화
-https://www.aitimes.kr/news/articleView.html?idxno=42932
+◾ ('26. 11. 30.) 국가AI전략위, 충북서  ‘제조 AX·첨단 연구인프라’ 정책현장 방문
+https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1170
 
-◾ 도로공사, AI로 고속도로 관리 생산성 높인다…연 141억 절감 기대
-https://www.etnews.com/20261129000004
+◾ 개인정보위, 의결서 초안 작성·민원 답변 돕는 AI 개발
+https://www.etnews.com/20261130000494
 
-◾ SK, ＇K-AI 얼라이언스＇ 100개 회원사·100조원 생태계로 확장한다
-https://www.etnews.com/20261129000065
+◾ [단독] 내년 공공 AI 사업 수요 미리 본다…＇SW 수요예보＇서 첫 별도 공개
+https://www.etnews.com/20261130000215
 
-◾ 내년 농림식품 R&D 1조원 투입…피지컬 AI·첨단바이오 집중 투자
-https://www.etnews.com/20261129000040
-
-◾ 전주, 도심융합특구 타고 피지컬AI 허브로 도약…AI 산업생태계 완성 나선다
-https://www.etnews.com/20261126000122
-
-◾ 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188020&searchOpt=ALL&searchTxt=
+◾ 전남광주시, AI도시전략위원회 출범…AI정책 컨트롤타워 가동
+https://www.etnews.com/20261130000436
 
 [해외]
-◾ 구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개
-https://www.aitimes.kr/news/articleView.html?idxno=42941
+◾ 美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐
+https://www.aitimes.kr/news/articleView.html?idxno=42960
 
-◾ 푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편
-https://www.aitimes.kr/news/articleView.html?idxno=42940
+◾ 록히드마틴, 우주에서 로봇이 직접 용접한다…달 기지·우주 구조물 건설 및 수리 기술 실증
+https://www.aitimes.kr/news/articleView.html?idxno=42953
 
-◾ 트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원
-https://www.aitimes.kr/news/articleView.html?idxno=42939
+◾ 중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개
+https://www.aitimes.com/news/articleView.html?idxno=217923
 
-◾ 아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축
-https://www.aitimes.kr/news/articleView.html?idxno=42935
+◾ 젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁
+https://www.aitimes.com/news/articleView.html?idxno=217930
 
-◾ ＇AI 천재＇ 아셴브레너의 새 예측...〃엔비디아 쇠퇴하고 앤트로픽 급성장〃
-https://www.aitimes.com/news/articleView.html?idxno=217910
+◾ 구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인
+https://www.etnews.com/20261130000308
 
-◾ 대만, ＇탈원전 폐기＇ 국민투표 가결…반도체·AI 시대 원전 부활 청신호
-https://www.etnews.com/20261129000011
+📚 간행물
+◾ [제1318호] 양자정보통신 기술 표준화 동향
+https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1318%ED%98%B8%5D%20%EC%96%91%EC%9E%90%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%20%EA%B8%B0%EC%88%A0%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%8F%99%ED%96%A5
 
-◾ 미 공군 핵심 클라우드 플랫폼 해킹
-https://kookbang.dema.mil.kr/newsWeb/20261130/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=oLUosu3LAlVM0_npc_bfYEXs_LC7ThmfljDidJah5H7HAdscy1uh!965578293
+◾ 글로벌 블록체인 기술·정책·산업 동향분석(2026년 11월 2주차)
+https://www.kisa.or.kr/20202/form?postSeq=508&page=1
+
+◾ (2026년 9월 말 기준) 유·무선통신서비스 가입 현황 및 무선데이터 트래픽 통계
+https://www.iitp.kr/web/lay1/program/S1T14C61/itfind/view.do?seq=02-008-261130-000001&cpage=1&rows=10&searchTarget=all
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

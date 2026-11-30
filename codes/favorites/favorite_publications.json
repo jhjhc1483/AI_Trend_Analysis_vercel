@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "title": "[제1318호] 양자정보통신 기술 표준화 동향",
+    "link": "https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1318%ED%98%B8%5D%20%EC%96%91%EC%9E%90%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%20%EA%B8%B0%EC%88%A0%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%8F%99%ED%96%A5",
+    "site": "TTA",
+    "category": "간행물",
+    "score": 5,
+    "reason": "양자정보통신은 미래 국방 보안의 핵심 기술로 표준화 동향 파악이 필수적임",
+    "keywords": [
+      "양자정보통신",
+      "표준화",
+      "국방보안"
+    ]
+  },
+  {
+    "title": "글로벌 블록체인 기술·정책·산업 동향분석(2026년 11월 2주차)",
+    "link": "https://www.kisa.or.kr/20202/form?postSeq=508&page=1",
+    "site": "KISA",
+    "category": "간행물",
+    "score": 3,
+    "reason": "블록체인 기반의 보안 체계 및 디지털 인프라 동향을 확인할 수 있음",
+    "keywords": [
+      "블록체인",
+      "보안기술"
+    ]
+  },
+  {
+    "title": "(2026년 9월 말 기준) 유·무선통신서비스 가입 현황 및 무선데이터 트래픽 통계",
+    "link": "https://www.iitp.kr/web/lay1/program/S1T14C61/itfind/view.do?seq=02-008-261130-000001&cpage=1&rows=10&searchTarget=all",
+    "site": "IITP",
+    "category": "간행물",
+    "score": 3,
+    "reason": "통신 데이터 트래픽 현황을 통해 국방 통신 인프라 설계 기초 자료로 활용 가능함",
+    "keywords": [
+      "무선데이터",
+      "통신 인프라"
+    ]
+  }
+]
