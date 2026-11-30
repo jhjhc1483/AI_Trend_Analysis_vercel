@@ -1,117 +1,117 @@
 {
-  "date": "26.11.30",
+  "date": "26.12.01",
   "results": {
     "aikorea.py": {
       "name": "국가인공지능전략위원회",
       "status": "SUCCESS",
-      "new_count": 0,
+      "new_count": 1,
       "fetched_count": 40,
-      "elapsed": 24.7
+      "elapsed": 12.34
     },
     "mnd.py": {
       "name": "국방부",
       "status": "SUCCESS",
-      "new_count": 35,
+      "new_count": 31,
       "fetched_count": 50,
-      "elapsed": 48.75
+      "elapsed": 52.53
     },
     "kookbang.py": {
       "name": "국방일보",
       "status": "SUCCESS",
-      "new_count": 60,
-      "fetched_count": 62,
-      "elapsed": 10.78
+      "new_count": 58,
+      "fetched_count": 61,
+      "elapsed": 5.88
     },
     "msit.py": {
       "name": "과학기술정보통신부",
       "status": "SUCCESS",
-      "new_count": 2,
+      "new_count": 0,
       "fetched_count": 30,
-      "elapsed": 37.42
+      "elapsed": 16.85
     },
     "aitimes.py": {
       "name": "AI타임스",
       "status": "SUCCESS",
-      "new_count": 16,
+      "new_count": 20,
       "fetched_count": 20,
-      "elapsed": 27.07
+      "elapsed": 24.77
     },
     "etnews.py": {
       "name": "전자신문",
       "status": "SUCCESS",
-      "new_count": 52,
+      "new_count": 100,
       "fetched_count": 100,
-      "elapsed": 95.75
+      "elapsed": 93.82
     },
     "AInews.py": {
       "name": "인공지능신문",
       "status": "SUCCESS",
-      "new_count": 10,
+      "new_count": 20,
       "fetched_count": 60,
-      "elapsed": 3.87
+      "elapsed": 3.77
     },
     "dapa.py": {
       "name": "방위사업청",
       "status": "SUCCESS",
-      "new_count": 0,
+      "new_count": 2,
       "fetched_count": 10,
-      "elapsed": 12.59
+      "elapsed": 2.22
     },
     "NIA.py": {
       "name": "한국지능정보사회진흥원(NIA)",
       "status": "SUCCESS",
       "new_count": 0,
       "fetched_count": 5,
-      "elapsed": 7.53
+      "elapsed": 8.23
     },
     "iitp.py": {
       "name": "정보통신기획평가원(IITP)",
       "status": "SUCCESS",
-      "new_count": 0,
+      "new_count": 1,
       "fetched_count": 91,
-      "elapsed": 17.91
+      "elapsed": 13.49
     },
     "STEPI.py": {
       "name": "과학기술정책연구원(STEPI)",
       "status": "SUCCESS",
       "new_count": 0,
       "fetched_count": 20,
-      "elapsed": 4.88
+      "elapsed": 2.62
     },
     "NIPA.py": {
       "name": "정보통신산업진흥원(NIPA)",
       "status": "SUCCESS",
       "new_count": 0,
       "fetched_count": 20,
-      "elapsed": 2.97
+      "elapsed": 3.42
     },
     "KISDI.py": {
       "name": "정보통신정책연구원(KISDI)",
       "status": "SUCCESS",
-      "new_count": 0,
+      "new_count": 2,
       "fetched_count": 80,
-      "elapsed": 12.39
+      "elapsed": 48.48
     },
     "KISTI.py": {
       "name": "한국과학기술정보연구원(KISTI)",
       "status": "SUCCESS",
       "new_count": 0,
       "fetched_count": 40,
-      "elapsed": 139.36
+      "elapsed": 97.44
     },
     "KISA.py": {
       "name": "한국인터넷진흥원(KISA)",
       "status": "SUCCESS",
-      "new_count": 0,
+      "new_count": 10,
       "fetched_count": 30,
-      "elapsed": 10.09
+      "elapsed": 10.74
     },
     "tta.py": {
       "name": "한국정보통신기술협회(TTA)",
       "status": "SUCCESS",
-      "new_count": 0,
+      "new_count": 1,
       "fetched_count": 10,
-      "elapsed": 12.94
+      "elapsed": 12.55
     }
   },
   "history": {
@@ -206,6 +206,13 @@
         "status": "SUCCESS",
         "fetched": 50,
         "new": 35
+      },
+      {
+        "date": "26.12.01",
+        "name": "국방부",
+        "status": "SUCCESS",
+        "fetched": 50,
+        "new": 31
       }
     ],
     "etnews.py": [
@@ -299,6 +306,13 @@
         "status": "SUCCESS",
         "fetched": 100,
         "new": 52
+      },
+      {
+        "date": "26.12.01",
+        "name": "전자신문",
+        "status": "SUCCESS",
+        "fetched": 100,
+        "new": 100
       }
     ],
     "aitimes.py": [
@@ -392,6 +406,13 @@
         "status": "SUCCESS",
         "fetched": 20,
         "new": 16
+      },
+      {
+        "date": "26.12.01",
+        "name": "AI타임스",
+        "status": "SUCCESS",
+        "fetched": 20,
+        "new": 20
       }
     ],
     "NIA.py": [
@@ -481,6 +502,13 @@
       },
       {
         "date": "26.11.30",
+        "name": "한국지능정보사회진흥원(NIA)",
+        "status": "SUCCESS",
+        "fetched": 5,
+        "new": 0
+      },
+      {
+        "date": "26.12.01",
         "name": "한국지능정보사회진흥원(NIA)",
         "status": "SUCCESS",
         "fetched": 5,
@@ -578,6 +606,13 @@
         "status": "SUCCESS",
         "fetched": 20,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "과학기술정책연구원(STEPI)",
+        "status": "SUCCESS",
+        "fetched": 20,
+        "new": 0
       }
     ],
     "NIPA.py": [
@@ -667,6 +702,13 @@
       },
       {
         "date": "26.11.30",
+        "name": "정보통신산업진흥원(NIPA)",
+        "status": "SUCCESS",
+        "fetched": 20,
+        "new": 0
+      },
+      {
+        "date": "26.12.01",
         "name": "정보통신산업진흥원(NIPA)",
         "status": "SUCCESS",
         "fetched": 20,
@@ -764,6 +806,13 @@
         "status": "SUCCESS",
         "fetched": 80,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "정보통신정책연구원(KISDI)",
+        "status": "SUCCESS",
+        "fetched": 80,
+        "new": 2
       }
     ],
     "dapa.py": [
@@ -857,6 +906,13 @@
         "status": "SUCCESS",
         "fetched": 10,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "방위사업청",
+        "status": "SUCCESS",
+        "fetched": 10,
+        "new": 2
       }
     ],
     "KISTI.py": [
@@ -946,6 +1002,13 @@
       },
       {
         "date": "26.11.30",
+        "name": "한국과학기술정보연구원(KISTI)",
+        "status": "SUCCESS",
+        "fetched": 40,
+        "new": 0
+      },
+      {
+        "date": "26.12.01",
         "name": "한국과학기술정보연구원(KISTI)",
         "status": "SUCCESS",
         "fetched": 40,
@@ -1043,6 +1106,13 @@
         "status": "SUCCESS",
         "fetched": 91,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "정보통신기획평가원(IITP)",
+        "status": "SUCCESS",
+        "fetched": 91,
+        "new": 1
       }
     ],
     "AInews.py": [
@@ -1136,6 +1206,13 @@
         "status": "SUCCESS",
         "fetched": 60,
         "new": 10
+      },
+      {
+        "date": "26.12.01",
+        "name": "인공지능신문",
+        "status": "SUCCESS",
+        "fetched": 60,
+        "new": 20
       }
     ],
     "kookbang.py": [
@@ -1229,6 +1306,13 @@
         "status": "SUCCESS",
         "fetched": 62,
         "new": 60
+      },
+      {
+        "date": "26.12.01",
+        "name": "국방일보",
+        "status": "SUCCESS",
+        "fetched": 61,
+        "new": 58
       }
     ],
     "msit.py": [
@@ -1322,6 +1406,13 @@
         "status": "SUCCESS",
         "fetched": 30,
         "new": 2
+      },
+      {
+        "date": "26.12.01",
+        "name": "과학기술정보통신부",
+        "status": "SUCCESS",
+        "fetched": 30,
+        "new": 0
       }
     ],
     "KISA.py": [
@@ -1415,6 +1506,13 @@
         "status": "SUCCESS",
         "fetched": 30,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "한국인터넷진흥원(KISA)",
+        "status": "SUCCESS",
+        "fetched": 30,
+        "new": 10
       }
     ],
     "tta.py": [
@@ -1508,6 +1606,13 @@
         "status": "SUCCESS",
         "fetched": 10,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "한국정보통신기술협회(TTA)",
+        "status": "SUCCESS",
+        "fetched": 10,
+        "new": 1
       }
     ],
     "aikorea.py": [
@@ -1601,8 +1706,15 @@
         "status": "SUCCESS",
         "fetched": 40,
         "new": 0
+      },
+      {
+        "date": "26.12.01",
+        "name": "국가인공지능전략위원회",
+        "status": "SUCCESS",
+        "fetched": 40,
+        "new": 1
       }
     ]
   },
-  "updated_at": "2026-11-30T06:40:15+09:00"
+  "updated_at": "2026-12-01T04:11:45+09:00"
 }
