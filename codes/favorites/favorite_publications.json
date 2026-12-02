@@ -1,39 +1,41 @@
 [
   {
-    "title": "[ AI Policy Insights 2026-8 ] AI 시대, 디지털 소비시장의 위험과 대응",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30246&parentSeq=30246",
-    "site": "NIA",
+    "title": "민간주도 우주산업 전환을 위한 단계형 정부 조달체계 도입 방안",
+    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=383&cateCont=A0501&cbIdx=0&searchKey=",
+    "site": "STEPI",
     "category": "간행물",
     "score": 4,
-    "reason": "AI 시대 디지털 시장의 위험과 정책적 대응 방안을 제시함",
+    "reason": "민간 주도 우주 산업 전환과 국방 우주 전략 수립에 필수적입니다.",
     "keywords": [
-      "AI 정책",
-      "디지털 위험"
+      "우주산업",
+      "국방",
+      "정부조달"
     ]
   },
   {
-    "title": "AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30245&parentSeq=30245",
-    "site": "NIA",
-    "category": "간행물",
-    "score": 3,
-    "reason": "AI 기술 발전에 따른 핵심 용어와 최신 기술 동향을 정리함",
-    "keywords": [
-      "AI 동향",
-      "핵심 용어"
-    ]
-  },
-  {
-    "title": "[디지털서비스 이슈리포트2026-11] 적게 먹고 필요한 만큼 빠른 칩, 국산 NPU",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30244&parentSeq=30244",
-    "site": "NIA",
+    "title": "글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]",
+    "link": "https://www.iitp.kr/web/lay1/program/S1T62C66/itfind/view.do?seq=1411&cpage=1&rows=10&searchTarget=all",
+    "site": "IITP",
     "category": "간행물",
     "score": 5,
-    "reason": "국방 및 산업용 AI 가속을 위한 국산 NPU 기술의 중요성 분석",
+    "reason": "차세대 보안 및 연산 기술인 양자 생태계의 전략적 가치가 높습니다.",
     "keywords": [
-      "NPU",
-      "반도체",
-      "AI 가속기"
+      "양자컴퓨팅",
+      "공급망",
+      "보안"
+    ]
+  },
+  {
+    "title": "월드모델, 가상 학습에서 실제 행동까지 外 [IITP 디지털 아웃룩 2026-11월호]",
+    "link": "https://www.iitp.kr/web/lay1/program/S1T62C67/itfind/view.do?seq=02-001-261202-000001&cpage=1&rows=10&searchTarget=all",
+    "site": "IITP",
+    "category": "간행물",
+    "score": 5,
+    "reason": "AI 월드모델 등 최신 인공지능 기술의 국방 및 무인 시스템 적용이 중요합니다.",
+    "keywords": [
+      "월드모델",
+      "AI",
+      "자율주행"
     ]
   }
 ]

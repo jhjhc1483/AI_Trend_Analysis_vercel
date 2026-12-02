@@ -1,80 +1,80 @@
-📢26.12.02 AI 일일 동향📢
+📢26.12.03 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ “국방반도체법, 첨단강군 건설 뒷받침”
-https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTU5OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 미래 안보환경 대응 AI 접목 전략 공유
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTY3OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 『화이트햇 2026』 콘테스트 시상식 및 콘퍼런스
-https://www.mnd.go.kr/mnd/167/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDUlMkZEUElNXzEyNTU4OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ 한화시스템, ＇국방 특화 LLM＇ 사업 수주…차세대 KCCS 탑재
-https://www.etnews.com/20261201000284
+◾ 바닷속 탐지하던 눈, 이제는 디지털 공간 속 흔적 찾는다
+https://kookbang.dema.mil.kr/newsWeb/20261203/1/ATCE_CTGR_0020030015/view.do;JSESSIONID_kookbnagWEB=MgQ3lfmFxjp6pES0JTO190ZcgGYykgTpwlVGer6SnNQPcA2OWZs9!965578293
 
 [육군]
-◾ 정예 드론 전사 양성 ‘백두 교육장’ 개장
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTYwNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ [부산 온디바이스 AI 서비스 실증·확산 사업] 〈중〉＇해안 감시 온디바이스 AI 수상드론＇ 군집 기동 성공
-https://www.etnews.com/20261201000071
+◾ 함께 날아오른 ‘부자 드론전사’
+https://kookbang.dema.mil.kr/newsWeb/20261203/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=MgQ3lfmFxjp6pES0JTO190ZcgGYykgTpwlVGer6SnNQPcA2OWZs9!965578293
 
 [민간]
-◾ 휴리엇 로보틱스, 발전소 순찰로봇에 국산 AI 반도체 적용…처리 속도 최대 16배 향상
-https://www.aitimes.kr/news/articleView.html?idxno=42972
+◾ 구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대
+https://www.aitimes.kr/news/articleView.html?idxno=43001
 
-◾ 크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립
-https://www.aitimes.com/news/articleView.html?idxno=217998
+◾ 씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시
+https://www.aitimes.kr/news/articleView.html?idxno=42996
 
-◾ LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개
-https://www.aitimes.com/news/articleView.html?idxno=217992
+◾ 피지컬 AI 학습비 낮출 ＇1인칭 영상＇ 가공 경쟁 본격화
+https://www.etnews.com/20261202000235
 
-◾ 삼성 ＇AI 글라스＇ 국내서도 만난다…·젠틀몬스터, 5개 매장서 체험존
-https://www.etnews.com/20261201000358
+◾ 메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고
+https://www.etnews.com/20261202000353
 
-◾ [AIx소프트웨이브 2026] 솔트룩스, ＇AI 에이전트 유니버스＇ 공개
-https://www.etnews.com/20261201000283
-
-◾ 클라우데라, 데이터 옮기지 않고 AI 에이전트 활용하는 ＇마우이＇ 출시
-https://www.etnews.com/20261201000196
+◾ “기업 AI 성과, 모델 성능·예산보다 보안·데이터 관리가 중요”
+https://www.etnews.com/20261202000234
 
 [기관]
-◾ 조달청, AI 제품 공공조달 진입 문턱 낮춘다…2027년 AI 전문 심사 분야 신설
-https://www.aitimes.kr/news/articleView.html?idxno=42973
+◾ ETRI-KOSA, 피지컬 AI 표준화부터 기술사업화까지…AI·SW 산업 경쟁력 강화 맞손
+https://www.aitimes.kr/news/articleView.html?idxno=42985
 
-◾ 금융위, AI 산업에 매년 10조원 공급…고보안 금융사 망분리 해제 추진
-https://www.etnews.com/20261201000211
+◾ ('26. 12. 02.) 국가인공지능전략위원회  『글로벌 AI 전략적 협력 TF』 출범
+https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1176
 
-◾ [데이터센터 서밋 in 충청] 네이버클라우드, ＇각 세종＇ 글로벌 AI 팩토리로 진화
-https://www.etnews.com/20261201000167
+◾ 국가AI전략위, 한국형 AI 브랜딩 시동…글로벌 의제 리딩한다
+https://www.etnews.com/20261202000478
 
-◾ [데이터센터 서밋 in 충청] AICA, 국산 NPU 기반 대규모 컴퓨팅센터 구축한다
-https://www.etnews.com/20261201000181
+◾ KOSA, ETRI와 AI 기술 표준화 업무협약…산업계 의견 발굴
+https://www.etnews.com/20261202000474
 
-◾ 과기정통부, 정보보호 인재혁신협의체 출범…보안 인재 양성 지원
-https://www.etnews.com/20261201000337
+◾ 차단해도 되살아나는 불법사이트…AI ＇디지털 지문＇으로 추적
+https://www.etnews.com/20261202000340
 
-◾ 충북 오송에 국내 첫 AI·바이오 영재학교…2029년 문 연다
-https://www.etnews.com/20261201000103
+◾ 식약처, ＇심비＇로 의약품 허가·심사 AI 시대 연다…2028년 전 분야 적용
+https://www.etnews.com/20261202000308
+
+◾ AI 해킹방어대회 성료…안랩 ＇드로퍼＇팀 종합우승
+https://www.etnews.com/20261202000241
+
+◾ 고속열차 예매, 한국철도와 「모두의 인공지능」이 손잡는다
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188031&searchOpt=ALL&searchTxt=
+
+◾ 전국민 인공지능 서비스 「모두의 AI」로 확정
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188032&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 〃AI 에이전트가 스스로 안전장치 해제 못한다!〃…캐나다, 국가 차원의 AI 에이전트 격리 기술 지침 공개
-https://www.aitimes.kr/news/articleView.html?idxno=42970
+◾ 유럽연합, AI 에이전트 활용 자율 사이버 공격 사례 공개…국가 기반시설 보안에 새로운 위협
+https://www.aitimes.kr/news/articleView.html?idxno=42990
 
-◾ 중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제
-https://www.aitimes.com/news/articleView.html?idxno=217982
+◾ GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파
+https://www.aitimes.com/news/articleView.html?idxno=218039
 
-◾ 오픈AI·앤트로픽, AI 안전·속도조절 재차 촉구…＇인류 통제 상실＇ 경고
-https://www.etnews.com/20261201000345
+◾ AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출
+https://www.aitimes.com/news/articleView.html?idxno=218023
 
 📚 간행물
-◾ [ AI Policy Insights 2026-8 ] AI 시대, 디지털 소비시장의 위험과 대응
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30246&parentSeq=30246
+◾ 민간주도 우주산업 전환을 위한 단계형 정부 조달체계 도입 방안
+https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=383&cateCont=A0501&cbIdx=0&searchKey=
 
-◾ AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30245&parentSeq=30245
+◾ 글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]
+https://www.iitp.kr/web/lay1/program/S1T62C66/itfind/view.do?seq=1411&cpage=1&rows=10&searchTarget=all
 
-◾ [디지털서비스 이슈리포트2026-11] 적게 먹고 필요한 만큼 빠른 칩, 국산 NPU
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30244&parentSeq=30244
+◾ 월드모델, 가상 학습에서 실제 행동까지 外 [IITP 디지털 아웃룩 2026-11월호]
+https://www.iitp.kr/web/lay1/program/S1T62C67/itfind/view.do?seq=02-001-261202-000001&cpage=1&rows=10&searchTarget=all
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

@@ -1,256 +1,255 @@
 [
   {
-    "title": "“국방반도체법, 첨단강군 건설 뒷받침”",
-    "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTU5OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "title": "미래 안보환경 대응 AI 접목 전략 공유",
+    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTY3OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
     "site": "MND",
     "category": "국방",
-    "score": 5,
-    "reason": "국방반도체법 시행으로 국방 분야 AI 및 첨단 기술 생태계 조성 가속화",
+    "score": 4,
+    "reason": "국방부가 미래 전장 환경 변화에 대응하기 위한 AI 접목 전략을 공유함.",
     "keywords": [
-      "국방반도체법",
-      "첨단강군"
+      "국방부",
+      "AI 전략"
     ]
   },
   {
-    "title": "정예 드론 전사 양성 ‘백두 교육장’ 개장",
-    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTYwNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
-    "category": "육군",
+    "title": "구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43001",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 3,
+    "reason": "구루이엔티가 美 아이노스와 피지컬 AI 기술을 공동 개발하며 글로벌 시장 진출.",
+    "keywords": [
+      "구루이엔티",
+      "피지컬 AI"
+    ]
+  },
+  {
+    "title": "씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42996",
+    "site": "AINEWS",
+    "category": "민간",
     "score": 4,
-    "reason": "육군의 정예 드론 전사 양성을 위한 전문 교육장 개장 및 운영 시작",
+    "reason": "씨큐비스타가 AI 에이전트를 악용한 데이터 유출을 실시간으로 탐지하는 보안 솔루션을 출시함.",
+    "keywords": [
+      "씨큐비스타",
+      "AI 에이전트",
+      "보안"
+    ]
+  },
+  {
+    "title": "유럽연합, AI 에이전트 활용 자율 사이버 공격 사례 공개…국가 기반시설 보안에 새로운 위협",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42990",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 4,
+    "reason": "유럽연합이 AI 에이전트를 활용한 자율 사이버 공격 사례를 공개하며 국가 보안 위협 경고.",
+    "keywords": [
+      "EU",
+      "AI 에이전트",
+      "사이버보안"
+    ]
+  },
+  {
+    "title": "ETRI-KOSA, 피지컬 AI 표준화부터 기술사업화까지…AI·SW 산업 경쟁력 강화 맞손",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42985",
+    "site": "AINEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "ETRI와 KOSA가 피지컬 AI 표준화 및 기술 사업화를 위한 업무협약을 체결.",
+    "keywords": [
+      "ETRI",
+      "KOSA",
+      "피지컬 AI"
+    ]
+  },
+  {
+    "title": "('26. 12. 02.) 국가인공지능전략위원회  『글로벌 AI 전략적 협력 TF』 출범",
+    "link": "https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1176",
+    "site": "AIKOREA",
+    "category": "기관",
+    "score": 5,
+    "reason": "국가인공지능전략위원회 내 글로벌 AI 전략 협력을 위한 TF가 공식 출범함.",
+    "keywords": [
+      "국가인공지능전략위원회",
+      "글로벌 AI"
+    ]
+  },
+  {
+    "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "오픈AI의 차세대 모델 'GPT-6.2'가 정교하게 설계된 해킹 시도를 단시간에 돌파함.",
+    "keywords": [
+      "오픈AI",
+      "GPT-6.2",
+      "사이버보안"
+    ]
+  },
+  {
+    "title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218023",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 3,
+    "reason": "AI를 활용한 사이버 공격이 전 세계 정부 기관을 대상으로 확산되어 데이터 유출 사례 발생.",
+    "keywords": [
+      "AI 공격",
+      "데이터 유출"
+    ]
+  },
+  {
+    "title": "국가AI전략위, 한국형 AI 브랜딩 시동…글로벌 의제 리딩한다",
+    "link": "https://www.etnews.com/20261202000478",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "국가인공지능전략위원회가 한국형 AI 브랜딩을 통해 글로벌 AI 의제 주도권을 강화함.",
+    "keywords": [
+      "국가인공지능전략위원회",
+      "K-AI"
+    ]
+  },
+  {
+    "title": "KOSA, ETRI와 AI 기술 표준화 업무협약…산업계 의견 발굴",
+    "link": "https://www.etnews.com/20261202000474",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 3,
+    "reason": "KOSA와 ETRI가 AI 기술 표준화를 위한 협약을 체결하여 산업계 의견 반영 체계 마련.",
+    "keywords": [
+      "KOSA",
+      "ETRI",
+      "AI 표준화"
+    ]
+  },
+  {
+    "title": "피지컬 AI 학습비 낮출 ＇1인칭 영상＇ 가공 경쟁 본격화",
+    "link": "https://www.etnews.com/20261202000235",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "피지컬 AI 학습 효율을 높이는 1인칭 영상 가공 기술 경쟁이 심화되고 있음.",
+    "keywords": [
+      "피지컬 AI",
+      "데이터 가공"
+    ]
+  },
+  {
+    "title": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고",
+    "link": "https://www.etnews.com/20261202000353",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "메타의 AI 에이전트 서비스 '뮤즈'가 국내 상륙하며 시장 경쟁이 가속화될 전망.",
+    "keywords": [
+      "메타",
+      "AI 에이전트",
+      "뮤즈"
+    ]
+  },
+  {
+    "title": "차단해도 되살아나는 불법사이트…AI ＇디지털 지문＇으로 추적",
+    "link": "https://www.etnews.com/20261202000340",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "정부가 AI 기술을 활용해 디지털 지문 기반으로 불법 사이트를 효과적으로 추적함.",
+    "keywords": [
+      "과기정통부",
+      "불법사이트",
+      "AI 추적"
+    ]
+  },
+  {
+    "title": "식약처, ＇심비＇로 의약품 허가·심사 AI 시대 연다…2028년 전 분야 적용",
+    "link": "https://www.etnews.com/20261202000308",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "식약처가 의약품 심사에 AI를 도입하여 허가 업무의 자동화 및 효율화를 추진.",
+    "keywords": [
+      "식약처",
+      "의약품 심사",
+      "심비"
+    ]
+  },
+  {
+    "title": "AI 해킹방어대회 성료…안랩 ＇드로퍼＇팀 종합우승",
+    "link": "https://www.etnews.com/20261202000241",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 3,
+    "reason": "AI 기술 확산에 따른 보안 위협 대응을 위해 AI 해킹방어대회를 성공적으로 개최함.",
+    "keywords": [
+      "AI 보안",
+      "해킹방어대회"
+    ]
+  },
+  {
+    "title": "“기업 AI 성과, 모델 성능·예산보다 보안·데이터 관리가 중요”",
+    "link": "https://www.etnews.com/20261202000234",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "기업 AI 도입 시 모델 성능보다 보안과 데이터 관리 역량이 성패를 좌우함을 강조.",
+    "keywords": [
+      "기업 AI",
+      "보안",
+      "데이터 관리"
+    ]
+  },
+  {
+    "title": "바닷속 탐지하던 눈, 이제는 디지털 공간 속 흔적 찾는다",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261203/1/ATCE_CTGR_0020030015/view.do;JSESSIONID_kookbnagWEB=MgQ3lfmFxjp6pES0JTO190ZcgGYykgTpwlVGer6SnNQPcA2OWZs9!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 4,
+    "reason": "해군이 데이터 융합 및 디지털 공간에서의 작전 흔적 탐지 역량을 강화하고 있음.",
+    "keywords": [
+      "해군",
+      "데이터 융합",
+      "디지털 탐지"
+    ]
+  },
+  {
+    "title": "함께 날아오른 ‘부자 드론전사’",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261203/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=MgQ3lfmFxjp6pES0JTO190ZcgGYykgTpwlVGer6SnNQPcA2OWZs9!965578293",
+    "site": "kookbang",
+    "category": "육군",
+    "score": 3,
+    "reason": "육군 드론 전사들이 AI와 결합한 무인 체계 활용 역량을 키우며 성장하고 있음.",
     "keywords": [
       "육군",
       "드론 전사",
-      "백두 교육장"
+      "무인 체계"
     ]
   },
   {
-    "title": "『화이트햇 2026』 콘테스트 시상식 및 콘퍼런스",
-    "link": "https://www.mnd.go.kr/mnd/167/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDUlMkZEUElNXzEyNTU4OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
-    "category": "국방",
-    "score": 4,
-    "reason": "국방 사이버안보 역량 강화를 위한 콘테스트 및 컨퍼런스 개최",
-    "keywords": [
-      "사이버안보",
-      "화이트햇"
-    ]
-  },
-  {
-    "title": "조달청, AI 제품 공공조달 진입 문턱 낮춘다…2027년 AI 전문 심사 분야 신설",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42973",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "AI 제품의 공공조달 진입 장벽 완화 및 전문 심사 체계 구축",
-    "keywords": [
-      "조달청",
-      "공공조달",
-      "AI 전문 심사"
-    ]
-  },
-  {
-    "title": "휴리엇 로보틱스, 발전소 순찰로봇에 국산 AI 반도체 적용…처리 속도 최대 16배 향상",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42972",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "발전소 순찰로봇에 국산 AI 반도체를 적용하여 처리 속도 16배 개선",
-    "keywords": [
-      "휴리엇 로보틱스",
-      "AI 반도체"
-    ]
-  },
-  {
-    "title": "〃AI 에이전트가 스스로 안전장치 해제 못한다!〃…캐나다, 국가 차원의 AI 에이전트 격리 기술 지침 공개",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42970",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "AI 에이전트의 안전한 활용을 위한 국가적 격리 기술 지침 수립",
-    "keywords": [
-      "캐나다",
-      "AI 에이전트",
-      "안전지침"
-    ]
-  },
-  {
-    "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217998",
-    "site": "AITIMES",
-    "category": "민간",
-    "score": 4,
-    "reason": "크래프톤이 자체 AI 인프라 확장을 위해 5000억 규모 데이터센터 투자",
-    "keywords": [
-      "크래프톤",
-      "AI 데이터센터"
-    ]
-  },
-  {
-    "title": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217992",
-    "site": "AITIMES",
-    "category": "민간",
-    "score": 4,
-    "reason": "LG전자의 이족보행 휴머노이드 로봇 개발 완료 및 CES 공개 예정",
-    "keywords": [
-      "LG전자",
-      "휴머노이드",
-      "로봇"
-    ]
-  },
-  {
-    "title": "중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217982",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "중국 정부의 군사 활용 가능 로봇 수출 통제 및 핵심 기술 규제",
-    "keywords": [
-      "중국",
-      "로봇 수출",
-      "기술 통제"
-    ]
-  },
-  {
-    "title": "금융위, AI 산업에 매년 10조원 공급…고보안 금융사 망분리 해제 추진",
-    "link": "https://www.etnews.com/20261201000211",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 5,
-    "reason": "금융위, 매년 10조 원 규모 지원 및 금융권 망분리 해제 추진",
-    "keywords": [
-      "금융위원회",
-      "AI 산업",
-      "망분리"
-    ]
-  },
-  {
-    "title": "한화시스템, ＇국방 특화 LLM＇ 사업 수주…차세대 KCCS 탑재",
-    "link": "https://www.etnews.com/20261201000284",
-    "site": "ETNEWS",
-    "category": "국방",
-    "score": 5,
-    "reason": "한화시스템이 국방 특화 LLM을 수주하여 차세대 지휘통제체계 고도화 기대",
-    "keywords": [
-      "한화시스템",
-      "국방 특화 LLM",
-      "KCCS"
-    ]
-  },
-  {
-    "title": "[부산 온디바이스 AI 서비스 실증·확산 사업] 〈중〉＇해안 감시 온디바이스 AI 수상드론＇ 군집 기동 성공",
-    "link": "https://www.etnews.com/20261201000071",
-    "site": "ETNEWS",
-    "category": "육군",
-    "score": 4,
-    "reason": "해안 감시용 AI 수상드론의 군집 기동 성공으로 차세대 감시체계 기술력 입증",
-    "keywords": [
-      "온디바이스 AI",
-      "수상드론",
-      "군집 기동"
-    ]
-  },
-  {
-    "title": "[데이터센터 서밋 in 충청] 네이버클라우드, ＇각 세종＇ 글로벌 AI 팩토리로 진화",
-    "link": "https://www.etnews.com/20261201000167",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "네이버클라우드의 '각 세종' 데이터센터를 글로벌 AI 팩토리로 고도화하는 계획 발표",
-    "keywords": [
-      "네이버클라우드",
-      "각 세종",
-      "AI 팩토리"
-    ]
-  },
-  {
-    "title": "[데이터센터 서밋 in 충청] AICA, 국산 NPU 기반 대규모 컴퓨팅센터 구축한다",
-    "link": "https://www.etnews.com/20261201000181",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "AICA가 국산 NPU를 기반으로 한 대규모 AI 컴퓨팅 인프라 구축 추진",
-    "keywords": [
-      "AICA",
-      "NPU",
-      "AI 컴퓨팅"
-    ]
-  },
-  {
-    "title": "오픈AI·앤트로픽, AI 안전·속도조절 재차 촉구…＇인류 통제 상실＇ 경고",
-    "link": "https://www.etnews.com/20261201000345",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "오픈AI와 앤트로픽이 AI 안전과 속도 조절의 필요성을 재차 경고함",
-    "keywords": [
-      "오픈AI",
-      "앤트로픽",
-      "AI 안전"
-    ]
-  },
-  {
-    "title": "삼성 ＇AI 글라스＇ 국내서도 만난다…·젠틀몬스터, 5개 매장서 체험존",
-    "link": "https://www.etnews.com/20261201000358",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "삼성전자가 AI 글라스 체험존을 확대하며 온디바이스 AI 시장 확대 가속화",
-    "keywords": [
-      "삼성전자",
-      "AI 글라스",
-      "온디바이스 AI"
-    ]
-  },
-  {
-    "title": "[AIx소프트웨이브 2026] 솔트룩스, ＇AI 에이전트 유니버스＇ 공개",
-    "link": "https://www.etnews.com/20261201000283",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "솔트룩스가 'AI 에이전트 유니버스'를 공개하며 에이전트 시장 경쟁력 강화",
-    "keywords": [
-      "솔트룩스",
-      "AI 에이전트"
-    ]
-  },
-  {
-    "title": "클라우데라, 데이터 옮기지 않고 AI 에이전트 활용하는 ＇마우이＇ 출시",
-    "link": "https://www.etnews.com/20261201000196",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "클라우데라가 데이터 이동 없이 AI 에이전트를 운용하는 '마우이' 출시",
-    "keywords": [
-      "클라우데라",
-      "AI 에이전트",
-      "데이터 보안"
-    ]
-  },
-  {
-    "title": "과기정통부, 정보보호 인재혁신협의체 출범…보안 인재 양성 지원",
-    "link": "https://www.etnews.com/20261201000337",
-    "site": "ETNEWS",
+    "title": "고속열차 예매, 한국철도와 「모두의 인공지능」이 손잡는다",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188031&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
     "category": "기관",
     "score": 3,
-    "reason": "과기정통부, 정보보호 인재혁신협의체 출범으로 AI 보안 역량 강화 추진",
+    "reason": "철도 예매 서비스에 '모두의 AI'를 결합해 대국민 AI 서비스 접근성을 높임.",
+    "keywords": [
+      "모두의 AI",
+      "철도",
+      "공공 AI"
+    ]
+  },
+  {
+    "title": "전국민 인공지능 서비스 「모두의 AI」로 확정",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188032&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 4,
+    "reason": "전 국민 대상 인공지능 서비스 '모두의 AI'를 공식 확정하고 정책 추진.",
     "keywords": [
       "과기정통부",
-      "정보보호",
-      "보안 인재"
-    ]
-  },
-  {
-    "title": "충북 오송에 국내 첫 AI·바이오 영재학교…2029년 문 연다",
-    "link": "https://www.etnews.com/20261201000103",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "충북 오송에 AI 및 바이오 특화 영재학교 설립 추진으로 미래 인재 양성",
-    "keywords": [
-      "AI 영재학교",
-      "인재 양성"
+      "모두의 AI",
+      "공공 서비스"
     ]
   }
 ]
