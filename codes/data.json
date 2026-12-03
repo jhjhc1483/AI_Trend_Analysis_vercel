@@ -47199,5 +47199,599 @@
       ]
     },
     "briefing": "- 유럽연합이 AI 에이전트를 활용한 자율 사이버 공격 사례를 공개하며 국가 기반시설에 대한 새로운 보안 위협을 경고했습니다.\n- 국방 분야에서 미래 안보 환경 변화에 대응하기 위해 AI 기술을 접목한 전략을 공유하는 자리가 마련되었습니다.\n- 불법 사이트 추적 기술을 고도화하기 위해 AI 기반의 디지털 지문을 활용하는 방안이 논의되었습니다."
+  },
+  "26.12.04": {
+    "ai_pick": [
+      {
+        "title": "드론 비행장·AI 기반 훈련장 단계적 구축",
+        "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTc1MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 5,
+        "reason": "군 시설 내 드론 비행장 및 AI 훈련장 구축 계획 발표",
+        "keywords": [
+          "드론",
+          "AI 훈련장",
+          "국방부"
+        ]
+      },
+      {
+        "title": "사격 표적지 자동채점·체력검정 자동화…장병의 아이디어 빛났다",
+        "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNTc1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "육군",
+        "score": 4,
+        "reason": "사격 및 체력 검정 자동화 등 장병 주도 AI 아이디어 구현",
+        "keywords": [
+          "자동채점",
+          "AI 체력검정",
+          "국방 혁신"
+        ]
+      },
+      {
+        "title": "드론 파괴하지 않고 ‘눈’ 멀게 한다…도이치텔레콤, 방산 기술기업 바네아 디펜스와 AI 기반 광학 드론 방어체계 구축",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43031",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "AI 기반 광학 드론 방어체계 구축 기술 개발 사례",
+        "keywords": [
+          "드론 방어",
+          "방산 AI",
+          "바네아 디펜스"
+        ]
+      },
+      {
+        "title": "〃AI발 암호체계 위협에 양자내성암호 전환 가속 촉구〃...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43024",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "초지능 AI 위협에 대비한 글로벌 빅테크의 양자내성암호 전환",
+        "keywords": [
+          "양자내성암호",
+          "AI 보안",
+          "글로벌 빅테크"
+        ]
+      },
+      {
+        "title": "미국 정부 〃AI 암호학 연구, 당장 위협 없어〃...양자내성암호 전환 가속",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218066",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "미국 정부의 AI 암호학 위협 경고 및 대응 정책",
+        "keywords": [
+          "AI 보안",
+          "미국 정부",
+          "양자내성암호"
+        ]
+      },
+      {
+        "title": "과기정통부, 내년 세계 최고 수준 AI 확보에 9.4조 투입",
+        "link": "https://www.etnews.com/20261203000513",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "2027년 세계 최고 수준 AI 확보를 위한 정부 예산 투입",
+        "keywords": [
+          "과기정통부",
+          "AI 예산",
+          "국가 AI 전략"
+        ]
+      },
+      {
+        "title": "현대모비스, CES 2027서 로보틱스 부품 공개…피지컬AI로 영토 확장",
+        "link": "https://www.etnews.com/20261203000503",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "현대모비스, CES 2027서 로보틱스 및 피지컬 AI 부품 공개",
+        "keywords": [
+          "현대모비스",
+          "피지컬 AI",
+          "로보틱스"
+        ]
+      },
+      {
+        "title": "경제·산업 8단체, AI로봇 공공보급 예산 3100억원 확정 환영",
+        "link": "https://www.etnews.com/20261203000441",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "정부의 AI 로봇 공공보급 예산 3100억원 확정",
+        "keywords": [
+          "AI 로봇",
+          "공공보급",
+          "정부 예산"
+        ]
+      },
+      {
+        "title": "지식재산처, ＇지식안보 협의체＇ 출범…AI가 키운 지식 국가안보가 지킨다",
+        "link": "https://www.etnews.com/20261203000067",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "지식재산처 지식안보 협의체 출범을 통한 AI 지식 보호",
+        "keywords": [
+          "지식안보",
+          "AI 보호",
+          "지식재산처"
+        ]
+      },
+      {
+        "title": "[정보통신 미래모임] “AI 시대 창과 방패의 균형 깨졌다”…보안 해법은",
+        "link": "https://www.etnews.com/20261203000005",
+        "site": "ETNEWS",
+        "category": "기타",
+        "score": 3,
+        "reason": "AI 시대의 사이버 보안 균형과 방어 전략에 대한 시사점",
+        "keywords": [
+          "AI 보안",
+          "사이버 공격",
+          "정보통신"
+        ]
+      },
+      {
+        "title": "李대통령 “사이버 보안, 국가 핵심 안보 영역…차르 논의 속도 내야”",
+        "link": "https://www.etnews.com/20261203000389",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "국가 사이버 안보 체계 강화를 위해 차르(컨트롤타워) 구축을 지시함",
+        "keywords": [
+          "사이버보안",
+          "국가안보",
+          "컨트롤타워"
+        ]
+      },
+      {
+        "title": "국산 AI반도체, 글로벌 진출 길 넓힌다…＇AI반도체 검증센터＇ 개소",
+        "link": "https://www.etnews.com/20261203000368",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "국산 AI 반도체의 글로벌 경쟁력 확보를 위한 검증센터가 개소함",
+        "keywords": [
+          "AI반도체",
+          "검증센터",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "[AIx소프트웨이브 2026] 하정우 부위원장 “에이전트 전환, SW 산업에 새 기회…R&D·제도 지원”",
+        "link": "https://www.etnews.com/20261203000333",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "AI 에이전트 전환이 SW 산업의 새로운 기회가 될 것으로 전망함",
+        "keywords": [
+          "AI에이전트",
+          "하정우",
+          "SW산업"
+        ]
+      },
+      {
+        "title": "[825조 슈퍼예산]내년 정부 R&D 예산, 역대 최대 39.4조…“과학기술로 대한민국 대도약”",
+        "link": "https://www.etnews.com/20261203000280",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "2027년 정부 R&D 예산이 역대 최대 규모인 39.4조 원으로 확정됨",
+        "keywords": [
+          "R&D예산",
+          "과학기술",
+          "정부정책"
+        ]
+      },
+      {
+        "title": "[2027 SK그룹 임원인사·조직개편] SK AX, 피지컬 AI 전담 조직 신설·FDE 신설…AX 경쟁력 강화",
+        "link": "https://www.etnews.com/20261203000275",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "SK그룹이 피지컬 AI 전담 조직을 신설하여 경쟁력 강화에 나섬",
+        "keywords": [
+          "SK",
+          "피지컬AI",
+          "조직개편"
+        ]
+      },
+      {
+        "title": "“AI시대, 과학기술정책도 과학적으로 수립”…과기정통부, 메타사이언스 기획 착수",
+        "link": "https://www.etnews.com/20261203000204",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "AI 시대 과학기술 정책 수립의 과학화를 위한 메타사이언스 기획 추진",
+        "keywords": [
+          "메타사이언스",
+          "과학기술정책",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "손으로 끼우던 볼트, 이제 AI 로봇이…창원산단 DX→AX 전환 시동",
+        "link": "https://www.etnews.com/20261202000533",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "창원산단의 DX에서 AX로의 전환을 위한 AI 로봇 도입 본격화",
+        "keywords": [
+          "창원산단",
+          "AX",
+          "AI로봇"
+        ]
+      },
+      {
+        "title": "SK텔레콤, CIC 없애고 ＇사업총괄＇ 체제로…통신·AI 한데 묶는다",
+        "link": "https://www.etnews.com/20261203000268",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "SK텔레콤이 통신과 AI를 결합하는 사업총괄 체제로 조직을 개편함",
+        "keywords": [
+          "SK텔레콤",
+          "AI",
+          "조직개편"
+        ]
+      },
+      {
+        "title": "KT, 글로벌 AI 추론 시장서 한 달 만에 5000억 토큰 처리",
+        "link": "https://www.etnews.com/20261203000243",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "KT가 글로벌 AI 추론 시장에서 대규모 토큰 처리를 기록하며 경쟁력 입증",
+        "keywords": [
+          "KT",
+          "AI추론",
+          "글로벌시장"
+        ]
+      },
+      {
+        "title": "인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188047&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 5,
+        "reason": "인공지능 및 첨단과학기술 분야에 대한 범정부 차원의 본격적인 투자 선언",
+        "keywords": [
+          "인공지능",
+          "첨단과학기술",
+          "정부투자"
+        ]
+      },
+      {
+        "title": "2027 AI·ICT 10대 이슈",
+        "link": "https://www.iitp.kr/web/lay1/program/S1T62C69/itfind/view.do?seq=02-001-261203-000024&cpage=1&rows=10&searchTarget=all",
+        "site": "IITP",
+        "category": "간행물",
+        "score": 5,
+        "reason": "AI 및 ICT 기술의 미래 전망과 핵심 이슈를 분석하여 연구 개발 방향 수립에 필수적임.",
+        "keywords": [
+          "AI",
+          "ICT",
+          "기술 전망"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-04T05:47:01+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-03",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 62
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 196,
+        "publications": 2
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 23
+      },
+      "selected": {
+        "articles": 20,
+        "publications": 1
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "드론 비행장·AI 기반 훈련장 단계적 구축",
+          "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTc1MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 5,
+          "reason": "군 시설 내 드론 비행장 및 AI 훈련장 구축 계획 발표",
+          "keywords": [
+            "드론",
+            "AI 훈련장",
+            "국방부"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "사격 표적지 자동채점·체력검정 자동화…장병의 아이디어 빛났다",
+          "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNTc1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "육군",
+          "score": 4,
+          "reason": "사격 및 체력 검정 자동화 등 장병 주도 AI 아이디어 구현",
+          "keywords": [
+            "자동채점",
+            "AI 체력검정",
+            "국방 혁신"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "드론 파괴하지 않고 ‘눈’ 멀게 한다…도이치텔레콤, 방산 기술기업 바네아 디펜스와 AI 기반 광학 드론 방어체계 구축",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43031",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "AI 기반 광학 드론 방어체계 구축 기술 개발 사례",
+          "keywords": [
+            "드론 방어",
+            "방산 AI",
+            "바네아 디펜스"
+          ]
+        },
+        {
+          "title": "〃AI발 암호체계 위협에 양자내성암호 전환 가속 촉구〃...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43024",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "초지능 AI 위협에 대비한 글로벌 빅테크의 양자내성암호 전환",
+          "keywords": [
+            "양자내성암호",
+            "AI 보안",
+            "글로벌 빅테크"
+          ]
+        },
+        {
+          "title": "미국 정부 〃AI 암호학 연구, 당장 위협 없어〃...양자내성암호 전환 가속",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218066",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "미국 정부의 AI 암호학 위협 경고 및 대응 정책",
+          "keywords": [
+            "AI 보안",
+            "미국 정부",
+            "양자내성암호"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "과기정통부, 내년 세계 최고 수준 AI 확보에 9.4조 투입",
+          "link": "https://www.etnews.com/20261203000513",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "2027년 세계 최고 수준 AI 확보를 위한 정부 예산 투입",
+          "keywords": [
+            "과기정통부",
+            "AI 예산",
+            "국가 AI 전략"
+          ]
+        },
+        {
+          "title": "경제·산업 8단체, AI로봇 공공보급 예산 3100억원 확정 환영",
+          "link": "https://www.etnews.com/20261203000441",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "정부의 AI 로봇 공공보급 예산 3100억원 확정",
+          "keywords": [
+            "AI 로봇",
+            "공공보급",
+            "정부 예산"
+          ]
+        },
+        {
+          "title": "지식재산처, ＇지식안보 협의체＇ 출범…AI가 키운 지식 국가안보가 지킨다",
+          "link": "https://www.etnews.com/20261203000067",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "지식재산처 지식안보 협의체 출범을 통한 AI 지식 보호",
+          "keywords": [
+            "지식안보",
+            "AI 보호",
+            "지식재산처"
+          ]
+        },
+        {
+          "title": "李대통령 “사이버 보안, 국가 핵심 안보 영역…차르 논의 속도 내야”",
+          "link": "https://www.etnews.com/20261203000389",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "국가 사이버 안보 체계 강화를 위해 차르(컨트롤타워) 구축을 지시함",
+          "keywords": [
+            "사이버보안",
+            "국가안보",
+            "컨트롤타워"
+          ]
+        },
+        {
+          "title": "국산 AI반도체, 글로벌 진출 길 넓힌다…＇AI반도체 검증센터＇ 개소",
+          "link": "https://www.etnews.com/20261203000368",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "국산 AI 반도체의 글로벌 경쟁력 확보를 위한 검증센터가 개소함",
+          "keywords": [
+            "AI반도체",
+            "검증센터",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "[825조 슈퍼예산]내년 정부 R&D 예산, 역대 최대 39.4조…“과학기술로 대한민국 대도약”",
+          "link": "https://www.etnews.com/20261203000280",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "2027년 정부 R&D 예산이 역대 최대 규모인 39.4조 원으로 확정됨",
+          "keywords": [
+            "R&D예산",
+            "과학기술",
+            "정부정책"
+          ]
+        },
+        {
+          "title": "“AI시대, 과학기술정책도 과학적으로 수립”…과기정통부, 메타사이언스 기획 착수",
+          "link": "https://www.etnews.com/20261203000204",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "AI 시대 과학기술 정책 수립의 과학화를 위한 메타사이언스 기획 추진",
+          "keywords": [
+            "메타사이언스",
+            "과학기술정책",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188047&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 5,
+          "reason": "인공지능 및 첨단과학기술 분야에 대한 범정부 차원의 본격적인 투자 선언",
+          "keywords": [
+            "인공지능",
+            "첨단과학기술",
+            "정부투자"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "현대모비스, CES 2027서 로보틱스 부품 공개…피지컬AI로 영토 확장",
+          "link": "https://www.etnews.com/20261203000503",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "현대모비스, CES 2027서 로보틱스 및 피지컬 AI 부품 공개",
+          "keywords": [
+            "현대모비스",
+            "피지컬 AI",
+            "로보틱스"
+          ]
+        },
+        {
+          "title": "[AIx소프트웨이브 2026] 하정우 부위원장 “에이전트 전환, SW 산업에 새 기회…R&D·제도 지원”",
+          "link": "https://www.etnews.com/20261203000333",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "AI 에이전트 전환이 SW 산업의 새로운 기회가 될 것으로 전망함",
+          "keywords": [
+            "AI에이전트",
+            "하정우",
+            "SW산업"
+          ]
+        },
+        {
+          "title": "[2027 SK그룹 임원인사·조직개편] SK AX, 피지컬 AI 전담 조직 신설·FDE 신설…AX 경쟁력 강화",
+          "link": "https://www.etnews.com/20261203000275",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "SK그룹이 피지컬 AI 전담 조직을 신설하여 경쟁력 강화에 나섬",
+          "keywords": [
+            "SK",
+            "피지컬AI",
+            "조직개편"
+          ]
+        },
+        {
+          "title": "손으로 끼우던 볼트, 이제 AI 로봇이…창원산단 DX→AX 전환 시동",
+          "link": "https://www.etnews.com/20261202000533",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "창원산단의 DX에서 AX로의 전환을 위한 AI 로봇 도입 본격화",
+          "keywords": [
+            "창원산단",
+            "AX",
+            "AI로봇"
+          ]
+        },
+        {
+          "title": "SK텔레콤, CIC 없애고 ＇사업총괄＇ 체제로…통신·AI 한데 묶는다",
+          "link": "https://www.etnews.com/20261203000268",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "SK텔레콤이 통신과 AI를 결합하는 사업총괄 체제로 조직을 개편함",
+          "keywords": [
+            "SK텔레콤",
+            "AI",
+            "조직개편"
+          ]
+        },
+        {
+          "title": "KT, 글로벌 AI 추론 시장서 한 달 만에 5000억 토큰 처리",
+          "link": "https://www.etnews.com/20261203000243",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "KT가 글로벌 AI 추론 시장에서 대규모 토큰 처리를 기록하며 경쟁력 입증",
+          "keywords": [
+            "KT",
+            "AI추론",
+            "글로벌시장"
+          ]
+        }
+      ],
+      "기타": [
+        {
+          "title": "[정보통신 미래모임] “AI 시대 창과 방패의 균형 깨졌다”…보안 해법은",
+          "link": "https://www.etnews.com/20261203000005",
+          "site": "ETNEWS",
+          "category": "기타",
+          "score": 3,
+          "reason": "AI 시대의 사이버 보안 균형과 방어 전략에 대한 시사점",
+          "keywords": [
+            "AI 보안",
+            "사이버 공격",
+            "정보통신"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "2027 AI·ICT 10대 이슈",
+          "link": "https://www.iitp.kr/web/lay1/program/S1T62C69/itfind/view.do?seq=02-001-261203-000024&cpage=1&rows=10&searchTarget=all",
+          "site": "IITP",
+          "category": "간행물",
+          "score": 5,
+          "reason": "AI 및 ICT 기술의 미래 전망과 핵심 이슈를 분석하여 연구 개발 방향 수립에 필수적임.",
+          "keywords": [
+            "AI",
+            "ICT",
+            "기술 전망"
+          ]
+        }
+      ]
+    }
   }
 }

@@ -1,80 +1,75 @@
-📢26.12.03 AI 일일 동향📢
+📢26.12.04 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 미래 안보환경 대응 AI 접목 전략 공유
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTY3OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ 바닷속 탐지하던 눈, 이제는 디지털 공간 속 흔적 찾는다
-https://kookbang.dema.mil.kr/newsWeb/20261203/1/ATCE_CTGR_0020030015/view.do;JSESSIONID_kookbnagWEB=MgQ3lfmFxjp6pES0JTO190ZcgGYykgTpwlVGer6SnNQPcA2OWZs9!965578293
+◾ 드론 비행장·AI 기반 훈련장 단계적 구축
+https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTc1MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
 [육군]
-◾ 함께 날아오른 ‘부자 드론전사’
-https://kookbang.dema.mil.kr/newsWeb/20261203/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=MgQ3lfmFxjp6pES0JTO190ZcgGYykgTpwlVGer6SnNQPcA2OWZs9!965578293
+◾ 사격 표적지 자동채점·체력검정 자동화…장병의 아이디어 빛났다
+https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNTc1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
 [민간]
-◾ 구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대
-https://www.aitimes.kr/news/articleView.html?idxno=43001
+◾ 현대모비스, CES 2027서 로보틱스 부품 공개…피지컬AI로 영토 확장
+https://www.etnews.com/20261203000503
 
-◾ 씨큐비스타, AI 에이전트 악용 데이터 유출까지 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시
-https://www.aitimes.kr/news/articleView.html?idxno=42996
+◾ [AIx소프트웨이브 2026] 하정우 부위원장 “에이전트 전환, SW 산업에 새 기회…R&D·제도 지원”
+https://www.etnews.com/20261203000333
 
-◾ 피지컬 AI 학습비 낮출 ＇1인칭 영상＇ 가공 경쟁 본격화
-https://www.etnews.com/20261202000235
+◾ [2027 SK그룹 임원인사·조직개편] SK AX, 피지컬 AI 전담 조직 신설·FDE 신설…AX 경쟁력 강화
+https://www.etnews.com/20261203000275
 
-◾ 메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고
-https://www.etnews.com/20261202000353
+◾ 손으로 끼우던 볼트, 이제 AI 로봇이…창원산단 DX→AX 전환 시동
+https://www.etnews.com/20261202000533
 
-◾ “기업 AI 성과, 모델 성능·예산보다 보안·데이터 관리가 중요”
-https://www.etnews.com/20261202000234
+◾ SK텔레콤, CIC 없애고 ＇사업총괄＇ 체제로…통신·AI 한데 묶는다
+https://www.etnews.com/20261203000268
+
+◾ KT, 글로벌 AI 추론 시장서 한 달 만에 5000억 토큰 처리
+https://www.etnews.com/20261203000243
 
 [기관]
-◾ ETRI-KOSA, 피지컬 AI 표준화부터 기술사업화까지…AI·SW 산업 경쟁력 강화 맞손
-https://www.aitimes.kr/news/articleView.html?idxno=42985
+◾ 과기정통부, 내년 세계 최고 수준 AI 확보에 9.4조 투입
+https://www.etnews.com/20261203000513
 
-◾ ('26. 12. 02.) 국가인공지능전략위원회  『글로벌 AI 전략적 협력 TF』 출범
-https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1176
+◾ 경제·산업 8단체, AI로봇 공공보급 예산 3100억원 확정 환영
+https://www.etnews.com/20261203000441
 
-◾ 국가AI전략위, 한국형 AI 브랜딩 시동…글로벌 의제 리딩한다
-https://www.etnews.com/20261202000478
+◾ 지식재산처, ＇지식안보 협의체＇ 출범…AI가 키운 지식 국가안보가 지킨다
+https://www.etnews.com/20261203000067
 
-◾ KOSA, ETRI와 AI 기술 표준화 업무협약…산업계 의견 발굴
-https://www.etnews.com/20261202000474
+◾ 李대통령 “사이버 보안, 국가 핵심 안보 영역…차르 논의 속도 내야”
+https://www.etnews.com/20261203000389
 
-◾ 차단해도 되살아나는 불법사이트…AI ＇디지털 지문＇으로 추적
-https://www.etnews.com/20261202000340
+◾ 국산 AI반도체, 글로벌 진출 길 넓힌다…＇AI반도체 검증센터＇ 개소
+https://www.etnews.com/20261203000368
 
-◾ 식약처, ＇심비＇로 의약품 허가·심사 AI 시대 연다…2028년 전 분야 적용
-https://www.etnews.com/20261202000308
+◾ [825조 슈퍼예산]내년 정부 R&D 예산, 역대 최대 39.4조…“과학기술로 대한민국 대도약”
+https://www.etnews.com/20261203000280
 
-◾ AI 해킹방어대회 성료…안랩 ＇드로퍼＇팀 종합우승
-https://www.etnews.com/20261202000241
+◾ “AI시대, 과학기술정책도 과학적으로 수립”…과기정통부, 메타사이언스 기획 착수
+https://www.etnews.com/20261203000204
 
-◾ 고속열차 예매, 한국철도와 「모두의 인공지능」이 손잡는다
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188031&searchOpt=ALL&searchTxt=
-
-◾ 전국민 인공지능 서비스 「모두의 AI」로 확정
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188032&searchOpt=ALL&searchTxt=
+◾ 인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188047&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 유럽연합, AI 에이전트 활용 자율 사이버 공격 사례 공개…국가 기반시설 보안에 새로운 위협
-https://www.aitimes.kr/news/articleView.html?idxno=42990
+◾ 드론 파괴하지 않고 ‘눈’ 멀게 한다…도이치텔레콤, 방산 기술기업 바네아 디펜스와 AI 기반 광학 드론 방어체계 구축
+https://www.aitimes.kr/news/articleView.html?idxno=43031
 
-◾ GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파
-https://www.aitimes.com/news/articleView.html?idxno=218039
+◾ 〃AI발 암호체계 위협에 양자내성암호 전환 가속 촉구〃...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명
+https://www.aitimes.kr/news/articleView.html?idxno=43024
 
-◾ AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출
-https://www.aitimes.com/news/articleView.html?idxno=218023
+◾ 미국 정부 〃AI 암호학 연구, 당장 위협 없어〃...양자내성암호 전환 가속
+https://www.aitimes.com/news/articleView.html?idxno=218066
+
+[기타]
+◾ [정보통신 미래모임] “AI 시대 창과 방패의 균형 깨졌다”…보안 해법은
+https://www.etnews.com/20261203000005
 
 📚 간행물
-◾ 민간주도 우주산업 전환을 위한 단계형 정부 조달체계 도입 방안
-https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=383&cateCont=A0501&cbIdx=0&searchKey=
-
-◾ 글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]
-https://www.iitp.kr/web/lay1/program/S1T62C66/itfind/view.do?seq=1411&cpage=1&rows=10&searchTarget=all
-
-◾ 월드모델, 가상 학습에서 실제 행동까지 外 [IITP 디지털 아웃룩 2026-11월호]
-https://www.iitp.kr/web/lay1/program/S1T62C67/itfind/view.do?seq=02-001-261202-000001&cpage=1&rows=10&searchTarget=all
+◾ 2027 AI·ICT 10대 이슈
+https://www.iitp.kr/web/lay1/program/S1T62C69/itfind/view.do?seq=02-001-261203-000024&cpage=1&rows=10&searchTarget=all
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

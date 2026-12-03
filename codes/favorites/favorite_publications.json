@@ -1,41 +1,15 @@
 [
   {
-    "title": "민간주도 우주산업 전환을 위한 단계형 정부 조달체계 도입 방안",
-    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=383&cateCont=A0501&cbIdx=0&searchKey=",
-    "site": "STEPI",
-    "category": "간행물",
-    "score": 4,
-    "reason": "민간 주도 우주 산업 전환과 국방 우주 전략 수립에 필수적입니다.",
-    "keywords": [
-      "우주산업",
-      "국방",
-      "정부조달"
-    ]
-  },
-  {
-    "title": "글로벌 양자산업 생태계 및 공급망 구축 동향 [주간기술동향 2226호]",
-    "link": "https://www.iitp.kr/web/lay1/program/S1T62C66/itfind/view.do?seq=1411&cpage=1&rows=10&searchTarget=all",
+    "title": "2027 AI·ICT 10대 이슈",
+    "link": "https://www.iitp.kr/web/lay1/program/S1T62C69/itfind/view.do?seq=02-001-261203-000024&cpage=1&rows=10&searchTarget=all",
     "site": "IITP",
     "category": "간행물",
     "score": 5,
-    "reason": "차세대 보안 및 연산 기술인 양자 생태계의 전략적 가치가 높습니다.",
+    "reason": "AI 및 ICT 기술의 미래 전망과 핵심 이슈를 분석하여 연구 개발 방향 수립에 필수적임.",
     "keywords": [
-      "양자컴퓨팅",
-      "공급망",
-      "보안"
-    ]
-  },
-  {
-    "title": "월드모델, 가상 학습에서 실제 행동까지 外 [IITP 디지털 아웃룩 2026-11월호]",
-    "link": "https://www.iitp.kr/web/lay1/program/S1T62C67/itfind/view.do?seq=02-001-261202-000001&cpage=1&rows=10&searchTarget=all",
-    "site": "IITP",
-    "category": "간행물",
-    "score": 5,
-    "reason": "AI 월드모델 등 최신 인공지능 기술의 국방 및 무인 시스템 적용이 중요합니다.",
-    "keywords": [
-      "월드모델",
       "AI",
-      "자율주행"
+      "ICT",
+      "기술 전망"
     ]
   }
 ]
