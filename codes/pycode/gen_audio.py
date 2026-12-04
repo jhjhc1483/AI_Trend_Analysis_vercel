@@ -15,6 +15,37 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 # 2. Gemini 설정
 client = genai.Client(api_key=GEMINI_API_KEY)
 
+# 기본 모델이 과부하(503)·한도(429)로 계속 막히면 예비 모델로 전환 (auto_favorites.py와 같은 방식)
+MODELS = ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite', 'gemini-3.5-flash']
+RETRY_WAITS = [30, 60]   # 모델마다 과부하 시 재시도 전 대기(초) → 모델당 최대 3번 시도
+
+
+async def generate(prompt):
+    """MODELS를 차례로 시도해 응답 텍스트를 돌려줌. 모델이 없으면(404) 바로 다음 모델로."""
+    last_error = None
+    for model in MODELS:
+        for n in range(len(RETRY_WAITS) + 1):
+            try:
+                response = client.models.generate_content(model=model, contents=prompt)
+                if model != MODELS[0]:
+                    print(f">>> 예비 모델 {model} 로 생성했습니다.")
+                return response.text
+            except Exception as e:
+                last_error = e
+                msg = str(e)
+                if "404" in msg or "NOT_FOUND" in msg:
+                    print(f"모델 {model} 을(를) 쓸 수 없습니다 ({msg[:80]}). 다음 모델로 넘어갑니다.")
+                    break
+                if not any(c in msg for c in ("429", "503", "500", "UNAVAILABLE", "RESOURCE_EXHAUSTED")):
+                    raise
+                if n < len(RETRY_WAITS):
+                    print(f"API Error ({msg[:30]}) [{model}]. {RETRY_WAITS[n]}초 대기 후 재시도합니다... ({n+1}/{len(RETRY_WAITS)+1})")
+                    await asyncio.sleep(RETRY_WAITS[n])
+                else:
+                    print(f"API Error ({msg[:30]}) [{model}]. 다음 모델로 넘어갑니다.")
+                    await asyncio.sleep(10)
+    raise RuntimeError(f"사용할 수 있는 Gemini 모델이 없습니다. 마지막 오류: {last_error}")
+
 async def main():
     try:
         # 3. 데이터 읽기
@@ -83,21 +114,7 @@ async def main():
         {text_without_urls}
         """
 
-        for attempt in range(max_retries):
-            try:
-                briefing_response = client.models.generate_content(
-                    model='gemini-3.1-flash-lite',
-                    contents=briefing_prompt
-                )
-                briefing_text = briefing_response.text.strip()
-                break
-            except Exception as e:
-                error_msg = str(e)
-                if ("429" in error_msg or "503" in error_msg) and attempt < max_retries - 1:
-                    print(f"API Error (429/503). 60초 대기 후 재시도합니다... ({attempt+1}/{max_retries})")
-                    await asyncio.sleep(60)
-                else:
-                    raise e
+        briefing_text = (await generate(briefing_prompt)).strip()
 
         print(">>> 카톡 공유용 브리핑 JSON 텍스트 생성 완료!")
 
@@ -156,21 +173,7 @@ async def make_audio(text_without_urls, max_retries):
         {text_without_urls}
         """
 
-        for attempt in range(max_retries):
-            try:
-                response = client.models.generate_content(
-                    model='gemini-3.1-flash-lite',
-                    contents=prompt
-                )
-                script = response.text
-                break
-            except Exception as e:
-                error_msg = str(e)
-                if ("429" in error_msg or "503" in error_msg) and attempt < max_retries - 1:
-                    print(f"API Error (429/503). 60초 대기 후 재시도합니다... ({attempt+1}/{max_retries})")
-                    await asyncio.sleep(60)
-                else:
-                    raise e
+        script = await generate(prompt)
         
         script = script.replace("*", "").replace("#", "").replace("-", "").replace('"', "")
         print(f">>> 생성된 대본:\n{script[:100]}...")
