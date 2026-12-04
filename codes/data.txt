@@ -25,18 +25,15 @@ https://www.etnews.com/20261202000533
 ◾ SK텔레콤, CIC 없애고 ＇사업총괄＇ 체제로…통신·AI 한데 묶는다
 https://www.etnews.com/20261203000268
 
-◾ KT, 글로벌 AI 추론 시장서 한 달 만에 5000억 토큰 처리
-https://www.etnews.com/20261203000243
-
 [기관]
-◾ 과기정통부, 내년 세계 최고 수준 AI 확보에 9.4조 투입
-https://www.etnews.com/20261203000513
-
-◾ 경제·산업 8단체, AI로봇 공공보급 예산 3100억원 확정 환영
-https://www.etnews.com/20261203000441
+◾ 마키나락스, 27.5억원 규모 충남 제조 AI 인프라 사업 수주…중소기업 AI 전환 지원
+https://www.aitimes.kr/news/articleView.html?idxno=43016
 
 ◾ 지식재산처, ＇지식안보 협의체＇ 출범…AI가 키운 지식 국가안보가 지킨다
 https://www.etnews.com/20261203000067
+
+◾ [AIx소프트웨이브 2026] 하정우 부위원장 “국민·기업·정부 함께 ＇모두의 AI＇ 키워야”
+https://www.etnews.com/20261203000318
 
 ◾ 李대통령 “사이버 보안, 국가 핵심 안보 영역…차르 논의 속도 내야”
 https://www.etnews.com/20261203000389
@@ -47,11 +44,11 @@ https://www.etnews.com/20261203000368
 ◾ [825조 슈퍼예산]내년 정부 R&D 예산, 역대 최대 39.4조…“과학기술로 대한민국 대도약”
 https://www.etnews.com/20261203000280
 
-◾ “AI시대, 과학기술정책도 과학적으로 수립”…과기정통부, 메타사이언스 기획 착수
-https://www.etnews.com/20261203000204
-
 ◾ 인공지능･첨단과학기술 본격 투자로 ‘대체불가 대한민국’ 시동
 https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188047&searchOpt=ALL&searchTxt=
+
+◾ 인공지능 시대, 과학기술정책도 과학적으로 수립한다! ‘메타사이언스 기획위원회’ 착수
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188042&searchOpt=ALL&searchTxt=
 
 [해외]
 ◾ 드론 파괴하지 않고 ‘눈’ 멀게 한다…도이치텔레콤, 방산 기술기업 바네아 디펜스와 AI 기반 광학 드론 방어체계 구축
@@ -60,12 +57,11 @@ https://www.aitimes.kr/news/articleView.html?idxno=43031
 ◾ 〃AI발 암호체계 위협에 양자내성암호 전환 가속 촉구〃...구글·앤트로픽·오픈AI 등 글로벌 빅테크 8개사 공동성명
 https://www.aitimes.kr/news/articleView.html?idxno=43024
 
-◾ 미국 정부 〃AI 암호학 연구, 당장 위협 없어〃...양자내성암호 전환 가속
-https://www.aitimes.com/news/articleView.html?idxno=218066
+◾ 美 정부, 초지능 AI의 암호체계 위협 공식 경고…국가 디지털 인프라 보호 위해 민관 협력 강화
+https://www.aitimes.kr/news/articleView.html?idxno=43023
 
-[기타]
-◾ [정보통신 미래모임] “AI 시대 창과 방패의 균형 깨졌다”…보안 해법은
-https://www.etnews.com/20261203000005
+◾ 충전하러 돌아갈 필요 없는 휴머로이드 로봇…美 엠펄서, 무선 전력 공급으로 2시간 연속 작동 실증
+https://www.aitimes.kr/news/articleView.html?idxno=43015
 
 📚 간행물
 ◾ 2027 AI·ICT 10대 이슈
