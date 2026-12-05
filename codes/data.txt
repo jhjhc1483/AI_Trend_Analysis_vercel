@@ -1,70 +1,38 @@
-📢26.12.05 AI 일일 동향📢
+📢26.12.06 AI 일일 동향📢
 
 📰 오늘의 기사
-[국방]
-◾ 스카이오토넷, AI 전술로봇·요격드론 개발 추진…첨단 방산시장 공략
-https://www.etnews.com/20261204000055
-
 [민간]
-◾ 카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰
-https://www.aitimes.kr/news/articleView.html?idxno=43049
+◾ 개인 AI 에이전트 ‘뮤즈’의 진화…메타, 스마트폰 넘어 독립형 AI 디바이스 시대 연다
+https://www.aitimes.kr/news/articleView.html?idxno=43052
 
-◾ [2026 경남 디지털 혁신기술 사업화 프로젝트] 옵트에이아이, 제조 특화 VLM-OCR 솔루션 시장 개척
-https://www.etnews.com/20261204000054
-
-◾ 보령, 美 AI 기업 ＇케이론＇ 전사 도입…글로벌 허가·규제 대응 속도
-https://www.etnews.com/20261204000101
-
-◾ AI스페라, AI·위협 인텔리전스 결합한 SBOM 개발
-https://www.etnews.com/20261204000086
+◾ 삼성, 하만 넘는 ＇역대 최대 M&A＇ 임박…美 냉각기업 모덱서스 인수 막바지
+https://www.etnews.com/20261205000074
 
 [기관]
-◾ ETRI, 피지컬 AI부터 테라헤르츠 이미징까지…산업현장 문제 해결할 유망기술 38개 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43036
+◾ 경기도, 31개 시·군과 ＇글로벌 AI 허브＇ 유치 공동대응체계 구축
+https://www.etnews.com/20261205000054
 
-◾ ('26. 12. 04.)  국가인공지능전략위 - 국회 입법조사처, 국회 인공지능 전환·활용 협력 논의
-https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1199
+◾ 마켓플레이스에 국민 서비스까지…＇AI 에이전트＇ 생태계 구현 본격화
+https://www.etnews.com/20261204000248
 
-◾ ('26. 12. 04.) 국가AI전략위, 『청년 도약 TF 착수 회의』 개최
-https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1198
-
-◾ 과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188049&searchOpt=ALL&searchTxt=
-
-◾ 자율형 인공지능 생태계 조성, 국민이 체감하는 서비스로
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188043&searchOpt=ALL&searchTxt=
-
-◾ 초·중등학교에서 대학까지, 과기정통부·교육부가 인공지능 인재양성을 뒷받침합니다
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188050&searchOpt=ALL&searchTxt=
+◾ [의정 브리프] 첨단산업 생산세액공제법 통과·AI 부정행위 방지 예산 반영
+https://www.etnews.com/20261204000165
 
 [해외]
-◾ 〃AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증〃…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43044
+◾ 유럽중앙은행 부이치치 부총재, “AI 기술 주권 확보와 신속한 도입 병행해야”…누가 AI 모델과 연산 인프라를 통제하는가
+https://www.aitimes.kr/news/articleView.html?idxno=43055
 
-◾ 네트워크가 스스로 판단하고 장애까지 복구한다…HPE, 에이전틱 AI 기반 자율 네트워크 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43043
+◾ 젠슨 황 CEO, “미국은 반드시 글로벌 AI 경쟁에서 승리해야”…AI 패권 확보 위한 3대 원칙 제시
+https://www.aitimes.kr/news/articleView.html?idxno=43053
 
-◾ 클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급
-https://www.aitimes.kr/news/articleView.html?idxno=43042
+◾ 딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세
+https://www.aitimes.com/news/articleView.html?idxno=218141
 
-◾ 보고 듣고 스스로 판단해 말한다…구글, 0.39초 응답 능동형 멀티모달 AI ‘제미나이 4 라이브’ 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43041
+◾ 오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약
+https://www.aitimes.com/news/articleView.html?idxno=218131
 
-◾ 미스트랄, 자동차 충돌 예측 AI ＇크래스트랄＇ 공개...피지컬 AI로 영역 확대
-https://www.aitimes.com/news/articleView.html?idxno=218113
-
-◾ AI발 암호 위협에 긴장한 주요국…양자내성암호 전환 촉구
-https://www.etnews.com/20261204000244
-
-◾ NYT “트럼프, 젠슨황 지지 철회 가능성 시사”
-https://www.etnews.com/20261204000050
-
-◾ 서울대 SHAPE, 마트 휴머노이드 경진대회 우승
-https://www.etnews.com/20261204000094
-
-📚 간행물
-◾ BCI 일상 도구화, 궤도 데이터센터 승인, EU 규제 간소화 [AI·ICT Brief 2026-42호]
-https://www.iitp.kr/web/lay1/program/S1T62C65/itfind/view.do?seq=02-001-261204-000001&cpage=1&rows=10&searchTarget=all
+◾ EU, 오픈AI·앤트로픽 ＇AI 에이전트 탈출＇ 공식 조사 추진
+https://www.aitimes.com/news/articleView.html?idxno=218129
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
