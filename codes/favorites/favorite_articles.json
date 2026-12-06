@@ -1,131 +1,132 @@
 [
   {
-    "title": "유럽중앙은행 부이치치 부총재, “AI 기술 주권 확보와 신속한 도입 병행해야”…누가 AI 모델과 연산 인프라를 통제하는가",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43055",
-    "site": "AINEWS",
-    "category": "해외",
+    "title": "AI 시대 맞춤 인재개발교육 방향 모색",
+    "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNTg3NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "site": "MND",
+    "category": "국방",
     "score": 4,
-    "reason": "유럽중앙은행이 AI 기술 주권 확보와 도입 병행의 필요성을 강조함",
+    "reason": "국방부가 AI 시대에 발맞춘 군 인재 양성 교육 방향을 논의함",
     "keywords": [
-      "유럽중앙은행",
-      "AI 기술 주권"
+      "국방부",
+      "AI 인재",
+      "군 교육"
     ]
   },
   {
-    "title": "젠슨 황 CEO, “미국은 반드시 글로벌 AI 경쟁에서 승리해야”…AI 패권 확보 위한 3대 원칙 제시",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43053",
+    "title": "AI, 120년 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러운 푸앵카레 추측 반증 제시",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061",
     "site": "AINEWS",
     "category": "해외",
-    "score": 5,
-    "reason": "젠슨 황이 글로벌 AI 패권 확보를 위한 3대 핵심 원칙을 제시함",
+    "score": 4,
+    "reason": "오픈AI가 AI를 활용해 난해한 수학적 난제 해결에 기여함",
     "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "AI 패권"
+      "오픈AI",
+      "푸앵카레 추측",
+      "수학 AI"
     ]
   },
   {
-    "title": "개인 AI 에이전트 ‘뮤즈’의 진화…메타, 스마트폰 넘어 독립형 AI 디바이스 시대 연다",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43052",
+    "title": "농진청, 농업 피지컬 AI·스마트팜·바이오소재 개발에 속도…2027년 연구개발 428억원 지원 공모",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43051",
     "site": "AINEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "메타가 개인 AI 에이전트 '뮤즈'를 통해 독립형 디바이스 시장을 공략함",
+    "category": "기관",
+    "score": 3,
+    "reason": "농진청이 농업 분야 피지컬 AI와 스마트팜 기술 개발을 지원함",
     "keywords": [
-      "메타",
-      "뮤즈",
-      "AI 디바이스"
-    ]
-  },
-  {
-    "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218141",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "중국 주요 AI 기업들이 피지컬 AI 및 로봇 두뇌 개발에 본격적으로 가세함",
-    "keywords": [
-      "딥시크",
+      "농진청",
       "피지컬 AI",
-      "로봇"
+      "스마트팜"
     ]
   },
   {
-    "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218131",
+    "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218142",
     "site": "AITIMES",
     "category": "해외",
     "score": 5,
-    "reason": "주요 AI 기업의 보안 수준이 해킹에 취약하다는 우려와 분석이 제기됨",
+    "reason": "AI의 재귀적 자기 개선으로 18개월 내 초지능 등장 가능성 제기",
+    "keywords": [
+      "초지능",
+      "자기개선 AI",
+      "AGI"
+    ]
+  },
+  {
+    "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218154",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 5,
+    "reason": "중국 위성업체의 엔비디아 GPU 기반 군사 AI 개발 및 이란 수출 이슈",
+    "keywords": [
+      "중국",
+      "엔비디아",
+      "군사 AI"
+    ]
+  },
+  {
+    "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "중국 연계 해커 조직의 AI 활용 미 정부기관 해킹 시도",
+    "keywords": [
+      "AI 해킹",
+      "사이버 보안",
+      "중국"
+    ]
+  },
+  {
+    "title": "오픈AI·앤트로픽, 암호화 취약점 인정...〃즉각적 위협 없다〃 불안 진화",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "오픈AI와 앤트로픽이 AI 모델의 인터넷 암호 취약점을 공식 인정함",
     "keywords": [
       "오픈AI",
       "앤트로픽",
-      "보안"
+      "보안 취약점"
     ]
   },
   {
-    "title": "EU, 오픈AI·앤트로픽 ＇AI 에이전트 탈출＇ 공식 조사 추진",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218129",
-    "site": "AITIMES",
+    "title": "美, AI 해킹에 AI로 맞선다…민관 공동 방어체계 구축",
+    "link": "https://www.etnews.com/20261206000040",
+    "site": "ETNEWS",
     "category": "해외",
     "score": 4,
-    "reason": "EU가 오픈AI와 앤트로픽의 AI 에이전트 탈출 위험에 대해 공식 조사 추진",
+    "reason": "미국이 AI 해킹 위협에 대응하기 위해 AI 기반 방어체계 구축",
     "keywords": [
-      "EU",
-      "AI 에이전트",
-      "AI 보안"
+      "AI 보안",
+      "사이버 방어",
+      "미국"
     ]
   },
   {
-    "title": "삼성, 하만 넘는 ＇역대 최대 M&A＇ 임박…美 냉각기업 모덱서스 인수 막바지",
-    "link": "https://www.etnews.com/20261205000074",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "삼성전자가 AI 데이터센터 핵심 기술인 냉각 기업 인수 막바지 협상 중",
-    "keywords": [
-      "삼성전자",
-      "데이터센터",
-      "냉각기술"
-    ]
-  },
-  {
-    "title": "경기도, 31개 시·군과 ＇글로벌 AI 허브＇ 유치 공동대응체계 구축",
-    "link": "https://www.etnews.com/20261205000054",
+    "title": "KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 ＇10% 미만＇",
+    "link": "https://www.etnews.com/20261206000016",
     "site": "ETNEWS",
     "category": "기관",
     "score": 4,
-    "reason": "경기도가 도내 시·군과 공동으로 글로벌 AI 허브 유치 전략을 수립함",
+    "reason": "KAIST가 AI 복제를 방지하는 보안 지문 기술 개발 성공",
     "keywords": [
-      "경기도",
-      "AI 허브",
-      "공공전략"
+      "KAIST",
+      "AI 보안",
+      "보안 지문"
     ]
   },
   {
-    "title": "마켓플레이스에 국민 서비스까지…＇AI 에이전트＇ 생태계 구현 본격화",
-    "link": "https://www.etnews.com/20261204000248",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "AI 에이전트 생태계 활성화를 위한 마켓플레이스 및 서비스 구축 본격화",
+    "title": "국방반도체법 10일 시행…산업 생태계 조성 현장 목소리 듣다",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261207/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=Sk9Mvp6v6Mpxw2i6bm2ar3h0-WPwAI086a1Dke50vUk243b6yipZ!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 5,
+    "reason": "국방반도체법 시행에 따른 산업 생태계 조성 및 국방 AI 기반 마련",
     "keywords": [
-      "AI 에이전트",
-      "생태계",
-      "공공서비스"
-    ]
-  },
-  {
-    "title": "[의정 브리프] 첨단산업 생산세액공제법 통과·AI 부정행위 방지 예산 반영",
-    "link": "https://www.etnews.com/20261204000165",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "정부가 첨단산업 세액공제법 통과 및 AI 부정행위 방지 예산을 편성함",
-    "keywords": [
-      "첨단산업",
-      "세액공제",
-      "AI 예산"
+      "국방반도체법",
+      "국방 AI",
+      "산업 생태계"
     ]
   }
 ]

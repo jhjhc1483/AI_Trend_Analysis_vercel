@@ -48626,5 +48626,303 @@
       ]
     },
     "briefing": "- 메타가 스마트폰을 넘어 독립적으로 작동하는 차세대 AI 에이전트 기기 개발을 추진하고 있습니다.\n- 젠슨 황 엔비디아 CEO가 글로벌 AI 패권 확보를 위한 3대 핵심 원칙을 제시하며 경쟁 우위 선점을 강조했습니다.\n- 중국의 해킹 위협 속에 오픈AI와 앤트로픽의 AI 모델 보안 수준이 위험 단계에 머물러 있다는 지적이 제기되었습니다."
+  },
+  "26.12.07": {
+    "ai_pick": [
+      {
+        "title": "AI 시대 맞춤 인재개발교육 방향 모색",
+        "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNTg3NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "국방부가 AI 시대에 발맞춘 군 인재 양성 교육 방향을 논의함",
+        "keywords": [
+          "국방부",
+          "AI 인재",
+          "군 교육"
+        ]
+      },
+      {
+        "title": "AI, 120년 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러운 푸앵카레 추측 반증 제시",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "오픈AI가 AI를 활용해 난해한 수학적 난제 해결에 기여함",
+        "keywords": [
+          "오픈AI",
+          "푸앵카레 추측",
+          "수학 AI"
+        ]
+      },
+      {
+        "title": "농진청, 농업 피지컬 AI·스마트팜·바이오소재 개발에 속도…2027년 연구개발 428억원 지원 공모",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43051",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "농진청이 농업 분야 피지컬 AI와 스마트팜 기술 개발을 지원함",
+        "keywords": [
+          "농진청",
+          "피지컬 AI",
+          "스마트팜"
+        ]
+      },
+      {
+        "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218142",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "AI의 재귀적 자기 개선으로 18개월 내 초지능 등장 가능성 제기",
+        "keywords": [
+          "초지능",
+          "자기개선 AI",
+          "AGI"
+        ]
+      },
+      {
+        "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218154",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "중국 위성업체의 엔비디아 GPU 기반 군사 AI 개발 및 이란 수출 이슈",
+        "keywords": [
+          "중국",
+          "엔비디아",
+          "군사 AI"
+        ]
+      },
+      {
+        "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "중국 연계 해커 조직의 AI 활용 미 정부기관 해킹 시도",
+        "keywords": [
+          "AI 해킹",
+          "사이버 보안",
+          "중국"
+        ]
+      },
+      {
+        "title": "오픈AI·앤트로픽, 암호화 취약점 인정...〃즉각적 위협 없다〃 불안 진화",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "오픈AI와 앤트로픽이 AI 모델의 인터넷 암호 취약점을 공식 인정함",
+        "keywords": [
+          "오픈AI",
+          "앤트로픽",
+          "보안 취약점"
+        ]
+      },
+      {
+        "title": "美, AI 해킹에 AI로 맞선다…민관 공동 방어체계 구축",
+        "link": "https://www.etnews.com/20261206000040",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "미국이 AI 해킹 위협에 대응하기 위해 AI 기반 방어체계 구축",
+        "keywords": [
+          "AI 보안",
+          "사이버 방어",
+          "미국"
+        ]
+      },
+      {
+        "title": "KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 ＇10% 미만＇",
+        "link": "https://www.etnews.com/20261206000016",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "KAIST가 AI 복제를 방지하는 보안 지문 기술 개발 성공",
+        "keywords": [
+          "KAIST",
+          "AI 보안",
+          "보안 지문"
+        ]
+      },
+      {
+        "title": "국방반도체법 10일 시행…산업 생태계 조성 현장 목소리 듣다",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261207/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=Sk9Mvp6v6Mpxw2i6bm2ar3h0-WPwAI086a1Dke50vUk243b6yipZ!965578293",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 5,
+        "reason": "국방반도체법 시행에 따른 산업 생태계 조성 및 국방 AI 기반 마련",
+        "keywords": [
+          "국방반도체법",
+          "국방 AI",
+          "산업 생태계"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-07T04:10:57+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-06",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 48
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 108,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 5
+      },
+      "selected": {
+        "articles": 10,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "AI 시대 맞춤 인재개발교육 방향 모색",
+          "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNTg3NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "국방부가 AI 시대에 발맞춘 군 인재 양성 교육 방향을 논의함",
+          "keywords": [
+            "국방부",
+            "AI 인재",
+            "군 교육"
+          ]
+        },
+        {
+          "title": "국방반도체법 10일 시행…산업 생태계 조성 현장 목소리 듣다",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261207/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=Sk9Mvp6v6Mpxw2i6bm2ar3h0-WPwAI086a1Dke50vUk243b6yipZ!965578293",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 5,
+          "reason": "국방반도체법 시행에 따른 산업 생태계 조성 및 국방 AI 기반 마련",
+          "keywords": [
+            "국방반도체법",
+            "국방 AI",
+            "산업 생태계"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "AI, 120년 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러운 푸앵카레 추측 반증 제시",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "오픈AI가 AI를 활용해 난해한 수학적 난제 해결에 기여함",
+          "keywords": [
+            "오픈AI",
+            "푸앵카레 추측",
+            "수학 AI"
+          ]
+        },
+        {
+          "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218142",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "AI의 재귀적 자기 개선으로 18개월 내 초지능 등장 가능성 제기",
+          "keywords": [
+            "초지능",
+            "자기개선 AI",
+            "AGI"
+          ]
+        },
+        {
+          "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218154",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "중국 위성업체의 엔비디아 GPU 기반 군사 AI 개발 및 이란 수출 이슈",
+          "keywords": [
+            "중국",
+            "엔비디아",
+            "군사 AI"
+          ]
+        },
+        {
+          "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "중국 연계 해커 조직의 AI 활용 미 정부기관 해킹 시도",
+          "keywords": [
+            "AI 해킹",
+            "사이버 보안",
+            "중국"
+          ]
+        },
+        {
+          "title": "오픈AI·앤트로픽, 암호화 취약점 인정...〃즉각적 위협 없다〃 불안 진화",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "오픈AI와 앤트로픽이 AI 모델의 인터넷 암호 취약점을 공식 인정함",
+          "keywords": [
+            "오픈AI",
+            "앤트로픽",
+            "보안 취약점"
+          ]
+        },
+        {
+          "title": "美, AI 해킹에 AI로 맞선다…민관 공동 방어체계 구축",
+          "link": "https://www.etnews.com/20261206000040",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "미국이 AI 해킹 위협에 대응하기 위해 AI 기반 방어체계 구축",
+          "keywords": [
+            "AI 보안",
+            "사이버 방어",
+            "미국"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "농진청, 농업 피지컬 AI·스마트팜·바이오소재 개발에 속도…2027년 연구개발 428억원 지원 공모",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43051",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "농진청이 농업 분야 피지컬 AI와 스마트팜 기술 개발을 지원함",
+          "keywords": [
+            "농진청",
+            "피지컬 AI",
+            "스마트팜"
+          ]
+        },
+        {
+          "title": "KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 ＇10% 미만＇",
+          "link": "https://www.etnews.com/20261206000016",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "KAIST가 AI 복제를 방지하는 보안 지문 기술 개발 성공",
+          "keywords": [
+            "KAIST",
+            "AI 보안",
+            "보안 지문"
+          ]
+        }
+      ]
+    }
   }
 }
