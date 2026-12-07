@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "title": "창조적 파괴가 가능한 연구개발이 되고 있는가?",
+    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=384&cateCont=A0501&cbIdx=0&searchKey=",
+    "site": "STEPI",
+    "category": "간행물",
+    "score": 4,
+    "reason": "국가 연구개발의 효율성 제고와 혁신 체계를 분석함",
+    "keywords": [
+      "R&D 혁신",
+      "과학기술 정책"
+    ]
+  },
+  {
+    "title": "중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]",
+    "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261207-000001&cpage=1&rows=10&searchTarget=all",
+    "site": "IITP",
+    "category": "간행물",
+    "score": 4,
+    "reason": "중국 휴머노이드 기술 발전 현황과 국방 활용 가능성 제시",
+    "keywords": [
+      "휴머노이드",
+      "기술 경쟁력"
+    ]
+  },
+  {
+    "title": "[제1319호] AI의 국가안보화: 2026년 글로벌 동향과 정책적 함의",
+    "link": "https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1319%ED%98%B8%5D%20AI%EC%9D%98%20%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4%ED%99%94%3A%202026%EB%85%84%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%8F%99%ED%96%A5%EA%B3%BC%20%EC%A0%95%EC%B1%85%EC%A0%81%20%ED%95%A8%EC%9D%98",
+    "site": "TTA",
+    "category": "간행물",
+    "score": 5,
+    "reason": "AI의 국가안보화 흐름을 파악하고 대응 정책을 제시",
+    "keywords": [
+      "AI 국가안보",
+      "디지털 안보"
+    ]
+  }
+]

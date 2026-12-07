@@ -48925,5 +48925,847 @@
       ]
     },
     "briefing": "- 국방 분야에서 AI 시대를 대비한 맞춤형 인재 개발 교육 방향을 모색했습니다.\n- 중국 연계 해커 조직이 AI를 활용해 미 정부 기관을 해킹했다는 의혹이 제기되었습니다.\n- 미국 정부가 AI를 이용한 해킹 위협에 대응하고자 민관 공동 방어체계 구축을 추진합니다."
+  },
+  "26.12.08": {
+    "ai_pick": [
+      {
+        "title": "[방위사업청·법제처 공동] 국방반도체산업 생태계 조성을 위한좋은 입법 함께 만들어 간다",
+        "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59583&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+        "site": "DAPA",
+        "category": "기관",
+        "score": 5,
+        "reason": "국방반도체 생태계 조성을 위한 입법 추진 및 협력 강화",
+        "keywords": [
+          "방위사업청",
+          "국방반도체",
+          "산업생태계"
+        ]
+      },
+      {
+        "title": "스카이오토넷, K-DEX 2026서 AI 기반 차세대 국방혁신 제품 3종 공개",
+        "link": "https://www.etnews.com/20261204000062",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "스카이오토넷이 K-DEX에서 AI 기반 차세대 국방 혁신 제품 공개",
+        "keywords": [
+          "스카이오토넷",
+          "AI 국방",
+          "K-DEX"
+        ]
+      },
+      {
+        "title": "마키나락스, K-DEX 2026서 함정 정비·국방도면 AI 선보인다",
+        "link": "https://www.etnews.com/20261207000412",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "마키나락스가 함정 정비 및 국방 도면 분석 AI 솔루션 선보여",
+        "keywords": [
+          "마키나락스",
+          "함정정비",
+          "국방AI"
+        ]
+      },
+      {
+        "title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?”",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43072",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "피지컬 AI 시대 로봇의 학습 방식과 발전 방향 분석",
+        "keywords": [
+          "피지컬AI",
+          "로봇",
+          "AI 트렌드"
+        ]
+      },
+      {
+        "title": "이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43070",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "이스트소프트가 설치형 업무용 AI 에이전트 '알비서' 베타 출시",
+        "keywords": [
+          "이스트소프트",
+          "AI에이전트",
+          "알비서"
+        ]
+      },
+      {
+        "title": "레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43062",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "KAIST가 뉴런·시냅스 통합 AI 반도체 기술을 개발",
+        "keywords": [
+          "KAIST",
+          "AI반도체",
+          "뉴로모픽"
+        ]
+      },
+      {
+        "title": "오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 ＇닷츠＇ 접점 확대",
+        "link": "https://www.etnews.com/20261207000434",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "오픈AI가 성수동에 챗GPT 팝업을 열고 에이전트 접점 확대",
+        "keywords": [
+          "오픈AI",
+          "챗GPT",
+          "AI에이전트"
+        ]
+      },
+      {
+        "title": "“AI 혁신·안전, 상충관계 아냐”…민관 역량 결집 ＇AI안전포럼＇ 출범",
+        "link": "https://www.etnews.com/20261207000426",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "AI 혁신과 안전을 조화시키기 위한 민관 AI 안전포럼 출범",
+        "keywords": [
+          "AI안전포럼",
+          "AI 거버넌스"
+        ]
+      },
+      {
+        "title": "과기정통부, OECD 회원국에 GPU 등 AI 컴퓨트 전략 공유",
+        "link": "https://www.etnews.com/20261207000092",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "과기정통부가 OECD 회원국 대상 AI 컴퓨트 전략 공유",
+        "keywords": [
+          "과기정통부",
+          "AI컴퓨트",
+          "OECD"
+        ]
+      },
+      {
+        "title": "AI 경쟁을 멈추지 못하는 이유...＇재귀적 자기개선＇의 승자독식",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "재귀적 자기개선 AI가 가져올 승자독식 구조와 기술 경쟁 분석",
+        "keywords": [
+          "재귀적자기개선",
+          "AI 경쟁",
+          "초지능"
+        ]
+      },
+      {
+        "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "앤트로픽 클로드가 소음 분석을 통한 차량 고장 진단 기능 시연",
+        "keywords": [
+          "앤트로픽",
+          "클로드",
+          "피지컬AI"
+        ]
+      },
+      {
+        "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "무어스레드가 자체 GPU 2만 개를 투입해 대규모 AI 클러스터 구축",
+        "keywords": [
+          "무어스레드",
+          "GPU",
+          "AI 클러스터"
+        ]
+      },
+      {
+        "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 ＇깃＇까지 교체",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218178",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "앤트로픽 내 AI 코딩 자동화 폭증에 따른 인프라 교체 사례",
+        "keywords": [
+          "앤트로픽",
+          "AI 코딩",
+          "인프라"
+        ]
+      },
+      {
+        "title": "오픈AI, ＇4차원 푸앵카레 추측＇ 반증 주장…네이처 〃손꼽히는 수학 성과〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218169",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "오픈AI의 수학 난제 반증 등 AI의 과학 분야 기여 강조",
+        "keywords": [
+          "오픈AI",
+          "수학 난제",
+          "AI 과학"
+        ]
+      },
+      {
+        "title": "[관망경]각자도생 끝난 AI해킹 시대, 국가보안 판 다시 짜야",
+        "link": "https://www.etnews.com/20261207000183",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "AI 해킹 위협 고도화에 따른 국가 안보 및 방산 보안의 중요성 강조",
+        "keywords": [
+          "국가보안",
+          "AI해킹",
+          "방산"
+        ]
+      },
+      {
+        "title": "AWS·앤트로픽, 고객 데이터센터서 ＇클로드＇ 구동…금융·공공 AI 수요 겨냥",
+        "link": "https://www.etnews.com/20261207000360",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "AWS·앤트로픽이 클라우드 밖에서 기업 자체 데이터센터로 클로드 구동 지원",
+        "keywords": [
+          "AWS",
+          "앤트로픽",
+          "클라우드"
+        ]
+      },
+      {
+        "title": "[르포]첨단통신, 제조 현장 난제 해결…순찰부터 용접까지 ＇피지컬AI＇ 실증",
+        "link": "https://www.etnews.com/20261207000358",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "제조 현장에서 순찰 및 용접 작업 등에 피지컬 AI 실증 사례 확산",
+        "keywords": [
+          "피지컬AI",
+          "제조현장",
+          "첨단통신"
+        ]
+      },
+      {
+        "title": "피씨엔, 사용자 판단 성향 학습 ＇농작업 로봇 AI 기술＇ 개발…한국인터넷정보학회 최우수 논문상",
+        "link": "https://www.etnews.com/20261207000349",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "농작업 로봇에 사용자 성향 학습 AI 기술 적용 및 학술 성과",
+        "keywords": [
+          "농작업로봇",
+          "피씨엔",
+          "AI학습"
+        ]
+      },
+      {
+        "title": "크래프톤, 세계 3대 AI 학회 ＇뉴립스 2026＇ 논문 9편 채택... 역대 최다",
+        "link": "https://www.etnews.com/20261207000333",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "크래프톤이 세계 3대 AI 학회인 뉴립스에서 역대 최다 논문 채택",
+        "keywords": [
+          "크래프톤",
+          "뉴립스",
+          "AI연구"
+        ]
+      },
+      {
+        "title": "아우토크립트, 車 넘어 피지컬 AI 보안 시장 공략",
+        "link": "https://www.etnews.com/20261207000329",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "자율주행 보안 전문 아우토크립트의 피지컬 AI 보안 시장 확장",
+        "keywords": [
+          "아우토크립트",
+          "피지컬AI",
+          "보안"
+        ]
+      },
+      {
+        "title": "슈어소프트테크, 프랑스 AI 검증 전문기업 누말리스와 MOU… AI 안전성 관련 국제표준화 협력",
+        "link": "https://www.etnews.com/20261207000120",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "슈어소프트테크, 프랑스 누말리스와 AI 안전성 국제표준화 협력",
+        "keywords": [
+          "슈어소프트테크",
+          "누말리스",
+          "AI안전성"
+        ]
+      },
+      {
+        "title": "아이엘, 캐나다 테트라젠과 조선업 피지컬AI 시장 공략",
+        "link": "https://www.etnews.com/20261207000278",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "아이엘, 캐나다 기업과 협력하여 조선업 특화 피지컬 AI 시장 진출",
+        "keywords": [
+          "아이엘",
+          "조선업",
+          "피지컬AI"
+        ]
+      },
+      {
+        "title": "소프트프릭, AI 보안 특허 5건 등록…AI·MCP 게이트웨이 사업 진출",
+        "link": "https://www.etnews.com/20261207000275",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "소프트프릭, AI 보안 특허 확보 및 MCP 게이트웨이 사업 추진",
+        "keywords": [
+          "소프트프릭",
+          "AI보안",
+          "특허"
+        ]
+      },
+      {
+        "title": "AI·데이터 활용 우수사례 선정 시상",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 4,
+        "reason": "국방 분야 내 데이터 및 AI 활용 우수사례를 발굴하여 시상",
+        "keywords": [
+          "국방부",
+          "AI활용",
+          "우수사례"
+        ]
+      },
+      {
+        "title": "국내 기술로 화생방 위험예측체계 개발",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261208/3/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 5,
+        "reason": "국내 기술로 AI 기반 화생방 위험 예측 체계 개발 성공",
+        "keywords": [
+          "화생방",
+          "위험예측",
+          "국방과학"
+        ]
+      },
+      {
+        "title": "피지컬 AI가 바꿀 화력의 미래 ‘K-DEX 2026’",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 5,
+        "reason": "K-DEX 2026에서 피지컬 AI가 주도하는 미래 화력 체계 비전 제시",
+        "keywords": [
+          "피지컬AI",
+          "K-DEX",
+          "국방"
+        ]
+      },
+      {
+        "title": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188054&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "과기정통부, AI 기술을 도입해 공공 현장 문제를 해결하는 창업기업 지원",
+        "keywords": [
+          "과기정통부",
+          "공공AI",
+          "창업기업"
+        ]
+      },
+      {
+        "title": "류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188048&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "과기정통부, 폴란드 의회와 AI 알고리즘 투명성 및 협력 방안 논의",
+        "keywords": [
+          "과기정통부",
+          "AI투명성",
+          "국제협력"
+        ]
+      },
+      {
+        "title": "창조적 파괴가 가능한 연구개발이 되고 있는가?",
+        "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=384&cateCont=A0501&cbIdx=0&searchKey=",
+        "site": "STEPI",
+        "category": "간행물",
+        "score": 4,
+        "reason": "국가 연구개발의 효율성 제고와 혁신 체계를 분석함",
+        "keywords": [
+          "R&D 혁신",
+          "과학기술 정책"
+        ]
+      },
+      {
+        "title": "중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]",
+        "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261207-000001&cpage=1&rows=10&searchTarget=all",
+        "site": "IITP",
+        "category": "간행물",
+        "score": 4,
+        "reason": "중국 휴머노이드 기술 발전 현황과 국방 활용 가능성 제시",
+        "keywords": [
+          "휴머노이드",
+          "기술 경쟁력"
+        ]
+      },
+      {
+        "title": "[제1319호] AI의 국가안보화: 2026년 글로벌 동향과 정책적 함의",
+        "link": "https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1319%ED%98%B8%5D%20AI%EC%9D%98%20%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4%ED%99%94%3A%202026%EB%85%84%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%8F%99%ED%96%A5%EA%B3%BC%20%EC%A0%95%EC%B1%85%EC%A0%81%20%ED%95%A8%EC%9D%98",
+        "site": "TTA",
+        "category": "간행물",
+        "score": 5,
+        "reason": "AI의 국가안보화 흐름을 파악하고 대응 정책을 제시",
+        "keywords": [
+          "AI 국가안보",
+          "디지털 안보"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-08T05:24:00+09:00",
+      "trigger": "manual",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-07",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 39
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 187,
+        "publications": 3
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 21
+      },
+      "selected": {
+        "articles": 28,
+        "publications": 3
+      }
+    },
+    "categorized": {
+      "기관": [
+        {
+          "title": "[방위사업청·법제처 공동] 국방반도체산업 생태계 조성을 위한좋은 입법 함께 만들어 간다",
+          "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59583&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+          "site": "DAPA",
+          "category": "기관",
+          "score": 5,
+          "reason": "국방반도체 생태계 조성을 위한 입법 추진 및 협력 강화",
+          "keywords": [
+            "방위사업청",
+            "국방반도체",
+            "산업생태계"
+          ]
+        },
+        {
+          "title": "“AI 혁신·안전, 상충관계 아냐”…민관 역량 결집 ＇AI안전포럼＇ 출범",
+          "link": "https://www.etnews.com/20261207000426",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "AI 혁신과 안전을 조화시키기 위한 민관 AI 안전포럼 출범",
+          "keywords": [
+            "AI안전포럼",
+            "AI 거버넌스"
+          ]
+        },
+        {
+          "title": "과기정통부, OECD 회원국에 GPU 등 AI 컴퓨트 전략 공유",
+          "link": "https://www.etnews.com/20261207000092",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "과기정통부가 OECD 회원국 대상 AI 컴퓨트 전략 공유",
+          "keywords": [
+            "과기정통부",
+            "AI컴퓨트",
+            "OECD"
+          ]
+        },
+        {
+          "title": "슈어소프트테크, 프랑스 AI 검증 전문기업 누말리스와 MOU… AI 안전성 관련 국제표준화 협력",
+          "link": "https://www.etnews.com/20261207000120",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "슈어소프트테크, 프랑스 누말리스와 AI 안전성 국제표준화 협력",
+          "keywords": [
+            "슈어소프트테크",
+            "누말리스",
+            "AI안전성"
+          ]
+        },
+        {
+          "title": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188054&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "과기정통부, AI 기술을 도입해 공공 현장 문제를 해결하는 창업기업 지원",
+          "keywords": [
+            "과기정통부",
+            "공공AI",
+            "창업기업"
+          ]
+        },
+        {
+          "title": "류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188048&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "과기정통부, 폴란드 의회와 AI 알고리즘 투명성 및 협력 방안 논의",
+          "keywords": [
+            "과기정통부",
+            "AI투명성",
+            "국제협력"
+          ]
+        }
+      ],
+      "국방": [
+        {
+          "title": "스카이오토넷, K-DEX 2026서 AI 기반 차세대 국방혁신 제품 3종 공개",
+          "link": "https://www.etnews.com/20261204000062",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "스카이오토넷이 K-DEX에서 AI 기반 차세대 국방 혁신 제품 공개",
+          "keywords": [
+            "스카이오토넷",
+            "AI 국방",
+            "K-DEX"
+          ]
+        },
+        {
+          "title": "마키나락스, K-DEX 2026서 함정 정비·국방도면 AI 선보인다",
+          "link": "https://www.etnews.com/20261207000412",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "마키나락스가 함정 정비 및 국방 도면 분석 AI 솔루션 선보여",
+          "keywords": [
+            "마키나락스",
+            "함정정비",
+            "국방AI"
+          ]
+        },
+        {
+          "title": "[관망경]각자도생 끝난 AI해킹 시대, 국가보안 판 다시 짜야",
+          "link": "https://www.etnews.com/20261207000183",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "AI 해킹 위협 고도화에 따른 국가 안보 및 방산 보안의 중요성 강조",
+          "keywords": [
+            "국가보안",
+            "AI해킹",
+            "방산"
+          ]
+        },
+        {
+          "title": "AI·데이터 활용 우수사례 선정 시상",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 4,
+          "reason": "국방 분야 내 데이터 및 AI 활용 우수사례를 발굴하여 시상",
+          "keywords": [
+            "국방부",
+            "AI활용",
+            "우수사례"
+          ]
+        },
+        {
+          "title": "국내 기술로 화생방 위험예측체계 개발",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261208/3/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 5,
+          "reason": "국내 기술로 AI 기반 화생방 위험 예측 체계 개발 성공",
+          "keywords": [
+            "화생방",
+            "위험예측",
+            "국방과학"
+          ]
+        },
+        {
+          "title": "피지컬 AI가 바꿀 화력의 미래 ‘K-DEX 2026’",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 5,
+          "reason": "K-DEX 2026에서 피지컬 AI가 주도하는 미래 화력 체계 비전 제시",
+          "keywords": [
+            "피지컬AI",
+            "K-DEX",
+            "국방"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?”",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43072",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "피지컬 AI 시대 로봇의 학습 방식과 발전 방향 분석",
+          "keywords": [
+            "피지컬AI",
+            "로봇",
+            "AI 트렌드"
+          ]
+        },
+        {
+          "title": "이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43070",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "이스트소프트가 설치형 업무용 AI 에이전트 '알비서' 베타 출시",
+          "keywords": [
+            "이스트소프트",
+            "AI에이전트",
+            "알비서"
+          ]
+        },
+        {
+          "title": "레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43062",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "KAIST가 뉴런·시냅스 통합 AI 반도체 기술을 개발",
+          "keywords": [
+            "KAIST",
+            "AI반도체",
+            "뉴로모픽"
+          ]
+        },
+        {
+          "title": "오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 ＇닷츠＇ 접점 확대",
+          "link": "https://www.etnews.com/20261207000434",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "오픈AI가 성수동에 챗GPT 팝업을 열고 에이전트 접점 확대",
+          "keywords": [
+            "오픈AI",
+            "챗GPT",
+            "AI에이전트"
+          ]
+        },
+        {
+          "title": "[르포]첨단통신, 제조 현장 난제 해결…순찰부터 용접까지 ＇피지컬AI＇ 실증",
+          "link": "https://www.etnews.com/20261207000358",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "제조 현장에서 순찰 및 용접 작업 등에 피지컬 AI 실증 사례 확산",
+          "keywords": [
+            "피지컬AI",
+            "제조현장",
+            "첨단통신"
+          ]
+        },
+        {
+          "title": "피씨엔, 사용자 판단 성향 학습 ＇농작업 로봇 AI 기술＇ 개발…한국인터넷정보학회 최우수 논문상",
+          "link": "https://www.etnews.com/20261207000349",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "농작업 로봇에 사용자 성향 학습 AI 기술 적용 및 학술 성과",
+          "keywords": [
+            "농작업로봇",
+            "피씨엔",
+            "AI학습"
+          ]
+        },
+        {
+          "title": "크래프톤, 세계 3대 AI 학회 ＇뉴립스 2026＇ 논문 9편 채택... 역대 최다",
+          "link": "https://www.etnews.com/20261207000333",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "크래프톤이 세계 3대 AI 학회인 뉴립스에서 역대 최다 논문 채택",
+          "keywords": [
+            "크래프톤",
+            "뉴립스",
+            "AI연구"
+          ]
+        },
+        {
+          "title": "아우토크립트, 車 넘어 피지컬 AI 보안 시장 공략",
+          "link": "https://www.etnews.com/20261207000329",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "자율주행 보안 전문 아우토크립트의 피지컬 AI 보안 시장 확장",
+          "keywords": [
+            "아우토크립트",
+            "피지컬AI",
+            "보안"
+          ]
+        },
+        {
+          "title": "아이엘, 캐나다 테트라젠과 조선업 피지컬AI 시장 공략",
+          "link": "https://www.etnews.com/20261207000278",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "아이엘, 캐나다 기업과 협력하여 조선업 특화 피지컬 AI 시장 진출",
+          "keywords": [
+            "아이엘",
+            "조선업",
+            "피지컬AI"
+          ]
+        },
+        {
+          "title": "소프트프릭, AI 보안 특허 5건 등록…AI·MCP 게이트웨이 사업 진출",
+          "link": "https://www.etnews.com/20261207000275",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "소프트프릭, AI 보안 특허 확보 및 MCP 게이트웨이 사업 추진",
+          "keywords": [
+            "소프트프릭",
+            "AI보안",
+            "특허"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "AI 경쟁을 멈추지 못하는 이유...＇재귀적 자기개선＇의 승자독식",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "재귀적 자기개선 AI가 가져올 승자독식 구조와 기술 경쟁 분석",
+          "keywords": [
+            "재귀적자기개선",
+            "AI 경쟁",
+            "초지능"
+          ]
+        },
+        {
+          "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "앤트로픽 클로드가 소음 분석을 통한 차량 고장 진단 기능 시연",
+          "keywords": [
+            "앤트로픽",
+            "클로드",
+            "피지컬AI"
+          ]
+        },
+        {
+          "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "무어스레드가 자체 GPU 2만 개를 투입해 대규모 AI 클러스터 구축",
+          "keywords": [
+            "무어스레드",
+            "GPU",
+            "AI 클러스터"
+          ]
+        },
+        {
+          "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 ＇깃＇까지 교체",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218178",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "앤트로픽 내 AI 코딩 자동화 폭증에 따른 인프라 교체 사례",
+          "keywords": [
+            "앤트로픽",
+            "AI 코딩",
+            "인프라"
+          ]
+        },
+        {
+          "title": "오픈AI, ＇4차원 푸앵카레 추측＇ 반증 주장…네이처 〃손꼽히는 수학 성과〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218169",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "오픈AI의 수학 난제 반증 등 AI의 과학 분야 기여 강조",
+          "keywords": [
+            "오픈AI",
+            "수학 난제",
+            "AI 과학"
+          ]
+        },
+        {
+          "title": "AWS·앤트로픽, 고객 데이터센터서 ＇클로드＇ 구동…금융·공공 AI 수요 겨냥",
+          "link": "https://www.etnews.com/20261207000360",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "AWS·앤트로픽이 클라우드 밖에서 기업 자체 데이터센터로 클로드 구동 지원",
+          "keywords": [
+            "AWS",
+            "앤트로픽",
+            "클라우드"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "창조적 파괴가 가능한 연구개발이 되고 있는가?",
+          "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=384&cateCont=A0501&cbIdx=0&searchKey=",
+          "site": "STEPI",
+          "category": "간행물",
+          "score": 4,
+          "reason": "국가 연구개발의 효율성 제고와 혁신 체계를 분석함",
+          "keywords": [
+            "R&D 혁신",
+            "과학기술 정책"
+          ]
+        },
+        {
+          "title": "중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]",
+          "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261207-000001&cpage=1&rows=10&searchTarget=all",
+          "site": "IITP",
+          "category": "간행물",
+          "score": 4,
+          "reason": "중국 휴머노이드 기술 발전 현황과 국방 활용 가능성 제시",
+          "keywords": [
+            "휴머노이드",
+            "기술 경쟁력"
+          ]
+        },
+        {
+          "title": "[제1319호] AI의 국가안보화: 2026년 글로벌 동향과 정책적 함의",
+          "link": "https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1319%ED%98%B8%5D%20AI%EC%9D%98%20%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4%ED%99%94%3A%202026%EB%85%84%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%8F%99%ED%96%A5%EA%B3%BC%20%EC%A0%95%EC%B1%85%EC%A0%81%20%ED%95%A8%EC%9D%98",
+          "site": "TTA",
+          "category": "간행물",
+          "score": 5,
+          "reason": "AI의 국가안보화 흐름을 파악하고 대응 정책을 제시",
+          "keywords": [
+            "AI 국가안보",
+            "디지털 안보"
+          ]
+        }
+      ]
+    }
   }
 }
