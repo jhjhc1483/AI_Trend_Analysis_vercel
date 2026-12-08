@@ -49768,5 +49768,733 @@
       ]
     },
     "briefing": "- 스카이오토넷과 마키나락스가 K-DEX 2026에서 AI 기반 차세대 국방 혁신 제품과 함정 정비·도면 분석 AI 솔루션을 공개했습니다.\n- AI 해킹 위협이 고도화됨에 따라 국가 보안 체계의 전면적인 재구성과 대응 전략 마련의 필요성이 제기되었습니다.\n- 국내 기술로 화생방 위험 예측 체계가 개발되어 향후 군의 실시간 위협 대응 및 방호 능력 향상이 기대됩니다."
+  },
+  "26.12.09": {
+    "ai_pick": [
+      {
+        "title": "[K-DEX 2026] “AI, 핵 능가하는 억제력 될 것”",
+        "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 5,
+        "reason": "AI가 핵 능력을 능가하는 국방 억제력이 될 것이라는 전략적 가치 강조",
+        "keywords": [
+          "국방 AI",
+          "억제력"
+        ]
+      },
+      {
+        "title": "[K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보",
+        "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "AI, 드론, 무인체계 등 K-방산의 미래 기술 집결 현장",
+        "keywords": [
+          "K-DEX 2026",
+          "무인체계",
+          "국방 AI"
+        ]
+      },
+      {
+        "title": "“실무에 AI 적용…간부는 판단·지휘 집중”",
+        "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk2NiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "육군",
+        "score": 4,
+        "reason": "업무 자동화와 AI 도입을 통해 지휘관의 판단 효율성 극대화 추진",
+        "keywords": [
+          "업무 자동화",
+          "AI 지휘통제"
+        ]
+      },
+      {
+        "title": "“AI 활용 안전사고 예측하고 통제”",
+        "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk2OSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "AI 기술을 활용한 국방 안전사고 예측 및 통제 시스템 구축",
+        "keywords": [
+          "안전관리 AI",
+          "국방 AI"
+        ]
+      },
+      {
+        "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "연세대-엔비디아 6G 및 AI-RAN 오픈 허브 구축, 글로벌 기술 선점",
+        "keywords": [
+          "연세대",
+          "엔비디아",
+          "6G"
+        ]
+      },
+      {
+        "title": "AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43089",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "스마트안경과 생성형 AI를 활용한 시험 부정행위 방지 기술 고도화",
+        "keywords": [
+          "엘리스그룹",
+          "부정행위 탐지"
+        ]
+      },
+      {
+        "title": "에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43088",
+        "site": "AINEWS",
+        "category": "국방",
+        "score": 4,
+        "reason": "피지컬 AI 기반의 대드론 방어체계 및 제트 추진 요격기 개발",
+        "keywords": [
+          "피지컬 AI",
+          "대드론",
+          "에어빌리티"
+        ]
+      },
+      {
+        "title": "AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 ＇로보텍AI＇ 인수",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43082",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "AMD의 로봇 시뮬레이션 기업 인수 등 피지컬 AI 생태계 본격 확장",
+        "keywords": [
+          "AMD",
+          "피지컬 AI",
+          "로보텍AI"
+        ]
+      },
+      {
+        "title": "AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43081",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "주요 AI 기업들의 에이전트 상호운용성 동맹 추진으로 생태계 기술 장벽 제거",
+        "keywords": [
+          "AI 에이전트",
+          "상호운용성"
+        ]
+      },
+      {
+        "title": "KT·엔비디아, ＇AI 기반 6G＇ 공동 연구…피지컬 AI 네트워크 선점 나서",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218230",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 4,
+        "reason": "KT-엔비디아 6G 공동 연구를 통한 차세대 통신-피지컬 AI 네트워크 선점",
+        "keywords": [
+          "KT",
+          "엔비디아",
+          "6G"
+        ]
+      },
+      {
+        "title": "네이버, ＇서울 월드 모델 2＇ 공개…AI가 실제 도시 시뮬레이션",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218221",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 4,
+        "reason": "네이버의 실제 도시 시뮬레이션 AI '서울 월드 모델 2' 공개",
+        "keywords": [
+          "네이버",
+          "서울 월드 모델 2",
+          "시뮬레이션"
+        ]
+      },
+      {
+        "title": "화생방·핵 공격 오염경로 3D 정밀 예측... 불필요한 위험구역 80% 줄였다!",
+        "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59586&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+        "site": "DAPA",
+        "category": "국방",
+        "score": 5,
+        "reason": "AI 기반 3D 정밀 예측 기술로 화생방 오염경로 확인 및 위험구역 축소",
+        "keywords": [
+          "방위사업청",
+          "AI 예측",
+          "화생방"
+        ]
+      },
+      {
+        "title": "방위사업청 직원이 직접 보여준  AI·데이터 활용의 효용성",
+        "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59585&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+        "site": "DAPA",
+        "category": "기관",
+        "score": 3,
+        "reason": "방위사업청 내부 AI 및 데이터 활용 사례 공유를 통한 조직 내 확산",
+        "keywords": [
+          "방위사업청",
+          "데이터 활용"
+        ]
+      },
+      {
+        "title": "델 CTO “AI 에이전트 급증…관리 실패 땐 기업 존립 위협”",
+        "link": "https://www.etnews.com/20261208000384",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "AI 에이전트 급증에 따른 관리 실패가 기업 보안 및 존립에 미치는 위협 강조",
+        "keywords": [
+          "델",
+          "AI 에이전트",
+          "보안"
+        ]
+      },
+      {
+        "title": "코난테크놀로지, 에이엠과 국방 드론 AI·통신보안 협력",
+        "link": "https://www.etnews.com/20261208000333",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "코난테크놀로지와 에이엠의 협업으로 국방 드론 AI 및 통신보안 강화",
+        "keywords": [
+          "코난테크놀로지",
+          "국방 드론",
+          "통신보안"
+        ]
+      },
+      {
+        "title": "메타빌드, 방위사업청 163억원 규모 통합 연계 고도화 사업 수주",
+        "link": "https://www.etnews.com/20261208000185",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 4,
+        "reason": "메타빌드, 방위사업청 통합 연계 고도화 사업 수주로 국방 데이터 통합 가속화",
+        "keywords": [
+          "메타빌드",
+          "방위사업청",
+          "통합 연계"
+        ]
+      },
+      {
+        "title": "[K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보다",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261209/7/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=O0xXC0duB_5Qb4y_aqrQUaC6nyADW4T1UmaYRbpUMpfNrN57PCHr!965578293",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 5,
+        "reason": "K-DEX 2026에서 AI·드론·무인체계 등 최신 국방 AI 혁신 성과 확인",
+        "keywords": [
+          "K-DEX 2026",
+          "국방 AI",
+          "무인체계"
+        ]
+      },
+      {
+        "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 개발 협력",
+        "link": "https://www.etnews.com/20261208000310",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "KT와 엔비디아의 협력으로 차세대 6G 지능형 네트워크 기술 개발",
+        "keywords": [
+          "KT",
+          "엔비디아",
+          "6G"
+        ]
+      },
+      {
+        "title": "글로벌 물리보안 담당자 80% “AI 영상보안 투자 확대”",
+        "link": "https://www.etnews.com/20261208000350",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "글로벌 물리보안 업계의 AI 영상보안 투자 확대 추세",
+        "keywords": [
+          "물리보안",
+          "AI 영상분석"
+        ]
+      },
+      {
+        "title": "한미약품, AI ＇Q-에이전트＇ 품질보증 적용…연 500시간↓",
+        "link": "https://www.etnews.com/20261208000321",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "한미약품, 품질보증 공정에 AI 에이전트 도입으로 생산성 향상",
+        "keywords": [
+          "한미약품",
+          "AI 에이전트",
+          "품질보증"
+        ]
+      },
+      {
+        "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188060&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "과기정통부, 엔비디아와 협력해 6G 지능형 기지국 혁신 가속화",
+        "keywords": [
+          "과기정통부",
+          "엔비디아",
+          "6G"
+        ]
+      },
+      {
+        "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188061&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "K-문샷 AI 신약 개발 임무 본격화로 핵심기술 연구 역량 집중",
+        "keywords": [
+          "K-문샷",
+          "AI 신약개발",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188055&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "6G 비전페스트 개최를 통한 6세대 이동통신 산업 경쟁력 확보 추진",
+        "keywords": [
+          "6G 비전페스트",
+          "과기정통부",
+          "통신산업"
+        ]
+      },
+      {
+        "title": "디지털엑스 리서치센터 “AI 암호 공포는 과장됐지만 양자보안 전환 시급”",
+        "link": "https://www.etnews.com/20261208000195",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 3,
+        "reason": "AI 기술 발전과 함께 양자 보안으로의 전환이 시급하다는 분석",
+        "keywords": [
+          "양자보안",
+          "AI 암호"
+        ]
+      },
+      {
+        "title": "로옴, AI 서버 광 통신용 초소형 실리콘 커패시터 ＇PCW1CAAL10GA102CP＇ 개발",
+        "link": "https://www.etnews.com/20261208000191",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 3,
+        "reason": "로옴, AI 서버용 초소형 실리콘 커패시터 개발로 고성능 인프라 지원",
+        "keywords": [
+          "로옴",
+          "AI 서버",
+          "반도체"
+        ]
+      },
+      {
+        "title": "[The LENS 2026-14] 글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석",
+        "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30268&parentSeq=30268",
+        "site": "NIA",
+        "category": "간행물",
+        "score": 5,
+        "reason": "주요국의 AI 인프라 경쟁 현황과 정책 방향을 심층 분석한 전략 보고서",
+        "keywords": [
+          "AI 인프라",
+          "기술 패권"
+        ]
+      },
+      {
+        "title": "NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 2)",
+        "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30264&parentSeq=30264",
+        "site": "NIA",
+        "category": "간행물",
+        "score": 3,
+        "reason": "디지털 솔루션을 활용한 사회적 난제 해결 사례를 다룬 보고서",
+        "keywords": [
+          "디지털 솔루션",
+          "사회 문제 해결"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-09T04:20:12+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-08",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 48
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 202,
+        "publications": 2
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 22
+      },
+      "selected": {
+        "articles": 25,
+        "publications": 2
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "[K-DEX 2026] “AI, 핵 능가하는 억제력 될 것”",
+          "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 5,
+          "reason": "AI가 핵 능력을 능가하는 국방 억제력이 될 것이라는 전략적 가치 강조",
+          "keywords": [
+            "국방 AI",
+            "억제력"
+          ]
+        },
+        {
+          "title": "[K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보",
+          "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "AI, 드론, 무인체계 등 K-방산의 미래 기술 집결 현장",
+          "keywords": [
+            "K-DEX 2026",
+            "무인체계",
+            "국방 AI"
+          ]
+        },
+        {
+          "title": "“AI 활용 안전사고 예측하고 통제”",
+          "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk2OSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "AI 기술을 활용한 국방 안전사고 예측 및 통제 시스템 구축",
+          "keywords": [
+            "안전관리 AI",
+            "국방 AI"
+          ]
+        },
+        {
+          "title": "에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43088",
+          "site": "AINEWS",
+          "category": "국방",
+          "score": 4,
+          "reason": "피지컬 AI 기반의 대드론 방어체계 및 제트 추진 요격기 개발",
+          "keywords": [
+            "피지컬 AI",
+            "대드론",
+            "에어빌리티"
+          ]
+        },
+        {
+          "title": "화생방·핵 공격 오염경로 3D 정밀 예측... 불필요한 위험구역 80% 줄였다!",
+          "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59586&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+          "site": "DAPA",
+          "category": "국방",
+          "score": 5,
+          "reason": "AI 기반 3D 정밀 예측 기술로 화생방 오염경로 확인 및 위험구역 축소",
+          "keywords": [
+            "방위사업청",
+            "AI 예측",
+            "화생방"
+          ]
+        },
+        {
+          "title": "코난테크놀로지, 에이엠과 국방 드론 AI·통신보안 협력",
+          "link": "https://www.etnews.com/20261208000333",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "코난테크놀로지와 에이엠의 협업으로 국방 드론 AI 및 통신보안 강화",
+          "keywords": [
+            "코난테크놀로지",
+            "국방 드론",
+            "통신보안"
+          ]
+        },
+        {
+          "title": "메타빌드, 방위사업청 163억원 규모 통합 연계 고도화 사업 수주",
+          "link": "https://www.etnews.com/20261208000185",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 4,
+          "reason": "메타빌드, 방위사업청 통합 연계 고도화 사업 수주로 국방 데이터 통합 가속화",
+          "keywords": [
+            "메타빌드",
+            "방위사업청",
+            "통합 연계"
+          ]
+        },
+        {
+          "title": "[K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보다",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261209/7/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=O0xXC0duB_5Qb4y_aqrQUaC6nyADW4T1UmaYRbpUMpfNrN57PCHr!965578293",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 5,
+          "reason": "K-DEX 2026에서 AI·드론·무인체계 등 최신 국방 AI 혁신 성과 확인",
+          "keywords": [
+            "K-DEX 2026",
+            "국방 AI",
+            "무인체계"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "“실무에 AI 적용…간부는 판단·지휘 집중”",
+          "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk2NiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "육군",
+          "score": 4,
+          "reason": "업무 자동화와 AI 도입을 통해 지휘관의 판단 효율성 극대화 추진",
+          "keywords": [
+            "업무 자동화",
+            "AI 지휘통제"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "연세대-엔비디아 6G 및 AI-RAN 오픈 허브 구축, 글로벌 기술 선점",
+          "keywords": [
+            "연세대",
+            "엔비디아",
+            "6G"
+          ]
+        },
+        {
+          "title": "AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43089",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "스마트안경과 생성형 AI를 활용한 시험 부정행위 방지 기술 고도화",
+          "keywords": [
+            "엘리스그룹",
+            "부정행위 탐지"
+          ]
+        },
+        {
+          "title": "방위사업청 직원이 직접 보여준  AI·데이터 활용의 효용성",
+          "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59585&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+          "site": "DAPA",
+          "category": "기관",
+          "score": 3,
+          "reason": "방위사업청 내부 AI 및 데이터 활용 사례 공유를 통한 조직 내 확산",
+          "keywords": [
+            "방위사업청",
+            "데이터 활용"
+          ]
+        },
+        {
+          "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188060&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "과기정통부, 엔비디아와 협력해 6G 지능형 기지국 혁신 가속화",
+          "keywords": [
+            "과기정통부",
+            "엔비디아",
+            "6G"
+          ]
+        },
+        {
+          "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188061&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "K-문샷 AI 신약 개발 임무 본격화로 핵심기술 연구 역량 집중",
+          "keywords": [
+            "K-문샷",
+            "AI 신약개발",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188055&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "6G 비전페스트 개최를 통한 6세대 이동통신 산업 경쟁력 확보 추진",
+          "keywords": [
+            "6G 비전페스트",
+            "과기정통부",
+            "통신산업"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 ＇로보텍AI＇ 인수",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43082",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "AMD의 로봇 시뮬레이션 기업 인수 등 피지컬 AI 생태계 본격 확장",
+          "keywords": [
+            "AMD",
+            "피지컬 AI",
+            "로보텍AI"
+          ]
+        },
+        {
+          "title": "AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43081",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "주요 AI 기업들의 에이전트 상호운용성 동맹 추진으로 생태계 기술 장벽 제거",
+          "keywords": [
+            "AI 에이전트",
+            "상호운용성"
+          ]
+        },
+        {
+          "title": "KT·엔비디아, ＇AI 기반 6G＇ 공동 연구…피지컬 AI 네트워크 선점 나서",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218230",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 4,
+          "reason": "KT-엔비디아 6G 공동 연구를 통한 차세대 통신-피지컬 AI 네트워크 선점",
+          "keywords": [
+            "KT",
+            "엔비디아",
+            "6G"
+          ]
+        },
+        {
+          "title": "네이버, ＇서울 월드 모델 2＇ 공개…AI가 실제 도시 시뮬레이션",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218221",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 4,
+          "reason": "네이버의 실제 도시 시뮬레이션 AI '서울 월드 모델 2' 공개",
+          "keywords": [
+            "네이버",
+            "서울 월드 모델 2",
+            "시뮬레이션"
+          ]
+        },
+        {
+          "title": "델 CTO “AI 에이전트 급증…관리 실패 땐 기업 존립 위협”",
+          "link": "https://www.etnews.com/20261208000384",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "AI 에이전트 급증에 따른 관리 실패가 기업 보안 및 존립에 미치는 위협 강조",
+          "keywords": [
+            "델",
+            "AI 에이전트",
+            "보안"
+          ]
+        },
+        {
+          "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 개발 협력",
+          "link": "https://www.etnews.com/20261208000310",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "KT와 엔비디아의 협력으로 차세대 6G 지능형 네트워크 기술 개발",
+          "keywords": [
+            "KT",
+            "엔비디아",
+            "6G"
+          ]
+        },
+        {
+          "title": "글로벌 물리보안 담당자 80% “AI 영상보안 투자 확대”",
+          "link": "https://www.etnews.com/20261208000350",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "글로벌 물리보안 업계의 AI 영상보안 투자 확대 추세",
+          "keywords": [
+            "물리보안",
+            "AI 영상분석"
+          ]
+        },
+        {
+          "title": "한미약품, AI ＇Q-에이전트＇ 품질보증 적용…연 500시간↓",
+          "link": "https://www.etnews.com/20261208000321",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "한미약품, 품질보증 공정에 AI 에이전트 도입으로 생산성 향상",
+          "keywords": [
+            "한미약품",
+            "AI 에이전트",
+            "품질보증"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "디지털엑스 리서치센터 “AI 암호 공포는 과장됐지만 양자보안 전환 시급”",
+          "link": "https://www.etnews.com/20261208000195",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 3,
+          "reason": "AI 기술 발전과 함께 양자 보안으로의 전환이 시급하다는 분석",
+          "keywords": [
+            "양자보안",
+            "AI 암호"
+          ]
+        },
+        {
+          "title": "로옴, AI 서버 광 통신용 초소형 실리콘 커패시터 ＇PCW1CAAL10GA102CP＇ 개발",
+          "link": "https://www.etnews.com/20261208000191",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 3,
+          "reason": "로옴, AI 서버용 초소형 실리콘 커패시터 개발로 고성능 인프라 지원",
+          "keywords": [
+            "로옴",
+            "AI 서버",
+            "반도체"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "[The LENS 2026-14] 글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석",
+          "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30268&parentSeq=30268",
+          "site": "NIA",
+          "category": "간행물",
+          "score": 5,
+          "reason": "주요국의 AI 인프라 경쟁 현황과 정책 방향을 심층 분석한 전략 보고서",
+          "keywords": [
+            "AI 인프라",
+            "기술 패권"
+          ]
+        },
+        {
+          "title": "NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 2)",
+          "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30264&parentSeq=30264",
+          "site": "NIA",
+          "category": "간행물",
+          "score": 3,
+          "reason": "디지털 솔루션을 활용한 사회적 난제 해결 사례를 다룬 보고서",
+          "keywords": [
+            "디지털 솔루션",
+            "사회 문제 해결"
+          ]
+        }
+      ]
+    }
   }
 }

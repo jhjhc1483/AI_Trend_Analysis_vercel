@@ -1,103 +1,92 @@
-📢26.12.08 AI 일일 동향📢
+📢26.12.09 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 스카이오토넷, K-DEX 2026서 AI 기반 차세대 국방혁신 제품 3종 공개
-https://www.etnews.com/20261204000062
+◾ [K-DEX 2026] “AI, 핵 능가하는 억제력 될 것”
+https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 마키나락스, K-DEX 2026서 함정 정비·국방도면 AI 선보인다
-https://www.etnews.com/20261207000412
+◾ [K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보
+https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ [관망경]각자도생 끝난 AI해킹 시대, 국가보안 판 다시 짜야
-https://www.etnews.com/20261207000183
+◾ “AI 활용 안전사고 예측하고 통제”
+https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk2OSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ AI·데이터 활용 우수사례 선정 시상
-https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669
+◾ 에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43088
 
-◾ 국내 기술로 화생방 위험예측체계 개발
-https://kookbang.dema.mil.kr/newsWeb/20261208/3/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669
+◾ 화생방·핵 공격 오염경로 3D 정밀 예측... 불필요한 위험구역 80% 줄였다!
+https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59586&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
 
-◾ 피지컬 AI가 바꿀 화력의 미래 ‘K-DEX 2026’
-https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=8QFR5RQiJKJRz2LhUXvvsoa0ZMfRfJVeX2j9YDNojqpJMBKt-WGT!296806669
+◾ 코난테크놀로지, 에이엠과 국방 드론 AI·통신보안 협력
+https://www.etnews.com/20261208000333
+
+◾ 메타빌드, 방위사업청 163억원 규모 통합 연계 고도화 사업 수주
+https://www.etnews.com/20261208000185
+
+◾ [K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보다
+https://kookbang.dema.mil.kr/newsWeb/20261209/7/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=O0xXC0duB_5Qb4y_aqrQUaC6nyADW4T1UmaYRbpUMpfNrN57PCHr!965578293
+
+[육군]
+◾ “실무에 AI 적용…간부는 판단·지휘 집중”
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk2NiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
 [민간]
-◾ 김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?”
-https://www.aitimes.kr/news/articleView.html?idxno=43072
+◾ AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 ＇로보텍AI＇ 인수
+https://www.aitimes.kr/news/articleView.html?idxno=43082
 
-◾ 이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시
-https://www.aitimes.kr/news/articleView.html?idxno=43070
+◾ AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진
+https://www.aitimes.kr/news/articleView.html?idxno=43081
 
-◾ 레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발
-https://www.aitimes.kr/news/articleView.html?idxno=43062
+◾ KT·엔비디아, ＇AI 기반 6G＇ 공동 연구…피지컬 AI 네트워크 선점 나서
+https://www.aitimes.com/news/articleView.html?idxno=218230
 
-◾ 오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 ＇닷츠＇ 접점 확대
-https://www.etnews.com/20261207000434
+◾ 네이버, ＇서울 월드 모델 2＇ 공개…AI가 실제 도시 시뮬레이션
+https://www.aitimes.com/news/articleView.html?idxno=218221
 
-◾ [르포]첨단통신, 제조 현장 난제 해결…순찰부터 용접까지 ＇피지컬AI＇ 실증
-https://www.etnews.com/20261207000358
+◾ 델 CTO “AI 에이전트 급증…관리 실패 땐 기업 존립 위협”
+https://www.etnews.com/20261208000384
 
-◾ 피씨엔, 사용자 판단 성향 학습 ＇농작업 로봇 AI 기술＇ 개발…한국인터넷정보학회 최우수 논문상
-https://www.etnews.com/20261207000349
+◾ KT, 엔비디아와 AI 기반 6G 핵심 기술 개발 협력
+https://www.etnews.com/20261208000310
 
-◾ 크래프톤, 세계 3대 AI 학회 ＇뉴립스 2026＇ 논문 9편 채택... 역대 최다
-https://www.etnews.com/20261207000333
+◾ 글로벌 물리보안 담당자 80% “AI 영상보안 투자 확대”
+https://www.etnews.com/20261208000350
 
-◾ 아우토크립트, 車 넘어 피지컬 AI 보안 시장 공략
-https://www.etnews.com/20261207000329
-
-◾ 아이엘, 캐나다 테트라젠과 조선업 피지컬AI 시장 공략
-https://www.etnews.com/20261207000278
-
-◾ 소프트프릭, AI 보안 특허 5건 등록…AI·MCP 게이트웨이 사업 진출
-https://www.etnews.com/20261207000275
+◾ 한미약품, AI ＇Q-에이전트＇ 품질보증 적용…연 500시간↓
+https://www.etnews.com/20261208000321
 
 [기관]
-◾ [방위사업청·법제처 공동] 국방반도체산업 생태계 조성을 위한좋은 입법 함께 만들어 간다
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59583&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+◾ 연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정
+https://www.aitimes.kr/news/articleView.html?idxno=43099
 
-◾ “AI 혁신·안전, 상충관계 아냐”…민관 역량 결집 ＇AI안전포럼＇ 출범
-https://www.etnews.com/20261207000426
+◾ AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화
+https://www.aitimes.kr/news/articleView.html?idxno=43089
 
-◾ 과기정통부, OECD 회원국에 GPU 등 AI 컴퓨트 전략 공유
-https://www.etnews.com/20261207000092
+◾ 방위사업청 직원이 직접 보여준  AI·데이터 활용의 효용성
+https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59585&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
 
-◾ 슈어소프트테크, 프랑스 AI 검증 전문기업 누말리스와 MOU… AI 안전성 관련 국제표준화 협력
-https://www.etnews.com/20261207000120
+◾ 과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188060&searchOpt=ALL&searchTxt=
 
-◾ 정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188054&searchOpt=ALL&searchTxt=
+◾ K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188061&searchOpt=ALL&searchTxt=
 
-◾ 류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188048&searchOpt=ALL&searchTxt=
+◾ 인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188055&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ AI 경쟁을 멈추지 못하는 이유...＇재귀적 자기개선＇의 승자독식
-https://www.aitimes.com/news/articleView.html?idxno=218185
+◾ 디지털엑스 리서치센터 “AI 암호 공포는 과장됐지만 양자보안 전환 시급”
+https://www.etnews.com/20261208000195
 
-◾ 클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”
-https://www.aitimes.com/news/articleView.html?idxno=218195
-
-◾ 무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모
-https://www.aitimes.com/news/articleView.html?idxno=218193
-
-◾ 앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 ＇깃＇까지 교체
-https://www.aitimes.com/news/articleView.html?idxno=218178
-
-◾ 오픈AI, ＇4차원 푸앵카레 추측＇ 반증 주장…네이처 〃손꼽히는 수학 성과〃
-https://www.aitimes.com/news/articleView.html?idxno=218169
-
-◾ AWS·앤트로픽, 고객 데이터센터서 ＇클로드＇ 구동…금융·공공 AI 수요 겨냥
-https://www.etnews.com/20261207000360
+◾ 로옴, AI 서버 광 통신용 초소형 실리콘 커패시터 ＇PCW1CAAL10GA102CP＇ 개발
+https://www.etnews.com/20261208000191
 
 📚 간행물
-◾ 창조적 파괴가 가능한 연구개발이 되고 있는가?
-https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=384&cateCont=A0501&cbIdx=0&searchKey=
+◾ [The LENS 2026-14] 글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30268&parentSeq=30268
 
-◾ 중국 휴머노이드 산업 생태계 경쟁력 진단 및 시사점 [ICT SPOT ISSUE(2026-10호)]
-https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261207-000001&cpage=1&rows=10&searchTarget=all
-
-◾ [제1319호] AI의 국가안보화: 2026년 글로벌 동향과 정책적 함의
-https://www.tta.or.kr/tta/weeklyDataList?rep=1&key=310&title=%5B%EC%A0%9C1319%ED%98%B8%5D%20AI%EC%9D%98%20%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4%ED%99%94%3A%202026%EB%85%84%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%8F%99%ED%96%A5%EA%B3%BC%20%EC%A0%95%EC%B1%85%EC%A0%81%20%ED%95%A8%EC%9D%98
+◾ NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 2)
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30264&parentSeq=30264
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
