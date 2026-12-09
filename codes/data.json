@@ -50497,5 +50497,697 @@
       ]
     },
     "briefing": "- 군 실무에 AI를 적용해 간부가 본연의 임무인 판단과 지휘에 집중할 수 있는 환경 조성이 강조되었습니다.\n- 화생방 및 핵 공격 시 오염 경로를 3D로 정밀 예측하여 불필요한 위험 구역을 80%가량 감소시킬 수 있게 되었습니다.\n- AI, 드론, 무인체계 등 첨단 기술이 핵 능가하는 억제력이 될 것이라는 전망과 함께 관련 국방 기술의 통합 활용 필요성이 제기되었습니다."
+  },
+  "26.12.10": {
+    "ai_pick": [
+      {
+        "title": "육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43122",
+        "site": "AINEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "육해공 무인체계를 통합 제어하는 국방 AI 협력 모델",
+        "keywords": [
+          "국방 AI",
+          "무인체계",
+          "현대로템"
+        ]
+      },
+      {
+        "title": "해군작전사·부산시, AI·안보 체험 협력",
+        "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk5OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "해군작전사령부의 AI 기술 체험을 통한 민군 협력",
+        "keywords": [
+          "해군",
+          "AI 체험",
+          "민군협력"
+        ]
+      },
+      {
+        "title": "메가시티 대드론 포럼서 민·관·군 협력 모색",
+        "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk5MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 4,
+        "reason": "메가시티 대드론 방어를 위한 민관군 AI 협력체계 모색",
+        "keywords": [
+          "대드론",
+          "국방 AI",
+          "민관군"
+        ]
+      },
+      {
+        "title": "AI 에이전트가 정찰·공격·검증까지…에스투더블유, 자율형 모의해킹 플랫폼 ‘아트라’ 출시",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43103",
+        "site": "AINEWS",
+        "category": "국방",
+        "score": 4,
+        "reason": "국방 정찰 및 공격을 위한 자율형 AI 해킹 플랫폼 출시",
+        "keywords": [
+          "에스투더블유",
+          "자율형 AI",
+          "모의해킹"
+        ]
+      },
+      {
+        "title": "네이버클라우드 〃군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218263",
+        "site": "AITIMES",
+        "category": "기관",
+        "score": 4,
+        "reason": "국방 AI 데이터센터 구축 전 민간 인프라 활용 방안 제언",
+        "keywords": [
+          "네이버클라우드",
+          "군 전용 AIDC",
+          "국방 인프라"
+        ]
+      },
+      {
+        "title": "K-방산 군수지원 경쟁력 높인다... 민·관·군이 함께 발전방안 모색",
+        "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59593&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+        "site": "DAPA",
+        "category": "기관",
+        "score": 3,
+        "reason": "방위사업청의 민관군 군수지원 경쟁력 강화 AI 발전 방안",
+        "keywords": [
+          "방위사업청",
+          "군수지원",
+          "AI 도입"
+        ]
+      },
+      {
+        "title": "엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43110",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "엔비디아와 협력하여 AI 네이티브 6G 생태계 구축 가속",
+        "keywords": [
+          "엔비디아",
+          "6G",
+          "피지컬 AI"
+        ]
+      },
+      {
+        "title": "삼성전자, AI 네트워크로 피지컬 AI 실증…석유화학 공장 안전 관제부터 조선소 자율 용접까지",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43108",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "삼성전자의 AI 네트워크 기반 공장 관제 및 자율 용접 실증",
+        "keywords": [
+          "삼성전자",
+          "피지컬 AI",
+          "자율 용접"
+        ]
+      },
+      {
+        "title": "GPU 한 장으로 중국 최신 AI 모델과 대등한 성능…업스테이지, ‘솔라 미니 4.5’ 글로벌 최상위권 진입",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43106",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "업스테이지의 고효율 AI 모델 솔라 미니 4.5 글로벌 상위권 진입",
+        "keywords": [
+          "업스테이지",
+          "솔라 미니",
+          "LLM"
+        ]
+      },
+      {
+        "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "AI 에이전트 확산에 따른 토큰 사용량의 폭발적 증가",
+        "keywords": [
+          "AI 에이전트",
+          "토큰",
+          "AI 트렌드"
+        ]
+      },
+      {
+        "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218245",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "엔비디아 칩의 불법 밀수 및 정보기관 연계 의혹 수사",
+        "keywords": [
+          "엔비디아",
+          "중국",
+          "국가보안"
+        ]
+      },
+      {
+        "title": "〃AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다〃…오픈AI, 중대 취약점 공동 대응 방안 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43118",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "오픈AI가 공개한 중대 보안 취약점 공동 대응 방안",
+        "keywords": [
+          "오픈AI",
+          "사이버보안",
+          "취약점"
+        ]
+      },
+      {
+        "title": "NC AI, HD현대중공업 등과 ＇K-방산 AI 얼라이언스＇ 출범",
+        "link": "https://www.etnews.com/20261209000372",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "NC AI와 HD현대중공업 등이 협력해 K-방산 AI 얼라이언스를 출범함",
+        "keywords": [
+          "NC AI",
+          "HD현대중공업",
+          "K-방산 AI 얼라이언스"
+        ]
+      },
+      {
+        "title": "네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”",
+        "link": "https://www.etnews.com/20261209000322",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 4,
+        "reason": "네이버클라우드가 내년 국방 AI 인프라 구축 및 AIDC 기획에 본격 참여",
+        "keywords": [
+          "네이버클라우드",
+          "국방 AI",
+          "AIDC"
+        ]
+      },
+      {
+        "title": "‘무기체계 통합체계지원’ 민·관·군 머리 맞대",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261210/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=GQxcMZO5KdV83_-p7sD4rHmvgZgv6v3fIdDue_nxXUkMrkQNLIQk!965578293",
+        "site": "kookbang",
+        "category": "국방",
+        "score": 3,
+        "reason": "무기체계 통합체계 지원을 위해 민관군이 AI 협력 방안을 논의함",
+        "keywords": [
+          "무기체계",
+          "통합체계지원",
+          "국방AI"
+        ]
+      },
+      {
+        "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+        "link": "https://www.etnews.com/20261209000404",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "공공정보화 사업의 AI 개발 생산성을 처음으로 측정해 정책 효율성 제고",
+        "keywords": [
+          "공공정보화",
+          "AI 생산성",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "박윤영 KT 대표, 에릭슨 CEO와 AI 기지국 협력…“장비 보안 대책 논의 ”",
+        "link": "https://www.etnews.com/20261209000390",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "KT가 에릭슨과 함께 AI 기지국 협력 및 장비 보안 대책 추진",
+        "keywords": [
+          "KT",
+          "에릭슨",
+          "AI 기지국"
+        ]
+      },
+      {
+        "title": "[6G 비전페스트 2026] 이통 3사, 6G 핵심은 ＇피지컬 AI＇…통신망이 로봇 두뇌",
+        "link": "https://www.etnews.com/20261209000367",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "6G 통신망을 통해 피지컬 AI를 구현하는 통신사의 비전 제시",
+        "keywords": [
+          "6G",
+          "피지컬AI",
+          "통신사"
+        ]
+      },
+      {
+        "title": "삼성전자, 美 모덱서스 19조원에 인수… ＇AI 냉각＇ 사업에 ＇통 큰 투자＇",
+        "link": "https://www.etnews.com/20261209000357",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "삼성전자가 AI 서버 냉각 핵심 기술 보유사 모덱서스를 19조원에 인수",
+        "keywords": [
+          "삼성전자",
+          "모덱서스",
+          "AI 냉각"
+        ]
+      },
+      {
+        "title": "[6G 비전페스트 2026] 삼성전자, AI 안경부터 6G 기지국까지…미래 연결 청사진",
+        "link": "https://www.etnews.com/20261209000306",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "삼성전자가 AI 안경부터 6G까지 미래 연결을 위한 로드맵 공개",
+        "keywords": [
+          "삼성전자",
+          "AI 안경",
+          "6G"
+        ]
+      },
+      {
+        "title": "업스테이지 ＇솔라 미니 4.5＇, 소형 AI 모델 글로벌 최상위권 진입",
+        "link": "https://www.etnews.com/20261209000229",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "업스테이지의 소형 모델 솔라 미니가 글로벌 성능 평가 상위권 달성",
+        "keywords": [
+          "업스테이지",
+          "솔라미니",
+          "sLLM"
+        ]
+      },
+      {
+        "title": "배경훈 부총리, 「6G Vision Fest 2026」에서 한국 통신산업 재도약 미래상 제시 - 인공지능 기지국에서 저궤도 위성까지... 민관 생태계 협력 통해 6세대 이동통신 승부 건다 -",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188063&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "AI 기반 6G 통신 및 인공지능 기지국 생태계 조성 전략 발표",
+        "keywords": [
+          "과기정통부",
+          "6G",
+          "AI 기지국"
+        ]
+      },
+      {
+        "title": "과기정통부, ‘양자내성암호 전환’ 민간 확산 발판 마련",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188067&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "양자 컴퓨팅 위협에 대비한 AI 및 데이터 보안 체계 확산",
+        "keywords": [
+          "과기정통부",
+          "양자내성암호",
+          "보안"
+        ]
+      },
+      {
+        "title": "정보보호 해외진출 전략거점 월간 주요동향(2026년 11월)",
+        "link": "https://www.kisa.or.kr/20203/form?postSeq=224&page=1",
+        "site": "KISA",
+        "category": "간행물",
+        "score": 3,
+        "reason": "정보보호 기술의 해외 진출 동향을 파악하여 보안 전략 수립에 활용 가능합니다.",
+        "keywords": [
+          "정보보호",
+          "글로벌 시장"
+        ]
+      },
+      {
+        "title": "[IT&Future Strategy 2026-2] 데이터 기반 AI 위험 모니터링, 글로벌 동향과 정책 과제",
+        "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30271&parentSeq=30271",
+        "site": "NIA",
+        "category": "간행물",
+        "score": 5,
+        "reason": "AI 기술의 위험을 관리하고 신뢰성을 확보하기 위한 핵심 정책 방향을 제시합니다.",
+        "keywords": [
+          "AI 위험 관리",
+          "AI 정책",
+          "데이터"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-10T04:12:20+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-09",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 63
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 205,
+        "publications": 2
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 20
+      },
+      "selected": {
+        "articles": 23,
+        "publications": 2
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43122",
+          "site": "AINEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "육해공 무인체계를 통합 제어하는 국방 AI 협력 모델",
+          "keywords": [
+            "국방 AI",
+            "무인체계",
+            "현대로템"
+          ]
+        },
+        {
+          "title": "해군작전사·부산시, AI·안보 체험 협력",
+          "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk5OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "해군작전사령부의 AI 기술 체험을 통한 민군 협력",
+          "keywords": [
+            "해군",
+            "AI 체험",
+            "민군협력"
+          ]
+        },
+        {
+          "title": "메가시티 대드론 포럼서 민·관·군 협력 모색",
+          "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk5MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 4,
+          "reason": "메가시티 대드론 방어를 위한 민관군 AI 협력체계 모색",
+          "keywords": [
+            "대드론",
+            "국방 AI",
+            "민관군"
+          ]
+        },
+        {
+          "title": "AI 에이전트가 정찰·공격·검증까지…에스투더블유, 자율형 모의해킹 플랫폼 ‘아트라’ 출시",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43103",
+          "site": "AINEWS",
+          "category": "국방",
+          "score": 4,
+          "reason": "국방 정찰 및 공격을 위한 자율형 AI 해킹 플랫폼 출시",
+          "keywords": [
+            "에스투더블유",
+            "자율형 AI",
+            "모의해킹"
+          ]
+        },
+        {
+          "title": "NC AI, HD현대중공업 등과 ＇K-방산 AI 얼라이언스＇ 출범",
+          "link": "https://www.etnews.com/20261209000372",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "NC AI와 HD현대중공업 등이 협력해 K-방산 AI 얼라이언스를 출범함",
+          "keywords": [
+            "NC AI",
+            "HD현대중공업",
+            "K-방산 AI 얼라이언스"
+          ]
+        },
+        {
+          "title": "네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”",
+          "link": "https://www.etnews.com/20261209000322",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 4,
+          "reason": "네이버클라우드가 내년 국방 AI 인프라 구축 및 AIDC 기획에 본격 참여",
+          "keywords": [
+            "네이버클라우드",
+            "국방 AI",
+            "AIDC"
+          ]
+        },
+        {
+          "title": "‘무기체계 통합체계지원’ 민·관·군 머리 맞대",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261210/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=GQxcMZO5KdV83_-p7sD4rHmvgZgv6v3fIdDue_nxXUkMrkQNLIQk!965578293",
+          "site": "kookbang",
+          "category": "국방",
+          "score": 3,
+          "reason": "무기체계 통합체계 지원을 위해 민관군이 AI 협력 방안을 논의함",
+          "keywords": [
+            "무기체계",
+            "통합체계지원",
+            "국방AI"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "네이버클라우드 〃군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218263",
+          "site": "AITIMES",
+          "category": "기관",
+          "score": 4,
+          "reason": "국방 AI 데이터센터 구축 전 민간 인프라 활용 방안 제언",
+          "keywords": [
+            "네이버클라우드",
+            "군 전용 AIDC",
+            "국방 인프라"
+          ]
+        },
+        {
+          "title": "K-방산 군수지원 경쟁력 높인다... 민·관·군이 함께 발전방안 모색",
+          "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59593&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+          "site": "DAPA",
+          "category": "기관",
+          "score": 3,
+          "reason": "방위사업청의 민관군 군수지원 경쟁력 강화 AI 발전 방안",
+          "keywords": [
+            "방위사업청",
+            "군수지원",
+            "AI 도입"
+          ]
+        },
+        {
+          "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+          "link": "https://www.etnews.com/20261209000404",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "공공정보화 사업의 AI 개발 생산성을 처음으로 측정해 정책 효율성 제고",
+          "keywords": [
+            "공공정보화",
+            "AI 생산성",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "배경훈 부총리, 「6G Vision Fest 2026」에서 한국 통신산업 재도약 미래상 제시 - 인공지능 기지국에서 저궤도 위성까지... 민관 생태계 협력 통해 6세대 이동통신 승부 건다 -",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188063&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "AI 기반 6G 통신 및 인공지능 기지국 생태계 조성 전략 발표",
+          "keywords": [
+            "과기정통부",
+            "6G",
+            "AI 기지국"
+          ]
+        },
+        {
+          "title": "과기정통부, ‘양자내성암호 전환’ 민간 확산 발판 마련",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188067&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "양자 컴퓨팅 위협에 대비한 AI 및 데이터 보안 체계 확산",
+          "keywords": [
+            "과기정통부",
+            "양자내성암호",
+            "보안"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43110",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "엔비디아와 협력하여 AI 네이티브 6G 생태계 구축 가속",
+          "keywords": [
+            "엔비디아",
+            "6G",
+            "피지컬 AI"
+          ]
+        },
+        {
+          "title": "삼성전자, AI 네트워크로 피지컬 AI 실증…석유화학 공장 안전 관제부터 조선소 자율 용접까지",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43108",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "삼성전자의 AI 네트워크 기반 공장 관제 및 자율 용접 실증",
+          "keywords": [
+            "삼성전자",
+            "피지컬 AI",
+            "자율 용접"
+          ]
+        },
+        {
+          "title": "GPU 한 장으로 중국 최신 AI 모델과 대등한 성능…업스테이지, ‘솔라 미니 4.5’ 글로벌 최상위권 진입",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43106",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "업스테이지의 고효율 AI 모델 솔라 미니 4.5 글로벌 상위권 진입",
+          "keywords": [
+            "업스테이지",
+            "솔라 미니",
+            "LLM"
+          ]
+        },
+        {
+          "title": "박윤영 KT 대표, 에릭슨 CEO와 AI 기지국 협력…“장비 보안 대책 논의 ”",
+          "link": "https://www.etnews.com/20261209000390",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "KT가 에릭슨과 함께 AI 기지국 협력 및 장비 보안 대책 추진",
+          "keywords": [
+            "KT",
+            "에릭슨",
+            "AI 기지국"
+          ]
+        },
+        {
+          "title": "[6G 비전페스트 2026] 이통 3사, 6G 핵심은 ＇피지컬 AI＇…통신망이 로봇 두뇌",
+          "link": "https://www.etnews.com/20261209000367",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "6G 통신망을 통해 피지컬 AI를 구현하는 통신사의 비전 제시",
+          "keywords": [
+            "6G",
+            "피지컬AI",
+            "통신사"
+          ]
+        },
+        {
+          "title": "삼성전자, 美 모덱서스 19조원에 인수… ＇AI 냉각＇ 사업에 ＇통 큰 투자＇",
+          "link": "https://www.etnews.com/20261209000357",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "삼성전자가 AI 서버 냉각 핵심 기술 보유사 모덱서스를 19조원에 인수",
+          "keywords": [
+            "삼성전자",
+            "모덱서스",
+            "AI 냉각"
+          ]
+        },
+        {
+          "title": "[6G 비전페스트 2026] 삼성전자, AI 안경부터 6G 기지국까지…미래 연결 청사진",
+          "link": "https://www.etnews.com/20261209000306",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "삼성전자가 AI 안경부터 6G까지 미래 연결을 위한 로드맵 공개",
+          "keywords": [
+            "삼성전자",
+            "AI 안경",
+            "6G"
+          ]
+        },
+        {
+          "title": "업스테이지 ＇솔라 미니 4.5＇, 소형 AI 모델 글로벌 최상위권 진입",
+          "link": "https://www.etnews.com/20261209000229",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "업스테이지의 소형 모델 솔라 미니가 글로벌 성능 평가 상위권 달성",
+          "keywords": [
+            "업스테이지",
+            "솔라미니",
+            "sLLM"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "AI 에이전트 확산에 따른 토큰 사용량의 폭발적 증가",
+          "keywords": [
+            "AI 에이전트",
+            "토큰",
+            "AI 트렌드"
+          ]
+        },
+        {
+          "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218245",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "엔비디아 칩의 불법 밀수 및 정보기관 연계 의혹 수사",
+          "keywords": [
+            "엔비디아",
+            "중국",
+            "국가보안"
+          ]
+        },
+        {
+          "title": "〃AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다〃…오픈AI, 중대 취약점 공동 대응 방안 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43118",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "오픈AI가 공개한 중대 보안 취약점 공동 대응 방안",
+          "keywords": [
+            "오픈AI",
+            "사이버보안",
+            "취약점"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "정보보호 해외진출 전략거점 월간 주요동향(2026년 11월)",
+          "link": "https://www.kisa.or.kr/20203/form?postSeq=224&page=1",
+          "site": "KISA",
+          "category": "간행물",
+          "score": 3,
+          "reason": "정보보호 기술의 해외 진출 동향을 파악하여 보안 전략 수립에 활용 가능합니다.",
+          "keywords": [
+            "정보보호",
+            "글로벌 시장"
+          ]
+        },
+        {
+          "title": "[IT&Future Strategy 2026-2] 데이터 기반 AI 위험 모니터링, 글로벌 동향과 정책 과제",
+          "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30271&parentSeq=30271",
+          "site": "NIA",
+          "category": "간행물",
+          "score": 5,
+          "reason": "AI 기술의 위험을 관리하고 신뢰성을 확보하기 위한 핵심 정책 방향을 제시합니다.",
+          "keywords": [
+            "AI 위험 관리",
+            "AI 정책",
+            "데이터"
+          ]
+        }
+      ]
+    }
   }
 }

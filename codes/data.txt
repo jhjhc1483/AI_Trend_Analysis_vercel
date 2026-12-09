@@ -1,92 +1,85 @@
-📢26.12.09 AI 일일 동향📢
+📢26.12.10 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ [K-DEX 2026] “AI, 핵 능가하는 억제력 될 것”
-https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손
+https://www.aitimes.kr/news/articleView.html?idxno=43122
 
-◾ [K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보
-https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNTk1NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 해군작전사·부산시, AI·안보 체험 협력
+https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk5OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ “AI 활용 안전사고 예측하고 통제”
-https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk2OSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 메가시티 대드론 포럼서 민·관·군 협력 모색
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk5MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43088
+◾ AI 에이전트가 정찰·공격·검증까지…에스투더블유, 자율형 모의해킹 플랫폼 ‘아트라’ 출시
+https://www.aitimes.kr/news/articleView.html?idxno=43103
 
-◾ 화생방·핵 공격 오염경로 3D 정밀 예측... 불필요한 위험구역 80% 줄였다!
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59586&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+◾ NC AI, HD현대중공업 등과 ＇K-방산 AI 얼라이언스＇ 출범
+https://www.etnews.com/20261209000372
 
-◾ 코난테크놀로지, 에이엠과 국방 드론 AI·통신보안 협력
-https://www.etnews.com/20261208000333
+◾ 네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”
+https://www.etnews.com/20261209000322
 
-◾ 메타빌드, 방위사업청 163억원 규모 통합 연계 고도화 사업 수주
-https://www.etnews.com/20261208000185
-
-◾ [K-DEX 2026] AI·드론·우주·무인체계 등 총집결…K방산, 현재와 미래 한눈에 보다
-https://kookbang.dema.mil.kr/newsWeb/20261209/7/ATCE_CTGR_0010010000/view.do;JSESSIONID_kookbnagWEB=O0xXC0duB_5Qb4y_aqrQUaC6nyADW4T1UmaYRbpUMpfNrN57PCHr!965578293
-
-[육군]
-◾ “실무에 AI 적용…간부는 판단·지휘 집중”
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk2NiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ ‘무기체계 통합체계지원’ 민·관·군 머리 맞대
+https://kookbang.dema.mil.kr/newsWeb/20261210/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=GQxcMZO5KdV83_-p7sD4rHmvgZgv6v3fIdDue_nxXUkMrkQNLIQk!965578293
 
 [민간]
-◾ AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 ＇로보텍AI＇ 인수
-https://www.aitimes.kr/news/articleView.html?idxno=43082
+◾ 엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속
+https://www.aitimes.kr/news/articleView.html?idxno=43110
 
-◾ AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진
-https://www.aitimes.kr/news/articleView.html?idxno=43081
+◾ 삼성전자, AI 네트워크로 피지컬 AI 실증…석유화학 공장 안전 관제부터 조선소 자율 용접까지
+https://www.aitimes.kr/news/articleView.html?idxno=43108
 
-◾ KT·엔비디아, ＇AI 기반 6G＇ 공동 연구…피지컬 AI 네트워크 선점 나서
-https://www.aitimes.com/news/articleView.html?idxno=218230
+◾ GPU 한 장으로 중국 최신 AI 모델과 대등한 성능…업스테이지, ‘솔라 미니 4.5’ 글로벌 최상위권 진입
+https://www.aitimes.kr/news/articleView.html?idxno=43106
 
-◾ 네이버, ＇서울 월드 모델 2＇ 공개…AI가 실제 도시 시뮬레이션
-https://www.aitimes.com/news/articleView.html?idxno=218221
+◾ 박윤영 KT 대표, 에릭슨 CEO와 AI 기지국 협력…“장비 보안 대책 논의 ”
+https://www.etnews.com/20261209000390
 
-◾ 델 CTO “AI 에이전트 급증…관리 실패 땐 기업 존립 위협”
-https://www.etnews.com/20261208000384
+◾ [6G 비전페스트 2026] 이통 3사, 6G 핵심은 ＇피지컬 AI＇…통신망이 로봇 두뇌
+https://www.etnews.com/20261209000367
 
-◾ KT, 엔비디아와 AI 기반 6G 핵심 기술 개발 협력
-https://www.etnews.com/20261208000310
+◾ 삼성전자, 美 모덱서스 19조원에 인수… ＇AI 냉각＇ 사업에 ＇통 큰 투자＇
+https://www.etnews.com/20261209000357
 
-◾ 글로벌 물리보안 담당자 80% “AI 영상보안 투자 확대”
-https://www.etnews.com/20261208000350
+◾ [6G 비전페스트 2026] 삼성전자, AI 안경부터 6G 기지국까지…미래 연결 청사진
+https://www.etnews.com/20261209000306
 
-◾ 한미약품, AI ＇Q-에이전트＇ 품질보증 적용…연 500시간↓
-https://www.etnews.com/20261208000321
+◾ 업스테이지 ＇솔라 미니 4.5＇, 소형 AI 모델 글로벌 최상위권 진입
+https://www.etnews.com/20261209000229
 
 [기관]
-◾ 연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정
-https://www.aitimes.kr/news/articleView.html?idxno=43099
+◾ 네이버클라우드 〃군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야〃
+https://www.aitimes.com/news/articleView.html?idxno=218263
 
-◾ AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화
-https://www.aitimes.kr/news/articleView.html?idxno=43089
+◾ K-방산 군수지원 경쟁력 높인다... 민·관·군이 함께 발전방안 모색
+https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59593&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
 
-◾ 방위사업청 직원이 직접 보여준  AI·데이터 활용의 효용성
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59585&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+◾ [단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정
+https://www.etnews.com/20261209000404
 
-◾ 과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188060&searchOpt=ALL&searchTxt=
+◾ 배경훈 부총리, 「6G Vision Fest 2026」에서 한국 통신산업 재도약 미래상 제시 - 인공지능 기지국에서 저궤도 위성까지... 민관 생태계 협력 통해 6세대 이동통신 승부 건다 -
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188063&searchOpt=ALL&searchTxt=
 
-◾ K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188061&searchOpt=ALL&searchTxt=
-
-◾ 인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188055&searchOpt=ALL&searchTxt=
+◾ 과기정통부, ‘양자내성암호 전환’ 민간 확산 발판 마련
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188067&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 디지털엑스 리서치센터 “AI 암호 공포는 과장됐지만 양자보안 전환 시급”
-https://www.etnews.com/20261208000195
+◾ AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지
+https://www.aitimes.com/news/articleView.html?idxno=218259
 
-◾ 로옴, AI 서버 광 통신용 초소형 실리콘 커패시터 ＇PCW1CAAL10GA102CP＇ 개발
-https://www.etnews.com/20261208000191
+◾ 엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹
+https://www.aitimes.com/news/articleView.html?idxno=218245
+
+◾ 〃AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다〃…오픈AI, 중대 취약점 공동 대응 방안 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43118
 
 📚 간행물
-◾ [The LENS 2026-14] 글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30268&parentSeq=30268
+◾ 정보보호 해외진출 전략거점 월간 주요동향(2026년 11월)
+https://www.kisa.or.kr/20203/form?postSeq=224&page=1
 
-◾ NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 2)
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30264&parentSeq=30264
+◾ [IT&Future Strategy 2026-2] 데이터 기반 AI 위험 모니터링, 글로벌 동향과 정책 과제
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30271&parentSeq=30271
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

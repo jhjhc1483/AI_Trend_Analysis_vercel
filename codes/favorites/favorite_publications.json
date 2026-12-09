@@ -1,26 +1,27 @@
 [
   {
-    "title": "[The LENS 2026-14] 글로벌 AI 인프라 확보 경쟁 : 주요국 핵심 사업 이행 현황 분석",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30268&parentSeq=30268",
-    "site": "NIA",
+    "title": "정보보호 해외진출 전략거점 월간 주요동향(2026년 11월)",
+    "link": "https://www.kisa.or.kr/20203/form?postSeq=224&page=1",
+    "site": "KISA",
     "category": "간행물",
-    "score": 5,
-    "reason": "주요국의 AI 인프라 경쟁 현황과 정책 방향을 심층 분석한 전략 보고서",
+    "score": 3,
+    "reason": "정보보호 기술의 해외 진출 동향을 파악하여 보안 전략 수립에 활용 가능합니다.",
     "keywords": [
-      "AI 인프라",
-      "기술 패권"
+      "정보보호",
+      "글로벌 시장"
     ]
   },
   {
-    "title": "NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 2)",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30264&parentSeq=30264",
+    "title": "[IT&Future Strategy 2026-2] 데이터 기반 AI 위험 모니터링, 글로벌 동향과 정책 과제",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30271&parentSeq=30271",
     "site": "NIA",
     "category": "간행물",
-    "score": 3,
-    "reason": "디지털 솔루션을 활용한 사회적 난제 해결 사례를 다룬 보고서",
+    "score": 5,
+    "reason": "AI 기술의 위험을 관리하고 신뢰성을 확보하기 위한 핵심 정책 방향을 제시합니다.",
     "keywords": [
-      "디지털 솔루션",
-      "사회 문제 해결"
+      "AI 위험 관리",
+      "AI 정책",
+      "데이터"
     ]
   }
 ]
