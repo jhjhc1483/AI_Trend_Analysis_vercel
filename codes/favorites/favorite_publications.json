@@ -1,27 +1,41 @@
 [
   {
-    "title": "정보보호 해외진출 전략거점 월간 주요동향(2026년 11월)",
-    "link": "https://www.kisa.or.kr/20203/form?postSeq=224&page=1",
-    "site": "KISA",
+    "title": "제목: AI 기반 기술사업화의 전환: 단계별 활용 현황과 정책과제",
+    "link": "https://www.kisti.re.kr/post/policy-report/7190",
+    "site": "KISTI",
     "category": "간행물",
-    "score": 3,
-    "reason": "정보보호 기술의 해외 진출 동향을 파악하여 보안 전략 수립에 활용 가능합니다.",
+    "score": 4,
+    "reason": "AI 기술의 사업화 단계별 전략과 정책적 시사점을 제시함",
     "keywords": [
-      "정보보호",
-      "글로벌 시장"
+      "AI",
+      "기술사업화",
+      "정책과제"
     ]
   },
   {
-    "title": "[IT&Future Strategy 2026-2] 데이터 기반 AI 위험 모니터링, 글로벌 동향과 정책 과제",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30271&parentSeq=30271",
-    "site": "NIA",
+    "title": "양자-HPC 하이브리드 인프라의 운영·활용 사례와 시사점",
+    "link": "https://www.kisti.re.kr/post/policy-report/7189",
+    "site": "KISTI",
     "category": "간행물",
     "score": 5,
-    "reason": "AI 기술의 위험을 관리하고 신뢰성을 확보하기 위한 핵심 정책 방향을 제시합니다.",
+    "reason": "차세대 컴퓨팅인 양자-HPC 하이브리드 기술의 국방 활용 가능성",
     "keywords": [
-      "AI 위험 관리",
-      "AI 정책",
-      "데이터"
+      "양자컴퓨팅",
+      "HPC",
+      "하이퍼인프라"
+    ]
+  },
+  {
+    "title": "피지컬 AI의 시대, 제조 강국 독일의 선택",
+    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=75&cateCont=A0513&cbIdx=0&searchKey=",
+    "site": "STEPI",
+    "category": "간행물",
+    "score": 5,
+    "reason": "물리적 세계와 상호작용하는 피지컬 AI의 제조 및 국방 혁신 전략",
+    "keywords": [
+      "피지컬 AI",
+      "제조업",
+      "기술전략"
     ]
   }
 ]

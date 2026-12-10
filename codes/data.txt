@@ -1,85 +1,69 @@
-📢26.12.10 AI 일일 동향📢
+📢26.12.11 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손
-https://www.aitimes.kr/news/articleView.html?idxno=43122
+◾ 사이버작전사령부-네이버클라우드 업무협약 체결
+https://www.mnd.go.kr/mnd/167/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDUlMkZEUElNXzEyNjAxMCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 해군작전사·부산시, AI·안보 체험 협력
-https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNTk5OCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 네이버클라우드·사이버작전사령부, 군 실전 경험 담은 소버린 보안 AI 개발
+https://www.aitimes.kr/news/articleView.html?idxno=43125
 
-◾ 메가시티 대드론 포럼서 민·관·군 협력 모색
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNTk5MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ [컴업 2026] 방산 시장 넓히는 드론·AI 스타트업……“한 팀 돼 해외로 나가야”
+https://www.etnews.com/20261210000562
 
-◾ AI 에이전트가 정찰·공격·검증까지…에스투더블유, 자율형 모의해킹 플랫폼 ‘아트라’ 출시
-https://www.aitimes.kr/news/articleView.html?idxno=43103
+◾ 모레, 프리뉴와 국방·공공안전용 피지컬 AI 사업 협력
+https://www.etnews.com/20261210000326
 
-◾ NC AI, HD현대중공업 등과 ＇K-방산 AI 얼라이언스＇ 출범
-https://www.etnews.com/20261209000372
+◾ 한국사이버국군발전협회, AI 기반 국방 사이버안보 대응 전략 공유
+https://www.etnews.com/20261210000210
 
-◾ 네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”
-https://www.etnews.com/20261209000322
-
-◾ ‘무기체계 통합체계지원’ 민·관·군 머리 맞대
-https://kookbang.dema.mil.kr/newsWeb/20261210/2/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=GQxcMZO5KdV83_-p7sD4rHmvgZgv6v3fIdDue_nxXUkMrkQNLIQk!965578293
+[육군]
+◾ 펀잇, 육군종합행정학교와 AI 기반 미래 국방 교육훈련 발전 위한 업무협약 체결
+https://www.etnews.com/20261210000435
 
 [민간]
-◾ 엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속
-https://www.aitimes.kr/news/articleView.html?idxno=43110
+◾ 퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속
+https://www.etnews.com/20261210000175
 
-◾ 삼성전자, AI 네트워크로 피지컬 AI 실증…석유화학 공장 안전 관제부터 조선소 자율 용접까지
-https://www.aitimes.kr/news/articleView.html?idxno=43108
+◾ 메타, AI 에이전트 ＇뮤즈＇ 韓 상륙…올리브영·요기요·무신사 제휴
+https://www.etnews.com/20261210000277
 
-◾ GPU 한 장으로 중국 최신 AI 모델과 대등한 성능…업스테이지, ‘솔라 미니 4.5’ 글로벌 최상위권 진입
-https://www.aitimes.kr/news/articleView.html?idxno=43106
-
-◾ 박윤영 KT 대표, 에릭슨 CEO와 AI 기지국 협력…“장비 보안 대책 논의 ”
-https://www.etnews.com/20261209000390
-
-◾ [6G 비전페스트 2026] 이통 3사, 6G 핵심은 ＇피지컬 AI＇…통신망이 로봇 두뇌
-https://www.etnews.com/20261209000367
-
-◾ 삼성전자, 美 모덱서스 19조원에 인수… ＇AI 냉각＇ 사업에 ＇통 큰 투자＇
-https://www.etnews.com/20261209000357
-
-◾ [6G 비전페스트 2026] 삼성전자, AI 안경부터 6G 기지국까지…미래 연결 청사진
-https://www.etnews.com/20261209000306
-
-◾ 업스테이지 ＇솔라 미니 4.5＇, 소형 AI 모델 글로벌 최상위권 진입
-https://www.etnews.com/20261209000229
+◾ “새해 서울 전역 오늘·새벽배송”…네이버, AI·피지컬 기술로 배송 판도 뒤집는다
+https://www.etnews.com/20261210000261
 
 [기관]
-◾ 네이버클라우드 〃군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야〃
-https://www.aitimes.com/news/articleView.html?idxno=218263
+◾ 국회 AI 미래전환, 국가AI전략위 찾아 입법·정책 협력 논의
+https://www.etnews.com/20261210000499
 
-◾ K-방산 군수지원 경쟁력 높인다... 민·관·군이 함께 발전방안 모색
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59593&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+◾ 공공기관, 국산 AI반도체 ＇퍼스트 펭귄＇ 나선다…반도체특별법 우선구매 추진
+https://www.etnews.com/20261210000493
 
-◾ [단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정
-https://www.etnews.com/20261209000404
+◾ 과기정통부, 제조 인공지능 혁신의 거점이 될 ‘경남 이노베이션아카데미’ 신설
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188080&searchOpt=ALL&searchTxt=
 
-◾ 배경훈 부총리, 「6G Vision Fest 2026」에서 한국 통신산업 재도약 미래상 제시 - 인공지능 기지국에서 저궤도 위성까지... 민관 생태계 협력 통해 6세대 이동통신 승부 건다 -
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188063&searchOpt=ALL&searchTxt=
+◾ 지역이 그리는 인공지능 전환, 5극3특 균형성장 이끈다
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188077&searchOpt=ALL&searchTxt=
 
-◾ 과기정통부, ‘양자내성암호 전환’ 민간 확산 발판 마련
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188067&searchOpt=ALL&searchTxt=
+◾ 인공지능과 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188071&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지
-https://www.aitimes.com/news/articleView.html?idxno=218259
+◾ 美 국방부, 1년 만에 AI 에이전트 60만개 구축…제미나이 활성 이용자 170만명·누적 질의 3억건
+https://www.aitimes.kr/news/articleView.html?idxno=43128
 
-◾ 엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹
-https://www.aitimes.com/news/articleView.html?idxno=218245
-
-◾ 〃AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다〃…오픈AI, 중대 취약점 공동 대응 방안 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43118
+[기타]
+◾ [사설] 국가 사이버보안 AI모델 기대한다
+https://www.etnews.com/20261210000437
 
 📚 간행물
-◾ 정보보호 해외진출 전략거점 월간 주요동향(2026년 11월)
-https://www.kisa.or.kr/20203/form?postSeq=224&page=1
+◾ 제목: AI 기반 기술사업화의 전환: 단계별 활용 현황과 정책과제
+https://www.kisti.re.kr/post/policy-report/7190
 
-◾ [IT&Future Strategy 2026-2] 데이터 기반 AI 위험 모니터링, 글로벌 동향과 정책 과제
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30271&parentSeq=30271
+◾ 양자-HPC 하이브리드 인프라의 운영·활용 사례와 시사점
+https://www.kisti.re.kr/post/policy-report/7189
+
+◾ 피지컬 AI의 시대, 제조 강국 독일의 선택
+https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=75&cateCont=A0513&cbIdx=0&searchKey=
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
