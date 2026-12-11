@@ -1,69 +1,58 @@
-📢26.12.11 AI 일일 동향📢
+📢26.12.12 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 사이버작전사령부-네이버클라우드 업무협약 체결
-https://www.mnd.go.kr/mnd/167/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDUlMkZEUElNXzEyNjAxMCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ 네이버클라우드·사이버작전사령부, 군 실전 경험 담은 소버린 보안 AI 개발
-https://www.aitimes.kr/news/articleView.html?idxno=43125
-
-◾ [컴업 2026] 방산 시장 넓히는 드론·AI 스타트업……“한 팀 돼 해외로 나가야”
-https://www.etnews.com/20261210000562
-
-◾ 모레, 프리뉴와 국방·공공안전용 피지컬 AI 사업 협력
-https://www.etnews.com/20261210000326
-
-◾ 한국사이버국군발전협회, AI 기반 국방 사이버안보 대응 전략 공유
-https://www.etnews.com/20261210000210
-
-[육군]
-◾ 펀잇, 육군종합행정학교와 AI 기반 미래 국방 교육훈련 발전 위한 업무협약 체결
-https://www.etnews.com/20261210000435
+◾ 李 “전략기술시설 보안점검” 지시에…靑, 민관군 공동대응 회의 개최
+https://www.etnews.com/20261211000353
 
 [민간]
-◾ 퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속
-https://www.etnews.com/20261210000175
+◾ AI, 스스로 최적의 문제 해결 전략과 도구 선택한다…MIT·하버드대·IBM, 추론 정확도 38%에서 72%로 높여
+https://www.aitimes.kr/news/articleView.html?idxno=43189
 
-◾ 메타, AI 에이전트 ＇뮤즈＇ 韓 상륙…올리브영·요기요·무신사 제휴
-https://www.etnews.com/20261210000277
+◾ 메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보
+https://www.aitimes.com/news/articleView.html?idxno=218360
 
-◾ “새해 서울 전역 오늘·새벽배송”…네이버, AI·피지컬 기술로 배송 판도 뒤집는다
-https://www.etnews.com/20261210000261
+◾ 아톤, AI 에이전트 인증·API 검증·PQC로 금융권 공략
+https://www.etnews.com/20261211000130
+
+◾ 코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시
+https://www.etnews.com/20261211000114
+
+◾ 카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용
+https://www.etnews.com/20261211000071
 
 [기관]
-◾ 국회 AI 미래전환, 국가AI전략위 찾아 입법·정책 협력 논의
-https://www.etnews.com/20261210000499
+◾ ('26. 12. 11.) 국가AI전략위, 양자보안 전략 세미나 개최
+https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1220
 
-◾ 공공기관, 국산 AI반도체 ＇퍼스트 펭귄＇ 나선다…반도체특별법 우선구매 추진
-https://www.etnews.com/20261210000493
+◾ 국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야”
+https://www.etnews.com/20261211000375
 
-◾ 과기정통부, 제조 인공지능 혁신의 거점이 될 ‘경남 이노베이션아카데미’ 신설
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188080&searchOpt=ALL&searchTxt=
+◾ 동남권 AI 인재 양성 ＇경남이노베이션아카데미＇ 거점 인프라 경남대에 문 열어
+https://www.etnews.com/20261211000036
 
-◾ 지역이 그리는 인공지능 전환, 5극3특 균형성장 이끈다
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188077&searchOpt=ALL&searchTxt=
-
-◾ 인공지능과 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188071&searchOpt=ALL&searchTxt=
+◾ 인공지능으로 과학문제 풀고 연구동료 만든다… 「AI Co-Scientist Challenge Korea 2027」 경진대회 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188083&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 美 국방부, 1년 만에 AI 에이전트 60만개 구축…제미나이 활성 이용자 170만명·누적 질의 3억건
-https://www.aitimes.kr/news/articleView.html?idxno=43128
+◾ 美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명
+https://www.etnews.com/20261211000183
 
-[기타]
-◾ [사설] 국가 사이버보안 AI모델 기대한다
-https://www.etnews.com/20261210000437
+◾ 앤트로픽 공동창업자 캐플런, “AI 지능에 한계는 없다, 실질적 제약은 에너지다〃
+https://www.aitimes.kr/news/articleView.html?idxno=43190
+
+◾ 앤트로픽, 업무용 에이전트 ＇클로드 듀엣＇ 정식 출시...한국 포함 153개국
+https://www.aitimes.com/news/articleView.html?idxno=218345
+
+◾ 엔비디아, 해외 데이터센터 GPU ＇소유권 유지＇…“최종 사용자 검증 체계 도입”
+https://www.etnews.com/20261211000012
+
+◾ 美타임 ＇올해의 인물＇에 다리오 아모데이 앤트로픽 CEO
+https://www.etnews.com/20261211000006
 
 📚 간행물
-◾ 제목: AI 기반 기술사업화의 전환: 단계별 활용 현황과 정책과제
-https://www.kisti.re.kr/post/policy-report/7190
-
-◾ 양자-HPC 하이브리드 인프라의 운영·활용 사례와 시사점
-https://www.kisti.re.kr/post/policy-report/7189
-
-◾ 피지컬 AI의 시대, 제조 강국 독일의 선택
-https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=75&cateCont=A0513&cbIdx=0&searchKey=
+◾ 행동하는 AI 시대, 새로운 통제 기술의 부상 [ICT SPOT ISSUE(2026-11호)]
+https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261211-000001&cpage=1&rows=10&searchTarget=all
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
