@@ -3084,7 +3084,7 @@
       "fetched": 0,
       "new": 0,
       "total": 0,
-      "attempts": 1,
+      "attempts": 2,
       "error": "Traceback (most recent call last): | selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"[class*='SubGnb_labelCo"
     }
   }
