@@ -3215,8 +3215,8 @@
       "fetched": 0,
       "new": 0,
       "total": 0,
-      "attempts": 2,
-      "error": "ScraperAPI 렌더링 실패 (HTTPError: 500 Server Error: Internal Server Error for url: http://api.scraperapi.com/?api_key=[3번 키]&url=https%3A%2F%2Fwww.tta.or.kr%2Ftta%2FweeklyDataList%3Frep%3D1%26key%3D310&co"
+      "attempts": 3,
+      "error": "접속 실패 (TimeoutException: Message: timeout: Timed out receiving message from renderer: 38.839 | 접속 실패 (TimeoutException: Message: timeout: Timed out receiving message from renderer: 39.256 | TTA 목록을 하나"
     }
   }
 }
