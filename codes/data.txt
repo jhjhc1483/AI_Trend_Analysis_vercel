@@ -1,58 +1,21 @@
-📢26.12.12 AI 일일 동향📢
+📢26.12.13 AI 일일 동향📢
 
 📰 오늘의 기사
-[국방]
-◾ 李 “전략기술시설 보안점검” 지시에…靑, 민관군 공동대응 회의 개최
-https://www.etnews.com/20261211000353
-
-[민간]
-◾ AI, 스스로 최적의 문제 해결 전략과 도구 선택한다…MIT·하버드대·IBM, 추론 정확도 38%에서 72%로 높여
-https://www.aitimes.kr/news/articleView.html?idxno=43189
-
-◾ 메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보
-https://www.aitimes.com/news/articleView.html?idxno=218360
-
-◾ 아톤, AI 에이전트 인증·API 검증·PQC로 금융권 공략
-https://www.etnews.com/20261211000130
-
-◾ 코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시
-https://www.etnews.com/20261211000114
-
-◾ 카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용
-https://www.etnews.com/20261211000071
-
-[기관]
-◾ ('26. 12. 11.) 국가AI전략위, 양자보안 전략 세미나 개최
-https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1220
-
-◾ 국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야”
-https://www.etnews.com/20261211000375
-
-◾ 동남권 AI 인재 양성 ＇경남이노베이션아카데미＇ 거점 인프라 경남대에 문 열어
-https://www.etnews.com/20261211000036
-
-◾ 인공지능으로 과학문제 풀고 연구동료 만든다… 「AI Co-Scientist Challenge Korea 2027」 경진대회 개최
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188083&searchOpt=ALL&searchTxt=
-
 [해외]
-◾ 美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명
-https://www.etnews.com/20261211000183
+◾ AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진
+https://www.aitimes.kr/news/articleView.html?idxno=43198
 
-◾ 앤트로픽 공동창업자 캐플런, “AI 지능에 한계는 없다, 실질적 제약은 에너지다〃
-https://www.aitimes.kr/news/articleView.html?idxno=43190
+◾ 더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43195
 
-◾ 앤트로픽, 업무용 에이전트 ＇클로드 듀엣＇ 정식 출시...한국 포함 153개국
-https://www.aitimes.com/news/articleView.html?idxno=218345
+◾ 구글, ＇제미나이 4＇로 수학 난제 해결…증명 코드만 17억8000만줄
+https://www.aitimes.com/news/articleView.html?idxno=218371
 
-◾ 엔비디아, 해외 데이터센터 GPU ＇소유권 유지＇…“최종 사용자 검증 체계 도입”
-https://www.etnews.com/20261211000012
+◾ 미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포
+https://www.aitimes.com/news/articleView.html?idxno=218370
 
-◾ 美타임 ＇올해의 인물＇에 다리오 아모데이 앤트로픽 CEO
-https://www.etnews.com/20261211000006
-
-📚 간행물
-◾ 행동하는 AI 시대, 새로운 통제 기술의 부상 [ICT SPOT ISSUE(2026-11호)]
-https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261211-000001&cpage=1&rows=10&searchTarget=all
+◾ 미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론
+https://www.aitimes.com/news/articleView.html?idxno=218368
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

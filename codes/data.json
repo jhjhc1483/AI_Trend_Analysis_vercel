@@ -52186,5 +52186,169 @@
       ]
     },
     "briefing": "- 대통령 지시에 따라 전략기술시설 보안점검을 위한 민관군 공동대응 회의가 개최되었습니다.\n- 국가AI전략위원회에서 핵심기반시설에 대한 양자내성암호(PQC) 전환의 필요성이 제기되었습니다.\n- 엔비디아가 해외 데이터센터 GPU의 소유권을 유지하며 최종 사용자 검증 체계를 도입하기로 했습니다."
+  },
+  "26.12.13": {
+    "ai_pick": [
+      {
+        "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "미국 주지사의 AI 컴퓨팅 인프라 규제 입법 추진으로 글로벌 AI 통제권 강화 움직임.",
+        "keywords": [
+          "AI 규제",
+          "인프라 제한",
+          "스팬버거"
+        ]
+      },
+      {
+        "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "오픈AI의 GPT-6.3 아스트라 출시와 안전성 평가 공개로 프런티어 AI 경쟁 가속화.",
+        "keywords": [
+          "GPT-6.3 아스트라",
+          "오픈AI",
+          "안전성 평가"
+        ]
+      },
+      {
+        "title": "구글, ＇제미나이 4＇로 수학 난제 해결…증명 코드만 17억8000만줄",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "구글 제미나이 4가 수학적 난제 해결 등 과학적 연구 역량을 입증하며 기술적 진보 과시.",
+        "keywords": [
+          "제미나이 4",
+          "구글",
+          "수학 난제"
+        ]
+      },
+      {
+        "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "미국 실업보험 시스템에 대한 대규모 사이버 공격으로 AI 기반 인프라 보안 중요성 부각.",
+        "keywords": [
+          "사이버 공격",
+          "실업보험 시스템",
+          "보안"
+        ]
+      },
+      {
+        "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218368",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "미국 정부가 첨단 AI 기술에 대한 승인 및 기밀화를 골자로 한 소프트 국유화 논의 시작.",
+        "keywords": [
+          "소프트 국유화",
+          "AI 정책",
+          "미국 정부"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-13T04:12:02+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-12",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 54
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 37,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 5,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "해외": [
+        {
+          "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "미국 주지사의 AI 컴퓨팅 인프라 규제 입법 추진으로 글로벌 AI 통제권 강화 움직임.",
+          "keywords": [
+            "AI 규제",
+            "인프라 제한",
+            "스팬버거"
+          ]
+        },
+        {
+          "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "오픈AI의 GPT-6.3 아스트라 출시와 안전성 평가 공개로 프런티어 AI 경쟁 가속화.",
+          "keywords": [
+            "GPT-6.3 아스트라",
+            "오픈AI",
+            "안전성 평가"
+          ]
+        },
+        {
+          "title": "구글, ＇제미나이 4＇로 수학 난제 해결…증명 코드만 17억8000만줄",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "구글 제미나이 4가 수학적 난제 해결 등 과학적 연구 역량을 입증하며 기술적 진보 과시.",
+          "keywords": [
+            "제미나이 4",
+            "구글",
+            "수학 난제"
+          ]
+        },
+        {
+          "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "미국 실업보험 시스템에 대한 대규모 사이버 공격으로 AI 기반 인프라 보안 중요성 부각.",
+          "keywords": [
+            "사이버 공격",
+            "실업보험 시스템",
+            "보안"
+          ]
+        },
+        {
+          "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218368",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "미국 정부가 첨단 AI 기술에 대한 승인 및 기밀화를 골자로 한 소프트 국유화 논의 시작.",
+          "keywords": [
+            "소프트 국유화",
+            "AI 정책",
+            "미국 정부"
+          ]
+        }
+      ]
+    }
   }
 }

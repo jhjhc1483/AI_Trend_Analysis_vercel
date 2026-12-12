@@ -1,194 +1,67 @@
 [
   {
-    "title": "李 “전략기술시설 보안점검” 지시에…靑, 민관군 공동대응 회의 개최",
-    "link": "https://www.etnews.com/20261211000353",
-    "site": "ETNEWS",
-    "category": "국방",
+    "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+    "site": "AINEWS",
+    "category": "해외",
     "score": 5,
-    "reason": "청와대 주도 민관군 공동 대응 회의를 통해 국가 주요시설의 AI 보안 강화 추진",
+    "reason": "미국 주지사의 AI 컴퓨팅 인프라 규제 입법 추진으로 글로벌 AI 통제권 강화 움직임.",
     "keywords": [
-      "청와대",
-      "보안점검",
-      "민관군공동대응"
+      "AI 규제",
+      "인프라 제한",
+      "스팬버거"
     ]
   },
   {
-    "title": "('26. 12. 11.) 국가AI전략위, 양자보안 전략 세미나 개최",
-    "link": "https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1220",
-    "site": "AIKOREA",
-    "category": "기관",
-    "score": 4,
-    "reason": "국가AI전략위가 핵심 기반 시설 보호를 위한 양자내성암호 전환 및 보안 전략 논의",
+    "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 5,
+    "reason": "오픈AI의 GPT-6.3 아스트라 출시와 안전성 평가 공개로 프런티어 AI 경쟁 가속화.",
     "keywords": [
-      "국가AI전략위원회",
-      "양자보안",
-      "보안전략"
+      "GPT-6.3 아스트라",
+      "오픈AI",
+      "안전성 평가"
     ]
   },
   {
-    "title": "국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야”",
-    "link": "https://www.etnews.com/20261211000375",
-    "site": "ETNEWS",
-    "category": "기관",
+    "title": "구글, ＇제미나이 4＇로 수학 난제 해결…증명 코드만 17억8000만줄",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+    "site": "AITIMES",
+    "category": "해외",
     "score": 4,
-    "reason": "공공기관의 보안 강화를 위해 양자내성암호(PQC)로의 전환 필요성 공식화",
+    "reason": "구글 제미나이 4가 수학적 난제 해결 등 과학적 연구 역량을 입증하며 기술적 진보 과시.",
     "keywords": [
-      "국가AI전략위원회",
-      "PQC",
+      "제미나이 4",
+      "구글",
+      "수학 난제"
+    ]
+  },
+  {
+    "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "미국 실업보험 시스템에 대한 대규모 사이버 공격으로 AI 기반 인프라 보안 중요성 부각.",
+    "keywords": [
+      "사이버 공격",
+      "실업보험 시스템",
       "보안"
     ]
   },
   {
-    "title": "美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명",
-    "link": "https://www.etnews.com/20261211000183",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "미 국방수권법 절차 표결 부결로 인한 대중국 반도체 통제 입법의 향방 주목",
-    "keywords": [
-      "미 국방수권법",
-      "대중국제재",
-      "반도체통제"
-    ]
-  },
-  {
-    "title": "앤트로픽 공동창업자 캐플런, “AI 지능에 한계는 없다, 실질적 제약은 에너지다〃",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43190",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 3,
-    "reason": "앤트로픽 공동창업자가 AI 지능의 한계와 에너지 제약의 상관관계 강조",
-    "keywords": [
-      "앤트로픽",
-      "캐플런",
-      "AI에너지"
-    ]
-  },
-  {
-    "title": "앤트로픽, 업무용 에이전트 ＇클로드 듀엣＇ 정식 출시...한국 포함 153개국",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218345",
+    "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218368",
     "site": "AITIMES",
     "category": "해외",
-    "score": 4,
-    "reason": "앤트로픽의 업무용 AI 에이전트 서비스가 한국을 포함한 전 세계 153개국에 공식 출시",
+    "score": 5,
+    "reason": "미국 정부가 첨단 AI 기술에 대한 승인 및 기밀화를 골자로 한 소프트 국유화 논의 시작.",
     "keywords": [
-      "앤트로픽",
-      "클로드듀엣",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "AI, 스스로 최적의 문제 해결 전략과 도구 선택한다…MIT·하버드대·IBM, 추론 정확도 38%에서 72%로 높여",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43189",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "글로벌 연구기관 협력을 통해 AI가 최적의 문제 해결 전략을 선택하는 추론 성능 획기적 개선",
-    "keywords": [
-      "AI추론",
-      "MIT",
-      "IBM"
-    ]
-  },
-  {
-    "title": "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218360",
-    "site": "AITIMES",
-    "category": "민간",
-    "score": 3,
-    "reason": "메타의 AI 에이전트 뮤즈가 국내 출시 직후 빠르게 사용자를 확보하며 영향력 확대",
-    "keywords": [
-      "메타",
-      "뮤즈",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "아톤, AI 에이전트 인증·API 검증·PQC로 금융권 공략",
-    "link": "https://www.etnews.com/20261211000130",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "금융권의 보안성을 강화하는 AI 에이전트 인증 기술을 발표함",
-    "keywords": [
-      "아톤",
-      "AI 에이전트",
-      "금융보안"
-    ]
-  },
-  {
-    "title": "코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시",
-    "link": "https://www.etnews.com/20261211000114",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "코히어가 스마트팩토리용 소버린 AI 및 산업 특화 에이전트를 제시함",
-    "keywords": [
-      "코히어",
-      "소버린AI",
-      "산업용 에이전트"
-    ]
-  },
-  {
-    "title": "카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용",
-    "link": "https://www.etnews.com/20261211000071",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "카카오가 온디바이스 옴니모달 AI 모델을 오픈소스로 공개함",
-    "keywords": [
-      "카카오",
-      "온디바이스AI",
-      "오픈소스"
-    ]
-  },
-  {
-    "title": "동남권 AI 인재 양성 ＇경남이노베이션아카데미＇ 거점 인프라 경남대에 문 열어",
-    "link": "https://www.etnews.com/20261211000036",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "동남권 AI 인재 양성을 위한 거점 인프라가 구축됨",
-    "keywords": [
-      "경남이노베이션아카데미",
-      "AI인재양성"
-    ]
-  },
-  {
-    "title": "엔비디아, 해외 데이터센터 GPU ＇소유권 유지＇…“최종 사용자 검증 체계 도입”",
-    "link": "https://www.etnews.com/20261211000012",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "엔비디아가 데이터센터 GPU 소유권 및 사용자 검증 체계를 도입함",
-    "keywords": [
-      "엔비디아",
-      "데이터센터",
-      "GPU"
-    ]
-  },
-  {
-    "title": "美타임 ＇올해의 인물＇에 다리오 아모데이 앤트로픽 CEO",
-    "link": "https://www.etnews.com/20261211000006",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 3,
-    "reason": "앤트로픽 CEO가 타임지 올해의 인물로 선정되며 AI 영향력 입증",
-    "keywords": [
-      "앤트로픽",
-      "다리오 아모데이"
-    ]
-  },
-  {
-    "title": "인공지능으로 과학문제 풀고 연구동료 만든다… 「AI Co-Scientist Challenge Korea 2027」 경진대회 개최",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188083&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "과기정통부가 과학 연구 협력을 위한 AI 경진대회 개최를 발표함",
-    "keywords": [
-      "과기정통부",
-      "AI Co-Scientist"
+      "소프트 국유화",
+      "AI 정책",
+      "미국 정부"
     ]
   }
 ]
