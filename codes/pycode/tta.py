@@ -76,17 +76,28 @@ def fetch_via_selenium(page_url):
     from selenium import webdriver
     from selenium.webdriver.chrome.options import Options
     from selenium.webdriver.chrome.service import Service
+    from selenium.common.exceptions import TimeoutException
     from webdriver_manager.chrome import ChromeDriverManager
 
     options = Options()
     options.add_argument("--headless")
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")
+    # 'eager': 본문(HTML)만 준비되면 진행 — 느린 외부 리소스(광고·통계 스크립트 등) 때문에 막히지 않도록
+    options.page_load_strategy = "eager"
     driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
-    driver.set_page_load_timeout(40)
+    driver.set_page_load_timeout(30)
     try:
-        driver.get(page_url)
-        time.sleep(8)  # 목록 데이터를 불러와 그릴 시간
+        try:
+            driver.get(page_url)
+        except TimeoutException:
+            # 페이지가 끝까지 안 떠도 지금까지 그려진 내용으로 시도
+            print("  페이지 로딩 30초 초과 → 로딩을 멈추고 현재 화면으로 시도")
+            try:
+                driver.execute_script("window.stop();")
+            except Exception:
+                pass
+        time.sleep(10)  # 목록 데이터를 불러와 그릴 시간
         return driver.page_source
     finally:
         driver.quit()
