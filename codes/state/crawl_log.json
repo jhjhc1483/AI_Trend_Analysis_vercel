@@ -3215,8 +3215,8 @@
       "fetched": 0,
       "new": 0,
       "total": 0,
-      "attempts": 3,
-      "error": "접속 실패 (TimeoutException: Message: timeout: Timed out receiving message from renderer: 38.839 | 접속 실패 (TimeoutException: Message: timeout: Timed out receiving message from renderer: 39.256 | TTA 목록을 하나"
+      "attempts": 4,
+      "error": "TTA 목록을 하나도 가져오지 못했습니다. (모든 주소에서 실패)"
     }
   }
 }
