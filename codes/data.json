@@ -52351,5 +52351,243 @@
       ]
     },
     "briefing": "- 미국 버지니아 주지사가 고위험 AI 연산을 제한하고 통제권을 강화하는 입법을 추진하고 있습니다.\n- 오픈AI가 인간의 개입 없이 복잡한 문제를 해결하는 'GPT-6.3 아스트라'의 안전성 평가 결과를 공개했습니다.\n- 미국 정부 내에서 첨단 AI 기술을 국가 전략 자산으로 간주해 정부 승인 및 기밀화를 검토하는 ‘소프트 국유화’ 논의가 제기되었습니다."
+  },
+  "26.12.14": {
+    "ai_pick": [
+      {
+        "title": "사이버작전사 ‘보안 AI’ 개발 추진",
+        "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjA1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "국방",
+        "score": 5,
+        "reason": "사이버작전사령부가 보안 AI 개발을 공식 추진하며 국방 보안 강화",
+        "keywords": [
+          "사이버작전사령부",
+          "보안AI"
+        ]
+      },
+      {
+        "title": "육군 최초 ‘스마트디지털 교실’ 개소",
+        "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjA2MCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+        "site": "MND",
+        "category": "육군",
+        "score": 4,
+        "reason": "육군 최초 스마트디지털 교실 개소를 통한 AI 기반 교육 환경 조성",
+        "keywords": [
+          "육군",
+          "스마트디지털교실"
+        ]
+      },
+      {
+        "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "모바일 AI 에이전트 기술의 등장으로 스마트폰 자동화 구현",
+        "keywords": [
+          "앱브릿지",
+          "모바일AI에이전트"
+        ]
+      },
+      {
+        "title": "미드저니, ＇V9＇ 출시...이미지 생성에 ＇추론 모드＇ 본격 도입",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218389",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "미드저니 V9 출시와 함께 이미지 생성 분야에 추론 모드 도입",
+        "keywords": [
+          "미드저니",
+          "추론모드"
+        ]
+      },
+      {
+        "title": "“AI G3 넘어 AI서비스 G1으로”…＇AI서비스강국코리아 추진본부＇ 출범",
+        "link": "https://www.etnews.com/20261213000045",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "AI 서비스 강국 도약을 위한 AI서비스강국코리아 추진본부 출범",
+        "keywords": [
+          "과기정통부",
+          "AI서비스추진본부"
+        ]
+      },
+      {
+        "title": "美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정",
+        "link": "https://www.etnews.com/20261213000022",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "미 국방부의 사이버보안 및 AI 예산 대규모 추가 배정 소식",
+        "keywords": [
+          "미국방부",
+          "사이버보안"
+        ]
+      },
+      {
+        "title": "美 메릴랜드주, AI 해킹에 비상사태 선포",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293",
+        "site": "kookbang",
+        "category": "해외",
+        "score": 4,
+        "reason": "미국 메릴랜드주 AI 기반 사이버 공격 대응 사례로 보안 경각심 공유 필요",
+        "keywords": [
+          "AI 해킹",
+          "사이버보안",
+          "메릴랜드"
+        ]
+      },
+      {
+        "title": "“하루 이상 자율 작업” 오픈AI, 새 모델 공개",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/5/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293",
+        "site": "kookbang",
+        "category": "해외",
+        "score": 4,
+        "reason": "하루 이상 자율 작업이 가능한 오픈AI의 새로운 고성능 모델 공개",
+        "keywords": [
+          "OpenAI",
+          "AI 에이전트",
+          "자율 작업"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-14T04:14:24+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-13",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 36
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 115,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 9
+      },
+      "selected": {
+        "articles": 8,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "사이버작전사 ‘보안 AI’ 개발 추진",
+          "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjA1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "국방",
+          "score": 5,
+          "reason": "사이버작전사령부가 보안 AI 개발을 공식 추진하며 국방 보안 강화",
+          "keywords": [
+            "사이버작전사령부",
+            "보안AI"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "육군 최초 ‘스마트디지털 교실’ 개소",
+          "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjA2MCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+          "site": "MND",
+          "category": "육군",
+          "score": 4,
+          "reason": "육군 최초 스마트디지털 교실 개소를 통한 AI 기반 교육 환경 조성",
+          "keywords": [
+            "육군",
+            "스마트디지털교실"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "모바일 AI 에이전트 기술의 등장으로 스마트폰 자동화 구현",
+          "keywords": [
+            "앱브릿지",
+            "모바일AI에이전트"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "미드저니, ＇V9＇ 출시...이미지 생성에 ＇추론 모드＇ 본격 도입",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218389",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "미드저니 V9 출시와 함께 이미지 생성 분야에 추론 모드 도입",
+          "keywords": [
+            "미드저니",
+            "추론모드"
+          ]
+        },
+        {
+          "title": "美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정",
+          "link": "https://www.etnews.com/20261213000022",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "미 국방부의 사이버보안 및 AI 예산 대규모 추가 배정 소식",
+          "keywords": [
+            "미국방부",
+            "사이버보안"
+          ]
+        },
+        {
+          "title": "美 메릴랜드주, AI 해킹에 비상사태 선포",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293",
+          "site": "kookbang",
+          "category": "해외",
+          "score": 4,
+          "reason": "미국 메릴랜드주 AI 기반 사이버 공격 대응 사례로 보안 경각심 공유 필요",
+          "keywords": [
+            "AI 해킹",
+            "사이버보안",
+            "메릴랜드"
+          ]
+        },
+        {
+          "title": "“하루 이상 자율 작업” 오픈AI, 새 모델 공개",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/5/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293",
+          "site": "kookbang",
+          "category": "해외",
+          "score": 4,
+          "reason": "하루 이상 자율 작업이 가능한 오픈AI의 새로운 고성능 모델 공개",
+          "keywords": [
+            "OpenAI",
+            "AI 에이전트",
+            "자율 작업"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "“AI G3 넘어 AI서비스 G1으로”…＇AI서비스강국코리아 추진본부＇ 출범",
+          "link": "https://www.etnews.com/20261213000045",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "AI 서비스 강국 도약을 위한 AI서비스강국코리아 추진본부 출범",
+          "keywords": [
+            "과기정통부",
+            "AI서비스추진본부"
+          ]
+        }
+      ]
+    }
   }
 }

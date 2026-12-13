@@ -1,21 +1,34 @@
-📢26.12.13 AI 일일 동향📢
+📢26.12.14 AI 일일 동향📢
 
 📰 오늘의 기사
+[국방]
+◾ 사이버작전사 ‘보안 AI’ 개발 추진
+https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjA1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+[육군]
+◾ 육군 최초 ‘스마트디지털 교실’ 개소
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjA2MCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+[민간]
+◾ 스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43204
+
+[기관]
+◾ “AI G3 넘어 AI서비스 G1으로”…＇AI서비스강국코리아 추진본부＇ 출범
+https://www.etnews.com/20261213000045
+
 [해외]
-◾ AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진
-https://www.aitimes.kr/news/articleView.html?idxno=43198
+◾ 미드저니, ＇V9＇ 출시...이미지 생성에 ＇추론 모드＇ 본격 도입
+https://www.aitimes.com/news/articleView.html?idxno=218389
 
-◾ 더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43195
+◾ 美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정
+https://www.etnews.com/20261213000022
 
-◾ 구글, ＇제미나이 4＇로 수학 난제 해결…증명 코드만 17억8000만줄
-https://www.aitimes.com/news/articleView.html?idxno=218371
+◾ 美 메릴랜드주, AI 해킹에 비상사태 선포
+https://kookbang.dema.mil.kr/newsWeb/20261214/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293
 
-◾ 미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포
-https://www.aitimes.com/news/articleView.html?idxno=218370
-
-◾ 미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론
-https://www.aitimes.com/news/articleView.html?idxno=218368
+◾ “하루 이상 자율 작업” 오픈AI, 새 모델 공개
+https://kookbang.dema.mil.kr/newsWeb/20261214/5/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

@@ -1,67 +1,100 @@
 [
   {
-    "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
-    "site": "AINEWS",
-    "category": "해외",
+    "title": "사이버작전사 ‘보안 AI’ 개발 추진",
+    "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjA1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "site": "MND",
+    "category": "국방",
     "score": 5,
-    "reason": "미국 주지사의 AI 컴퓨팅 인프라 규제 입법 추진으로 글로벌 AI 통제권 강화 움직임.",
+    "reason": "사이버작전사령부가 보안 AI 개발을 공식 추진하며 국방 보안 강화",
     "keywords": [
-      "AI 규제",
-      "인프라 제한",
-      "스팬버거"
+      "사이버작전사령부",
+      "보안AI"
     ]
   },
   {
-    "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 5,
-    "reason": "오픈AI의 GPT-6.3 아스트라 출시와 안전성 평가 공개로 프런티어 AI 경쟁 가속화.",
+    "title": "육군 최초 ‘스마트디지털 교실’ 개소",
+    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjA2MCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "site": "MND",
+    "category": "육군",
+    "score": 4,
+    "reason": "육군 최초 스마트디지털 교실 개소를 통한 AI 기반 교육 환경 조성",
     "keywords": [
-      "GPT-6.3 아스트라",
-      "오픈AI",
-      "안전성 평가"
+      "육군",
+      "스마트디지털교실"
     ]
   },
   {
-    "title": "구글, ＇제미나이 4＇로 수학 난제 해결…증명 코드만 17억8000만줄",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+    "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "모바일 AI 에이전트 기술의 등장으로 스마트폰 자동화 구현",
+    "keywords": [
+      "앱브릿지",
+      "모바일AI에이전트"
+    ]
+  },
+  {
+    "title": "미드저니, ＇V9＇ 출시...이미지 생성에 ＇추론 모드＇ 본격 도입",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218389",
     "site": "AITIMES",
+    "category": "해외",
+    "score": 3,
+    "reason": "미드저니 V9 출시와 함께 이미지 생성 분야에 추론 모드 도입",
+    "keywords": [
+      "미드저니",
+      "추론모드"
+    ]
+  },
+  {
+    "title": "“AI G3 넘어 AI서비스 G1으로”…＇AI서비스강국코리아 추진본부＇ 출범",
+    "link": "https://www.etnews.com/20261213000045",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 5,
+    "reason": "AI 서비스 강국 도약을 위한 AI서비스강국코리아 추진본부 출범",
+    "keywords": [
+      "과기정통부",
+      "AI서비스추진본부"
+    ]
+  },
+  {
+    "title": "美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정",
+    "link": "https://www.etnews.com/20261213000022",
+    "site": "ETNEWS",
+    "category": "해외",
+    "score": 5,
+    "reason": "미 국방부의 사이버보안 및 AI 예산 대규모 추가 배정 소식",
+    "keywords": [
+      "미국방부",
+      "사이버보안"
+    ]
+  },
+  {
+    "title": "美 메릴랜드주, AI 해킹에 비상사태 선포",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293",
+    "site": "kookbang",
     "category": "해외",
     "score": 4,
-    "reason": "구글 제미나이 4가 수학적 난제 해결 등 과학적 연구 역량을 입증하며 기술적 진보 과시.",
+    "reason": "미국 메릴랜드주 AI 기반 사이버 공격 대응 사례로 보안 경각심 공유 필요",
     "keywords": [
-      "제미나이 4",
-      "구글",
-      "수학 난제"
+      "AI 해킹",
+      "사이버보안",
+      "메릴랜드"
     ]
   },
   {
-    "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218370",
-    "site": "AITIMES",
+    "title": "“하루 이상 자율 작업” 오픈AI, 새 모델 공개",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261214/5/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293",
+    "site": "kookbang",
     "category": "해외",
     "score": 4,
-    "reason": "미국 실업보험 시스템에 대한 대규모 사이버 공격으로 AI 기반 인프라 보안 중요성 부각.",
+    "reason": "하루 이상 자율 작업이 가능한 오픈AI의 새로운 고성능 모델 공개",
     "keywords": [
-      "사이버 공격",
-      "실업보험 시스템",
-      "보안"
-    ]
-  },
-  {
-    "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218368",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 5,
-    "reason": "미국 정부가 첨단 AI 기술에 대한 승인 및 기밀화를 골자로 한 소프트 국유화 논의 시작.",
-    "keywords": [
-      "소프트 국유화",
-      "AI 정책",
-      "미국 정부"
+      "OpenAI",
+      "AI 에이전트",
+      "자율 작업"
     ]
   }
 ]
