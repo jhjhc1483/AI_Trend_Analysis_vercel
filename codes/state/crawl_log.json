@@ -3473,12 +3473,11 @@
     },
     "tta.py": {
       "name": "한국정보통신기술협회(TTA)",
-      "status": "FAILED",
-      "fetched": 0,
-      "new": 0,
-      "total": 0,
-      "attempts": 1,
-      "error": "TTA 목록을 하나도 가져오지 못했습니다. (모든 주소에서 실패)"
+      "status": "SUCCESS",
+      "fetched": 10,
+      "new": 10,
+      "total": 60,
+      "attempts": 2
     }
   }
 }
