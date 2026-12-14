@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "title": "[26-31] 독일, 「사이버보안 강화법」 제정 ('26.12.2)",
+    "link": "https://www.kisa.or.kr/20201/form?postSeq=301&page=1",
+    "site": "KISA",
+    "category": "간행물",
+    "score": 5,
+    "reason": "사이버보안 법제화는 국가 방어 전략의 필수적 요소임",
+    "keywords": [
+      "사이버보안",
+      "독일",
+      "법제화"
+    ]
+  },
+  {
+    "title": "NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 3)",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30278&parentSeq=30278",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 3,
+    "reason": "디지털 기술을 활용한 사회 문제 해결 방안을 제시함",
+    "keywords": [
+      "디지털 솔루션",
+      "사회 문제",
+      "NIA"
+    ]
+  },
+  {
+    "title": "[AI Policy Insights 2026-9] AI 생성물 표시 제도의 현황과 정책 과제",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30275&parentSeq=30275",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 4,
+    "reason": "AI 생성물 규제 정책은 국방 보안 및 정보전과 직결됨",
+    "keywords": [
+      "AI 생성물",
+      "정책 과제",
+      "규제"
+    ]
+  },
+  {
+    "title": "[제1320호] AI 데이터센터 광인프라 표준화 동향: 광케이블에서 해저망 시스템까지",
+    "link": "https://www.tta.or.kr/tta/selectBbsNttList?bbsNo=63&key=441&title=%5B%EC%A0%9C1320%ED%98%B8%5D%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B4%91%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%8F%99%ED%96%A5%3A%20%EA%B4%91%EC%BC%80%EC%9D%B4%EB%B8%94%EC%97%90%EC%84%9C%20%ED%95%B4%EC%A0%80%EB%A7%9D%20%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B9%8C%EC%A7%80",
+    "site": "TTA",
+    "category": "간행물",
+    "score": 4,
+    "reason": "AI 데이터센터 광인프라는 AI 기술 인프라의 핵심임",
+    "keywords": [
+      "AI 데이터센터",
+      "광인프라",
+      "표준화"
+    ]
+  }
+]

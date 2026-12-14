@@ -1,34 +1,91 @@
-📢26.12.14 AI 일일 동향📢
+📢26.12.15 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 사이버작전사 ‘보안 AI’ 개발 추진
-https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjA1NyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ HD현대중공업, 국내 조선업계 최초 美 방산 사이버보안 인증 획득
+https://www.aitimes.kr/news/articleView.html?idxno=43206
 
-[육군]
-◾ 육군 최초 ‘스마트디지털 교실’ 개소
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjA2MCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ [2026 우수 정보보호 기술 성과] 피시오, 국방 넘어 건설·공공안전 시장 공략
+https://www.etnews.com/20261214000193
+
+◾ [전장 판도 바꾸는 드론·AI] 스스로 판을 읽고 움직이다…자율 기동의 현재 수준
+https://kookbang.dema.mil.kr/newsWeb/20261215/1/ATCE_CTGR_0020010031/view.do;JSESSIONID_kookbnagWEB=e-l18eJDXYr4qPw3tfQckHD_oZxRihfGtw8cs7AHL5AOPPWu8l0m!965578293
+
+◾ 조선 ‘물소뿔’과 엔비디아 사태가 던지는 방산 보안의 경고
+https://kookbang.dema.mil.kr/newsWeb/20261215/1/ATCE_CTGR_0050030000/view.do;JSESSIONID_kookbnagWEB=e-l18eJDXYr4qPw3tfQckHD_oZxRihfGtw8cs7AHL5AOPPWu8l0m!965578293
+
+◾ AI 시대에도 군사영어가 필요한 이유
+https://kookbang.dema.mil.kr/newsWeb/20261215/1/ATCE_CTGR_0050060000/view.do;JSESSIONID_kookbnagWEB=e-l18eJDXYr4qPw3tfQckHD_oZxRihfGtw8cs7AHL5AOPPWu8l0m!965578293
 
 [민간]
-◾ 스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43204
+◾ MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축
+https://www.aitimes.kr/news/articleView.html?idxno=43221
+
+◾ 대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격
+https://www.aitimes.kr/news/articleView.html?idxno=43214
+
+◾ 팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택
+https://www.aitimes.kr/news/articleView.html?idxno=43211
+
+◾ 솔트룩스, 오픈AI·MS·엔비디아 주도 ＇AI 컨텍스트 표준 협력체＇ 합류
+https://www.aitimes.com/news/articleView.html?idxno=218432
+
+◾ SPRi “AI 활용 높지만 성과 전환 미흡…SW 생산·수익모델 바꿔야”
+https://www.etnews.com/20261214000393
+
+◾ 데이터브릭스, 금융 특화 AI 솔루션 출시…은행·보험 핵심 업무 자동화
+https://www.etnews.com/20261214000254
 
 [기관]
-◾ “AI G3 넘어 AI서비스 G1으로”…＇AI서비스강국코리아 추진본부＇ 출범
-https://www.etnews.com/20261213000045
+◾ 「나토(NATO) 표준 검색 시스템」 구축... 나토 방산시장 진출 뒷받침 기대
+https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59598&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+
+◾ TTA, ＇고영향 AI＇ 첫 시범인증…민간 주도 안전·신뢰 검증 본격화
+https://www.etnews.com/20261214000332
+
+◾ 데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188091&searchOpt=ALL&searchTxt=
+
+◾ 식약처, AI 신약개발 규제 불확실성 낮춘다…신뢰성 평가 기준 마련
+https://www.etnews.com/20261214000259
+
+◾ 국민과 함께 만들어 가는 ‘모두의 AI’(약칭 “모두 아이”)가 여러분의 일상에 찾아옵니다
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188092&searchOpt=ALL&searchTxt=
+
+◾ 국민 아이디어, 과학관 인공지능이 되다
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188097&searchOpt=ALL&searchTxt=
+
+◾ 감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188087&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 미드저니, ＇V9＇ 출시...이미지 생성에 ＇추론 모드＇ 본격 도입
-https://www.aitimes.com/news/articleView.html?idxno=218389
+◾ GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득
+https://www.aitimes.com/news/articleView.html?idxno=218422
 
-◾ 美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정
-https://www.etnews.com/20261213000022
+◾ 블랙 포레스트 랩스, ＇플럭스 3.1 비디오＇ 공개...영상 합성 평가 1위
+https://www.aitimes.com/news/articleView.html?idxno=218438
 
-◾ 美 메릴랜드주, AI 해킹에 비상사태 선포
-https://kookbang.dema.mil.kr/newsWeb/20261214/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293
+◾ 앤트로픽 “사회과학 연구서 AI 코딩 에이전트 활용 2배 증가”
+https://www.etnews.com/20261214000329
 
-◾ “하루 이상 자율 작업” 오픈AI, 새 모델 공개
-https://kookbang.dema.mil.kr/newsWeb/20261214/5/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=CZ9wy0WPzNeld7-Ty532GyC0HxFmcyNnzN8FmkUc8i3nNWnix1nv!965578293
+◾ 구글 클라우드, MBC에 기업용 제미나이 공급…AI 에이전트 업무 환경 구축
+https://www.etnews.com/20261214000248
+
+◾ 에이아이코리아, 美 인디애나 공장 확보…물류로봇 현지 생산
+https://www.etnews.com/20261214000307
+
+📚 간행물
+◾ [26-31] 독일, 「사이버보안 강화법」 제정 ('26.12.2)
+https://www.kisa.or.kr/20201/form?postSeq=301&page=1
+
+◾ NIA AI&DIgital Insight #6 – Digital Solutions for Social Challenges (Vol. 3)
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99984&bcIdx=30278&parentSeq=30278
+
+◾ [AI Policy Insights 2026-9] AI 생성물 표시 제도의 현황과 정책 과제
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30275&parentSeq=30275
+
+◾ [제1320호] AI 데이터센터 광인프라 표준화 동향: 광케이블에서 해저망 시스템까지
+https://www.tta.or.kr/tta/selectBbsNttList?bbsNo=63&key=441&title=%5B%EC%A0%9C1320%ED%98%B8%5D%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B4%91%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%8F%99%ED%96%A5%3A%20%EA%B4%91%EC%BC%80%EC%9D%B4%EB%B8%94%EC%97%90%EC%84%9C%20%ED%95%B4%EC%A0%80%EB%A7%9D%20%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B9%8C%EC%A7%80
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
