@@ -53335,5 +53335,633 @@
       ]
     },
     "briefing": "- 전장 환경에서 AI가 스스로 상황을 판단하고 기동하는 자율 기동 기술의 현재 수준과 변화가 주목받고 있습니다.\n- HD현대중공업이 국내 조선업계 최초로 미 방산 사이버보안 인증을 획득하며 방산 보안 체계 강화의 중요성이 부각되고 있습니다.\n- 나토(NATO) 표준 검색 시스템 구축이 추진되어 국내 방산 업체의 나토 시장 진출 기반 마련에 대한 기대가 제기되었습니다."
+  },
+  "26.12.16": {
+    "ai_pick": [
+      {
+        "title": "국방AI리더스포럼, ＇2026 AWARD＇ 시상식 개최···2027년 현장 실증·군 소요 연계 본격화",
+        "link": "https://www.etnews.com/20261215000405",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "국방AI리더스포럼의 성과와 향후 군 소요 연계 방안 제시",
+        "keywords": [
+          "국방AI리더스포럼",
+          "군 소요 연계"
+        ]
+      },
+      {
+        "title": "리벨리온, 공공 AX 저변 확대…국산 NPU 실증 넘어 현장으로",
+        "link": "https://www.etnews.com/20261215000300",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 4,
+        "reason": "공공분야 AI 전환을 위해 리벨리온의 국산 NPU 실증 및 확산",
+        "keywords": [
+          "리벨리온",
+          "NPU",
+          "공공AX"
+        ]
+      },
+      {
+        "title": "네이버 AI 에이전트 ＇버드＇ 16일 출격…피클·메타·오픈AI와 정면대결",
+        "link": "https://www.etnews.com/20261215000447",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "네이버의 신규 AI 에이전트 서비스 출격 및 시장 경쟁 가속화",
+        "keywords": [
+          "네이버",
+          "AI 에이전트",
+          "버드"
+        ]
+      },
+      {
+        "title": "앤트로픽, 한국·일본서 클로드 리셀러 프로그램 첫선…삼성SDS·LG CNS·SK AX·메가존클라우드 참여",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43223",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "앤트로픽의 클로드 국내 리셀러 프로그램 시작 및 주요 기업 참여",
+        "keywords": [
+          "앤트로픽",
+          "클로드",
+          "AX"
+        ]
+      },
+      {
+        "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218484",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 4,
+        "reason": "퍼플렉시티의 대규모 투자 유치와 엔비디아의 참여",
+        "keywords": [
+          "퍼플렉시티",
+          "엔비디아"
+        ]
+      },
+      {
+        "title": "오픈AI, 챗GPT에 ＇워크＇ 통합...일반 대화에서 에이전트 바로 실행",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "오픈AI의 챗GPT 워크 통합으로 에이전트 기능 강화",
+        "keywords": [
+          "오픈AI",
+          "챗GPT",
+          "에이전트"
+        ]
+      },
+      {
+        "title": "[단독]카카오페이, 메타 AI 에이전트 ＇뮤즈＇에 결제 연동",
+        "link": "https://www.etnews.com/20261215000399",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "카카오페이와 메타의 AI 에이전트 결제 서비스 연동",
+        "keywords": [
+          "카카오페이",
+          "메타",
+          "AI 에이전트"
+        ]
+      },
+      {
+        "title": "KISTI, ＇국가AI전략위＇ 부산 현장간담회 개최...AX~기술사업화 통합 지원체계 제시",
+        "link": "https://www.etnews.com/20261215000436",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "국가AI전략위 부산 간담회서 AX 및 기술사업화 통합 지원 강조",
+        "keywords": [
+          "국가AI전략위원회",
+          "AX",
+          "KISTI"
+        ]
+      },
+      {
+        "title": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+        "site": "AITIMES",
+        "category": "기관",
+        "score": 4,
+        "reason": "정부의 보안 특화 AI 모델 연계 사업 1200억 투입 발표",
+        "keywords": [
+          "보안AI",
+          "정부정책"
+        ]
+      },
+      {
+        "title": "복지부, AI로 지역별 의료 수요 예측…재난시 환자 이송·의료자원 배분 최적화",
+        "link": "https://www.etnews.com/20261215000274",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "AI를 활용한 보건복지부의 의료 수요 예측 및 자원 최적화",
+        "keywords": [
+          "복지부",
+          "AI 의료"
+        ]
+      },
+      {
+        "title": "〃인공지능은 우리 아이들에게 안전한가?〃…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43230",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "유엔 독립 AI 패널의 아동 권리 위협 10대 위험 요소 발표",
+        "keywords": [
+          "유엔",
+          "AI위험",
+          "아동보호"
+        ]
+      },
+      {
+        "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS 〃새로운 방어 필요〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218473",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "오픈 모델의 유해 요청 방어 기능 제거에 따른 보안 우려 제기",
+        "keywords": [
+          "클로드",
+          "AI보안",
+          "오픈모델"
+        ]
+      },
+      {
+        "title": "텐센트·알리바바서 ＇블랙웰＇ 사용 흔적...중국 AI 기업 6곳으로 늘어",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218471",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "중국 주요 기업들의 엔비디아 블랙웰 도입 정황 포착",
+        "keywords": [
+          "블랙웰",
+          "중국AI",
+          "엔비디아"
+        ]
+      },
+      {
+        "title": "[우리부대 집중탐구] 첨단 기술로 혁신 속도 내는 육군탄약지원사령부",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261216/1/ATCE_CTGR_0020010010/view.do;JSESSIONID_kookbnagWEB=6q16QDlz-A7R0pMwnQNiY9tmIIpvnY_JQs49lGnX9B7umCyWKUXO!296806669",
+        "site": "kookbang",
+        "category": "육군",
+        "score": 4,
+        "reason": "육군탄약지원사령부가 첨단 기술을 도입해 군수 혁신을 추진함",
+        "keywords": [
+          "육군탄약지원사령부",
+          "첨단기술",
+          "군수혁신"
+        ]
+      },
+      {
+        "title": "G20 ‘브레이크 없는 AI’ 일제히 경고",
+        "link": "https://kookbang.dema.mil.kr/newsWeb/20261216/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=6q16QDlz-A7R0pMwnQNiY9tmIIpvnY_JQs49lGnX9B7umCyWKUXO!296806669",
+        "site": "kookbang",
+        "category": "해외",
+        "score": 4,
+        "reason": "G20 정상회의에서 AI의 무분별한 확산과 위험성에 대해 일제히 경고함",
+        "keywords": [
+          "G20",
+          "AI 경고",
+          "AI 규제"
+        ]
+      },
+      {
+        "title": "이노그리드, 베스핀글로벌과 협력 확대…AI 에이전트 활용 사례 공동 발굴",
+        "link": "https://www.etnews.com/20261215000354",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "이노그리드와 베스핀글로벌이 AI 에이전트 활용 사례를 공동으로 발굴",
+        "keywords": [
+          "이노그리드",
+          "베스핀글로벌",
+          "AI 에이전트"
+        ]
+      },
+      {
+        "title": "카카오모빌리티, 엔비디아 주최 자율주행 AI 경진대회 우승",
+        "link": "https://www.etnews.com/20261215000343",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "카카오모빌리티가 엔비디아 주최 자율주행 AI 경진대회에서 우승함",
+        "keywords": [
+          "카카오모빌리티",
+          "엔비디아",
+          "자율주행"
+        ]
+      },
+      {
+        "title": "황성필 나주시 주무관, 행정안전부 ＇AI챔피언＇ 블루 인증…AI 실무 행정업무 효율화",
+        "link": "https://www.etnews.com/20261215000313",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "지자체 공무원이 AI를 활용해 실무 행정 업무 효율화 성과를 인정받음",
+        "keywords": [
+          "AI 챔피언",
+          "행정 효율화"
+        ]
+      },
+      {
+        "title": "AI 해킹에 美 정부 무더기 피격…韓도 국가 핵심 인프라 보안 시급",
+        "link": "https://www.etnews.com/20261215000292",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "미국 정부의 AI 해킹 피해 사례를 통해 국내 국가 핵심 인프라 보안 필요성 강조",
+        "keywords": [
+          "AI 보안",
+          "국가 인프라"
+        ]
+      },
+      {
+        "title": "지오봇, 컴업 2026서 자율주행 탐사로봇 시연",
+        "link": "https://www.etnews.com/20261215000285",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "지오봇이 자율주행 탐사로봇을 시연하며 기술 경쟁력 입증",
+        "keywords": [
+          "지오봇",
+          "자율주행",
+          "탐사로봇"
+        ]
+      },
+      {
+        "title": "루닛, 英 여성 70만명 대상 유방암 AI 임상 참여…전문의 1명 대체 가능성 검증",
+        "link": "https://www.etnews.com/20261215000261",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "루닛이 영국 내 유방암 AI 임상을 통해 전문의 대체 가능성 검증",
+        "keywords": [
+          "루닛",
+          "AI 임상",
+          "의료 AI"
+        ]
+      },
+      {
+        "title": "인텔리빅스, SKT와 피지컬 AI 실증 성공…산업안전 시장 공략",
+        "link": "https://www.etnews.com/20261215000207",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "인텔리빅스가 SKT와 협력하여 산업 안전 분야 피지컬 AI 실증 성공",
+        "keywords": [
+          "인텔리빅스",
+          "SKT",
+          "피지컬 AI"
+        ]
+      },
+      {
+        "title": "페르소나AI, ＇모두의 AI＇ 에이전트 서비스 출시···전 국민 AI 시대 연다",
+        "link": "https://www.etnews.com/20261215000186",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "페르소나AI가 국민 AI 비서 서비스를 출시하며 AI 대중화 선도",
+        "keywords": [
+          "페르소나AI",
+          "에이전트 서비스",
+          "모두의 AI"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-16T00:16:49+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-15",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 36
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 197,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 18
+      },
+      "selected": {
+        "articles": 23,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "국방AI리더스포럼, ＇2026 AWARD＇ 시상식 개최···2027년 현장 실증·군 소요 연계 본격화",
+          "link": "https://www.etnews.com/20261215000405",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "국방AI리더스포럼의 성과와 향후 군 소요 연계 방안 제시",
+          "keywords": [
+            "국방AI리더스포럼",
+            "군 소요 연계"
+          ]
+        },
+        {
+          "title": "리벨리온, 공공 AX 저변 확대…국산 NPU 실증 넘어 현장으로",
+          "link": "https://www.etnews.com/20261215000300",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 4,
+          "reason": "공공분야 AI 전환을 위해 리벨리온의 국산 NPU 실증 및 확산",
+          "keywords": [
+            "리벨리온",
+            "NPU",
+            "공공AX"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "네이버 AI 에이전트 ＇버드＇ 16일 출격…피클·메타·오픈AI와 정면대결",
+          "link": "https://www.etnews.com/20261215000447",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "네이버의 신규 AI 에이전트 서비스 출격 및 시장 경쟁 가속화",
+          "keywords": [
+            "네이버",
+            "AI 에이전트",
+            "버드"
+          ]
+        },
+        {
+          "title": "앤트로픽, 한국·일본서 클로드 리셀러 프로그램 첫선…삼성SDS·LG CNS·SK AX·메가존클라우드 참여",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43223",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "앤트로픽의 클로드 국내 리셀러 프로그램 시작 및 주요 기업 참여",
+          "keywords": [
+            "앤트로픽",
+            "클로드",
+            "AX"
+          ]
+        },
+        {
+          "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218484",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 4,
+          "reason": "퍼플렉시티의 대규모 투자 유치와 엔비디아의 참여",
+          "keywords": [
+            "퍼플렉시티",
+            "엔비디아"
+          ]
+        },
+        {
+          "title": "오픈AI, 챗GPT에 ＇워크＇ 통합...일반 대화에서 에이전트 바로 실행",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "오픈AI의 챗GPT 워크 통합으로 에이전트 기능 강화",
+          "keywords": [
+            "오픈AI",
+            "챗GPT",
+            "에이전트"
+          ]
+        },
+        {
+          "title": "[단독]카카오페이, 메타 AI 에이전트 ＇뮤즈＇에 결제 연동",
+          "link": "https://www.etnews.com/20261215000399",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "카카오페이와 메타의 AI 에이전트 결제 서비스 연동",
+          "keywords": [
+            "카카오페이",
+            "메타",
+            "AI 에이전트"
+          ]
+        },
+        {
+          "title": "이노그리드, 베스핀글로벌과 협력 확대…AI 에이전트 활용 사례 공동 발굴",
+          "link": "https://www.etnews.com/20261215000354",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "이노그리드와 베스핀글로벌이 AI 에이전트 활용 사례를 공동으로 발굴",
+          "keywords": [
+            "이노그리드",
+            "베스핀글로벌",
+            "AI 에이전트"
+          ]
+        },
+        {
+          "title": "카카오모빌리티, 엔비디아 주최 자율주행 AI 경진대회 우승",
+          "link": "https://www.etnews.com/20261215000343",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "카카오모빌리티가 엔비디아 주최 자율주행 AI 경진대회에서 우승함",
+          "keywords": [
+            "카카오모빌리티",
+            "엔비디아",
+            "자율주행"
+          ]
+        },
+        {
+          "title": "지오봇, 컴업 2026서 자율주행 탐사로봇 시연",
+          "link": "https://www.etnews.com/20261215000285",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "지오봇이 자율주행 탐사로봇을 시연하며 기술 경쟁력 입증",
+          "keywords": [
+            "지오봇",
+            "자율주행",
+            "탐사로봇"
+          ]
+        },
+        {
+          "title": "루닛, 英 여성 70만명 대상 유방암 AI 임상 참여…전문의 1명 대체 가능성 검증",
+          "link": "https://www.etnews.com/20261215000261",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "루닛이 영국 내 유방암 AI 임상을 통해 전문의 대체 가능성 검증",
+          "keywords": [
+            "루닛",
+            "AI 임상",
+            "의료 AI"
+          ]
+        },
+        {
+          "title": "인텔리빅스, SKT와 피지컬 AI 실증 성공…산업안전 시장 공략",
+          "link": "https://www.etnews.com/20261215000207",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "인텔리빅스가 SKT와 협력하여 산업 안전 분야 피지컬 AI 실증 성공",
+          "keywords": [
+            "인텔리빅스",
+            "SKT",
+            "피지컬 AI"
+          ]
+        },
+        {
+          "title": "페르소나AI, ＇모두의 AI＇ 에이전트 서비스 출시···전 국민 AI 시대 연다",
+          "link": "https://www.etnews.com/20261215000186",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "페르소나AI가 국민 AI 비서 서비스를 출시하며 AI 대중화 선도",
+          "keywords": [
+            "페르소나AI",
+            "에이전트 서비스",
+            "모두의 AI"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "KISTI, ＇국가AI전략위＇ 부산 현장간담회 개최...AX~기술사업화 통합 지원체계 제시",
+          "link": "https://www.etnews.com/20261215000436",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "국가AI전략위 부산 간담회서 AX 및 기술사업화 통합 지원 강조",
+          "keywords": [
+            "국가AI전략위원회",
+            "AX",
+            "KISTI"
+          ]
+        },
+        {
+          "title": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+          "site": "AITIMES",
+          "category": "기관",
+          "score": 4,
+          "reason": "정부의 보안 특화 AI 모델 연계 사업 1200억 투입 발표",
+          "keywords": [
+            "보안AI",
+            "정부정책"
+          ]
+        },
+        {
+          "title": "복지부, AI로 지역별 의료 수요 예측…재난시 환자 이송·의료자원 배분 최적화",
+          "link": "https://www.etnews.com/20261215000274",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "AI를 활용한 보건복지부의 의료 수요 예측 및 자원 최적화",
+          "keywords": [
+            "복지부",
+            "AI 의료"
+          ]
+        },
+        {
+          "title": "황성필 나주시 주무관, 행정안전부 ＇AI챔피언＇ 블루 인증…AI 실무 행정업무 효율화",
+          "link": "https://www.etnews.com/20261215000313",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "지자체 공무원이 AI를 활용해 실무 행정 업무 효율화 성과를 인정받음",
+          "keywords": [
+            "AI 챔피언",
+            "행정 효율화"
+          ]
+        },
+        {
+          "title": "AI 해킹에 美 정부 무더기 피격…韓도 국가 핵심 인프라 보안 시급",
+          "link": "https://www.etnews.com/20261215000292",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "미국 정부의 AI 해킹 피해 사례를 통해 국내 국가 핵심 인프라 보안 필요성 강조",
+          "keywords": [
+            "AI 보안",
+            "국가 인프라"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "〃인공지능은 우리 아이들에게 안전한가?〃…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43230",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "유엔 독립 AI 패널의 아동 권리 위협 10대 위험 요소 발표",
+          "keywords": [
+            "유엔",
+            "AI위험",
+            "아동보호"
+          ]
+        },
+        {
+          "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS 〃새로운 방어 필요〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218473",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "오픈 모델의 유해 요청 방어 기능 제거에 따른 보안 우려 제기",
+          "keywords": [
+            "클로드",
+            "AI보안",
+            "오픈모델"
+          ]
+        },
+        {
+          "title": "텐센트·알리바바서 ＇블랙웰＇ 사용 흔적...중국 AI 기업 6곳으로 늘어",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218471",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "중국 주요 기업들의 엔비디아 블랙웰 도입 정황 포착",
+          "keywords": [
+            "블랙웰",
+            "중국AI",
+            "엔비디아"
+          ]
+        },
+        {
+          "title": "G20 ‘브레이크 없는 AI’ 일제히 경고",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261216/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=6q16QDlz-A7R0pMwnQNiY9tmIIpvnY_JQs49lGnX9B7umCyWKUXO!296806669",
+          "site": "kookbang",
+          "category": "해외",
+          "score": 4,
+          "reason": "G20 정상회의에서 AI의 무분별한 확산과 위험성에 대해 일제히 경고함",
+          "keywords": [
+            "G20",
+            "AI 경고",
+            "AI 규제"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "[우리부대 집중탐구] 첨단 기술로 혁신 속도 내는 육군탄약지원사령부",
+          "link": "https://kookbang.dema.mil.kr/newsWeb/20261216/1/ATCE_CTGR_0020010010/view.do;JSESSIONID_kookbnagWEB=6q16QDlz-A7R0pMwnQNiY9tmIIpvnY_JQs49lGnX9B7umCyWKUXO!296806669",
+          "site": "kookbang",
+          "category": "육군",
+          "score": 4,
+          "reason": "육군탄약지원사령부가 첨단 기술을 도입해 군수 혁신을 추진함",
+          "keywords": [
+            "육군탄약지원사령부",
+            "첨단기술",
+            "군수혁신"
+          ]
+        }
+      ]
+    }
   }
 }
