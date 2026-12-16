@@ -1,79 +1,97 @@
-📢26.12.16 AI 일일 동향📢
+📢26.12.17 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 국방AI리더스포럼, ＇2026 AWARD＇ 시상식 개최···2027년 현장 실증·군 소요 연계 본격화
-https://www.etnews.com/20261215000405
+◾ 공군 ‘AI 공중충돌 예측 시스템’ 오픈이노베이션 최우수상
+https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNjE3NSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 리벨리온, 공공 AX 저변 확대…국산 NPU 실증 넘어 현장으로
-https://www.etnews.com/20261215000300
+◾ 마키나락스·LIG시스템, 국방·제조 AI 사업 협력…AI 운영체제 ‘런웨이’ 기반 현장 적용 가속
+https://www.aitimes.kr/news/articleView.html?idxno=43252
 
-[육군]
-◾ [우리부대 집중탐구] 첨단 기술로 혁신 속도 내는 육군탄약지원사령부
-https://kookbang.dema.mil.kr/newsWeb/20261216/1/ATCE_CTGR_0020010010/view.do;JSESSIONID_kookbnagWEB=6q16QDlz-A7R0pMwnQNiY9tmIIpvnY_JQs49lGnX9B7umCyWKUXO!296806669
+◾ [위클리 경제 이슈] AI 시대, 살아남는 청년의 조건
+https://kookbang.dema.mil.kr/newsWeb/20261217/1/ATCE_CTGR_0020020007/view.do;JSESSIONID_kookbnagWEB=slaAPoif7D15ERr4ePEym-AxYwPxWyZKTJkwR5PLBtTfSWNFlkYf!296806669
 
 [민간]
-◾ 네이버 AI 에이전트 ＇버드＇ 16일 출격…피클·메타·오픈AI와 정면대결
-https://www.etnews.com/20261215000447
+◾ 퀄컴, AI 자율주행 기술기업 에이아이모티브 인수 완료…자동차 넘어 로봇·피지컬 AI로 영역 확장
+https://www.aitimes.kr/news/articleView.html?idxno=43264
 
-◾ 앤트로픽, 한국·일본서 클로드 리셀러 프로그램 첫선…삼성SDS·LG CNS·SK AX·메가존클라우드 참여
-https://www.aitimes.kr/news/articleView.html?idxno=43223
+◾ 네이버, 일상 AI 에이전트 ‘버드’ 출시...검색부터 예약·구매·길찾기까지 대신
+https://www.aitimes.kr/news/articleView.html?idxno=43247
 
-◾ 퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여
-https://www.aitimes.com/news/articleView.html?idxno=218484
+◾ 더 적은 에너지로 더 뛰어난 코딩 성능 구현…깃허브 ‘코파일럿 퓨전’, AI 에너지 소비 41%·비용 58% 절감
+https://www.aitimes.kr/news/articleView.html?idxno=43265
 
-◾ 오픈AI, 챗GPT에 ＇워크＇ 통합...일반 대화에서 에이전트 바로 실행
-https://www.aitimes.com/news/articleView.html?idxno=218460
+◾ 라인플러스, 코딩 없이 10분 만에 AI 에이전트 구축…‘액트엔진 AI’ SaaS 공개 베타 출시
+https://www.aitimes.kr/news/articleView.html?idxno=43246
 
-◾ [단독]카카오페이, 메타 AI 에이전트 ＇뮤즈＇에 결제 연동
-https://www.etnews.com/20261215000399
+◾ [이슈분석] 통신 3사, 2027년 진용 구축…AI 사업 실행력 높였다
+https://www.etnews.com/20261216000292
 
-◾ 이노그리드, 베스핀글로벌과 협력 확대…AI 에이전트 활용 사례 공동 발굴
-https://www.etnews.com/20261215000354
+◾ 라인플러스, 코딩 없이 만드는 기업용 AI 에이전트 출시
+https://www.etnews.com/20261216000345
 
-◾ 카카오모빌리티, 엔비디아 주최 자율주행 AI 경진대회 우승
-https://www.etnews.com/20261215000343
+◾ 네이버 AI 에이전트 ＇버드＇ 출격…친구와 약속 잡고 결제·예약까지
+https://www.etnews.com/20261216000294
 
-◾ 지오봇, 컴업 2026서 자율주행 탐사로봇 시연
-https://www.etnews.com/20261215000285
+◾ AI에 뚫린 은행권, AI로 막는다…보안점검 ＇AI 전환＇ 가속
+https://www.etnews.com/20261216000293
 
-◾ 루닛, 英 여성 70만명 대상 유방암 AI 임상 참여…전문의 1명 대체 가능성 검증
-https://www.etnews.com/20261215000261
-
-◾ 인텔리빅스, SKT와 피지컬 AI 실증 성공…산업안전 시장 공략
-https://www.etnews.com/20261215000207
-
-◾ 페르소나AI, ＇모두의 AI＇ 에이전트 서비스 출시···전 국민 AI 시대 연다
-https://www.etnews.com/20261215000186
+◾ [경남창원 AX 대표 선도공장] 두산에너빌리티, AI로 가스터빈 제조 혁신 가속화
+https://www.etnews.com/20261216000124
 
 [기관]
-◾ KISTI, ＇국가AI전략위＇ 부산 현장간담회 개최...AX~기술사업화 통합 지원체계 제시
-https://www.etnews.com/20261215000436
+◾ 흩어진 바이오데이터 AI로 연결한다…정부, 2030년 국가 통합연계플랫폼 구축
+https://www.aitimes.kr/news/articleView.html?idxno=43266
 
-◾ 정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입
-https://www.aitimes.com/news/articleView.html?idxno=218482
+◾ 초지능 거버넌스에 국가 주권 명문화…G20, 도럴 선언 채택 ＇자발적 국제협력과 AI 기반 사이버 방어＇ 강조
+https://www.aitimes.kr/news/articleView.html?idxno=43261
 
-◾ 복지부, AI로 지역별 의료 수요 예측…재난시 환자 이송·의료자원 배분 최적화
-https://www.etnews.com/20261215000274
+◾ 피지컬AI에 신뢰를 더하다…＇2026 전주 AI 신뢰성 혁신 포럼＇ 개최
+https://www.etnews.com/20261216000397
 
-◾ 황성필 나주시 주무관, 행정안전부 ＇AI챔피언＇ 블루 인증…AI 실무 행정업무 효율화
-https://www.etnews.com/20261215000313
+◾ [포토] 서울대학교 휴머노이드 AI 로봇 센터 개소
+https://www.etnews.com/20261216000376
 
-◾ AI 해킹에 美 정부 무더기 피격…韓도 국가 핵심 인프라 보안 시급
-https://www.etnews.com/20261215000292
+◾ 딥엑스, 대학생 피지컬 AI 경진대회 개최…총 상금 4000만원
+https://www.etnews.com/20261216000219
+
+◾ 이 대통령 G20서 릴레이 회담…경제·안보·AI 협력 확대 뜻 모아
+https://kookbang.dema.mil.kr/newsWeb/20261217/2/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=slaAPoif7D15ERr4ePEym-AxYwPxWyZKTJkwR5PLBtTfSWNFlkYf!296806669
+
+◾ 소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188108&searchOpt=ALL&searchTxt=
+
+◾ 인공지능 시대 핵심 자산 ‘데이터’, 가치 입증과 품질 신뢰로 기업 성장 견인
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188106&searchOpt=ALL&searchTxt=
+
+◾ 국내 연구진, 인공지능 기상예측 연산 효율을 획기적으로 개선 제한된 연산자원으로 고해상도 전 지구 기상예측 구현
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188109&searchOpt=ALL&searchTxt=
+
+◾ 대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188105&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 〃인공지능은 우리 아이들에게 안전한가?〃…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43230
+◾ 오픈AI ＇닷츠＇, 사용자 대신 외부인과 이메일 주고받으며 업무 처리
+https://www.aitimes.com/news/articleView.html?idxno=218503
 
-◾ 클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS 〃새로운 방어 필요〃
-https://www.aitimes.com/news/articleView.html?idxno=218473
+◾ 메타, 개인용 AI 에이전트 ＇뮤즈＇ 윈도우 앱 출시...PC 직접 조작
+https://www.aitimes.com/news/articleView.html?idxno=218506
 
-◾ 텐센트·알리바바서 ＇블랙웰＇ 사용 흔적...중국 AI 기업 6곳으로 늘어
-https://www.aitimes.com/news/articleView.html?idxno=218471
+◾ 오픈AI ＇GPT-6 사이버＇, 기존 공격 실패하자 실시간으로 공격 방식 변경
+https://www.aitimes.com/news/articleView.html?idxno=218523
 
-◾ G20 ‘브레이크 없는 AI’ 일제히 경고
-https://kookbang.dema.mil.kr/newsWeb/20261216/3/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=6q16QDlz-A7R0pMwnQNiY9tmIIpvnY_JQs49lGnX9B7umCyWKUXO!296806669
+◾ 오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여
+https://www.aitimes.com/news/articleView.html?idxno=218525
+
+◾ 딥시크도 ＇RSI＇ 개발 선언...중국 AI 자기개선 경쟁 본격화
+https://www.aitimes.com/news/articleView.html?idxno=218521
+
+◾ 美 SES AI, 드론 배터리 사업 본격화…충주공장 300만셀로 증설
+https://www.etnews.com/20261216000227
+
+📚 간행물
+◾ 양자인공지능의 정보공학적 의미와 활용 전략 [주간기술동향 2227호]
+https://www.iitp.kr/web/lay1/program/S1T62C66/itfind/view.do?seq=1412&cpage=1&rows=10&searchTarget=all
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
