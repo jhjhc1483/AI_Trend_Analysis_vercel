@@ -1,97 +1,77 @@
-📢26.12.17 AI 일일 동향📢
+📢26.12.18 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 공군 ‘AI 공중충돌 예측 시스템’ 오픈이노베이션 최우수상
-https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNjE3NSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ 군·학 협력 AI·디지털 활용 능력 강화
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIyMSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 마키나락스·LIG시스템, 국방·제조 AI 사업 협력…AI 운영체제 ‘런웨이’ 기반 현장 적용 가속
-https://www.aitimes.kr/news/articleView.html?idxno=43252
+◾ ‘해양데이터 통합·고도화’ 군·산·학 뭉친다
+https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNjIyNSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ [위클리 경제 이슈] AI 시대, 살아남는 청년의 조건
-https://kookbang.dema.mil.kr/newsWeb/20261217/1/ATCE_CTGR_0020020007/view.do;JSESSIONID_kookbnagWEB=slaAPoif7D15ERr4ePEym-AxYwPxWyZKTJkwR5PLBtTfSWNFlkYf!296806669
+◾ 네이버클라우드, 軍은 통제하고 민간은 운영하는 ‘민군협력 AI 데이터센터’ 제안
+https://www.aitimes.kr/news/articleView.html?idxno=43285
+
+◾ 마키나락스, LIG시스템과 국방·제조 AI 상호 협력 시동
+https://www.etnews.com/20261217000002
+
+◾ 민간의 국방반도체 참여 촉진한다
+https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
+
+◾ “권역별 대드론 방호체계 정착 역량 집중”
+https://kookbang.dema.mil.kr/newsWeb/20261218/9/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
+
+◾ AI 시대, 영상직 군무원의 역할은
+https://kookbang.dema.mil.kr/newsWeb/20261218/2/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
+
+[육군]
+◾ ‘아미타이거+’ 13개 시범부대 추가 지정
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIxNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
 [민간]
-◾ 퀄컴, AI 자율주행 기술기업 에이아이모티브 인수 완료…자동차 넘어 로봇·피지컬 AI로 영역 확장
-https://www.aitimes.kr/news/articleView.html?idxno=43264
+◾ 산업은행, 국내 첫 GPU 금융 주선…현대차 새만금 AI 인프라 지원
+https://www.etnews.com/20261217000453
 
-◾ 네이버, 일상 AI 에이전트 ‘버드’ 출시...검색부터 예약·구매·길찾기까지 대신
-https://www.aitimes.kr/news/articleView.html?idxno=43247
+◾ 〃하나의 AI보다 협업하는 AI가 강하다〃…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43294
 
-◾ 더 적은 에너지로 더 뛰어난 코딩 성능 구현…깃허브 ‘코파일럿 퓨전’, AI 에너지 소비 41%·비용 58% 절감
-https://www.aitimes.kr/news/articleView.html?idxno=43265
+◾ 전남광주 AX실증밸리, 26개 R&D 과제 본격 착수AI 이노스페이스·피지컬 AI 구축
+https://www.etnews.com/20261217000432
 
-◾ 라인플러스, 코딩 없이 10분 만에 AI 에이전트 구축…‘액트엔진 AI’ SaaS 공개 베타 출시
-https://www.aitimes.kr/news/articleView.html?idxno=43246
-
-◾ [이슈분석] 통신 3사, 2027년 진용 구축…AI 사업 실행력 높였다
-https://www.etnews.com/20261216000292
-
-◾ 라인플러스, 코딩 없이 만드는 기업용 AI 에이전트 출시
-https://www.etnews.com/20261216000345
-
-◾ 네이버 AI 에이전트 ＇버드＇ 출격…친구와 약속 잡고 결제·예약까지
-https://www.etnews.com/20261216000294
-
-◾ AI에 뚫린 은행권, AI로 막는다…보안점검 ＇AI 전환＇ 가속
-https://www.etnews.com/20261216000293
-
-◾ [경남창원 AX 대표 선도공장] 두산에너빌리티, AI로 가스터빈 제조 혁신 가속화
-https://www.etnews.com/20261216000124
+◾ 삼성, 日 KDDI에 AI네트워크 공급…AI-RAN 앞세워 통신장비 사업 확대
+https://www.etnews.com/20261217000326
 
 [기관]
-◾ 흩어진 바이오데이터 AI로 연결한다…정부, 2030년 국가 통합연계플랫폼 구축
-https://www.aitimes.kr/news/articleView.html?idxno=43266
+◾ [국산 NPU 기반 AI CCTV 전환]국산 NPU로 공공 CCTV 1만7613대 AI 전환…목표치 1.5배 초과 달성
+https://www.etnews.com/20261217000257
 
-◾ 초지능 거버넌스에 국가 주권 명문화…G20, 도럴 선언 채택 ＇자발적 국제협력과 AI 기반 사이버 방어＇ 강조
-https://www.aitimes.kr/news/articleView.html?idxno=43261
+◾ ('26. 12. 17.) 국가AI전략위, AI 시대 민주주의의 미래와 대응 방향 모색
+https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1235
 
-◾ 피지컬AI에 신뢰를 더하다…＇2026 전주 AI 신뢰성 혁신 포럼＇ 개최
-https://www.etnews.com/20261216000397
+◾ 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188113&searchOpt=ALL&searchTxt=
 
-◾ [포토] 서울대학교 휴머노이드 AI 로봇 센터 개소
-https://www.etnews.com/20261216000376
-
-◾ 딥엑스, 대학생 피지컬 AI 경진대회 개최…총 상금 4000만원
-https://www.etnews.com/20261216000219
-
-◾ 이 대통령 G20서 릴레이 회담…경제·안보·AI 협력 확대 뜻 모아
-https://kookbang.dema.mil.kr/newsWeb/20261217/2/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=slaAPoif7D15ERr4ePEym-AxYwPxWyZKTJkwR5PLBtTfSWNFlkYf!296806669
-
-◾ 소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188108&searchOpt=ALL&searchTxt=
-
-◾ 인공지능 시대 핵심 자산 ‘데이터’, 가치 입증과 품질 신뢰로 기업 성장 견인
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188106&searchOpt=ALL&searchTxt=
-
-◾ 국내 연구진, 인공지능 기상예측 연산 효율을 획기적으로 개선 제한된 연산자원으로 고해상도 전 지구 기상예측 구현
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188109&searchOpt=ALL&searchTxt=
-
-◾ 대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188105&searchOpt=ALL&searchTxt=
+◾ 7대 SEED 양자 분야 추진 가속화…국산 양자컴퓨터 개발 본격 착수
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188111&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 오픈AI ＇닷츠＇, 사용자 대신 외부인과 이메일 주고받으며 업무 처리
-https://www.aitimes.com/news/articleView.html?idxno=218503
+◾ 美 육군 최초, 자율운항 선박으로 군수물자 수송한다…90일간 첫 실전 환경 검증 착수
+https://www.aitimes.kr/news/articleView.html?idxno=43290
 
-◾ 메타, 개인용 AI 에이전트 ＇뮤즈＇ 윈도우 앱 출시...PC 직접 조작
-https://www.aitimes.com/news/articleView.html?idxno=218506
+◾ 미 육군 변혁의 최전선에서 미래전을 보다
+https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0050040000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
 
-◾ 오픈AI ＇GPT-6 사이버＇, 기존 공격 실패하자 실시간으로 공격 방식 변경
-https://www.aitimes.com/news/articleView.html?idxno=218523
+◾ 오픈AI, 내년 韓 AI 보안인재 1000명 육성…금융권 정조준
+https://www.etnews.com/20261217000304
 
-◾ 오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여
-https://www.aitimes.com/news/articleView.html?idxno=218525
-
-◾ 딥시크도 ＇RSI＇ 개발 선언...중국 AI 자기개선 경쟁 본격화
-https://www.aitimes.com/news/articleView.html?idxno=218521
-
-◾ 美 SES AI, 드론 배터리 사업 본격화…충주공장 300만셀로 증설
-https://www.etnews.com/20261216000227
+◾ 스페이스X, 브로드컴과 AI칩 자체 개발…“TSMC 위탁생산”
+https://www.etnews.com/20261217000303
 
 📚 간행물
-◾ 양자인공지능의 정보공학적 의미와 활용 전략 [주간기술동향 2227호]
-https://www.iitp.kr/web/lay1/program/S1T62C66/itfind/view.do?seq=1412&cpage=1&rows=10&searchTarget=all
+◾ 2026 정보보호 해외진출 전략보고서(북미·동북아, 동남아, 중남미, 중동·아프리카 4개 권역 합본)
+https://www.kisa.or.kr/20203/form?postSeq=226&page=1
+
+◾ 2026 정보보호 해외진출 전략보고서(북미·동북아, 동남아, 중남미, 중동·아프리카)
+https://www.kisa.or.kr/20203/form?postSeq=225&page=1
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

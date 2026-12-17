@@ -1,358 +1,242 @@
 [
   {
-    "title": "공군 ‘AI 공중충돌 예측 시스템’ 오픈이노베이션 최우수상",
-    "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNjE3NSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "title": "군·학 협력 AI·디지털 활용 능력 강화",
+    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIyMSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
     "site": "MND",
     "category": "국방",
     "score": 4,
-    "reason": "공군이 AI를 활용한 공중충돌 예측 시스템으로 기술 혁신을 인정받음",
+    "reason": "군과 학계가 협력하여 AI 및 디지털 기술 활용 역량을 강화하는 방안을 모색함",
     "keywords": [
-      "공군",
-      "AI",
-      "공중충돌예측"
+      "군학협력",
+      "AI역량강화"
     ]
   },
   {
-    "title": "마키나락스·LIG시스템, 국방·제조 AI 사업 협력…AI 운영체제 ‘런웨이’ 기반 현장 적용 가속",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43252",
-    "site": "AINEWS",
-    "category": "국방",
-    "score": 5,
-    "reason": "마키나락스와 LIG시스템이 협력하여 국방 AI 운영체제를 현장에 적용",
+    "title": "‘아미타이거+’ 13개 시범부대 추가 지정",
+    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIxNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "site": "MND",
+    "category": "육군",
+    "score": 4,
+    "reason": "아미타이거 기반의 AI·드론 운용 시범부대를 확대하며 육군 현대화를 가속화함",
     "keywords": [
-      "마키나락스",
-      "LIG시스템",
+      "아미타이거",
+      "육군AI"
+    ]
+  },
+  {
+    "title": "‘해양데이터 통합·고도화’ 군·산·학 뭉친다",
+    "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNjIyNSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "site": "MND",
+    "category": "국방",
+    "score": 4,
+    "reason": "해양 데이터 통합 및 고도화를 위해 군·산·학 협력 체계를 구축함",
+    "keywords": [
+      "해양데이터",
       "국방AI"
     ]
   },
   {
-    "title": "퀄컴, AI 자율주행 기술기업 에이아이모티브 인수 완료…자동차 넘어 로봇·피지컬 AI로 영역 확장",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43264",
+    "title": "美 육군 최초, 자율운항 선박으로 군수물자 수송한다…90일간 첫 실전 환경 검증 착수",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43290",
     "site": "AINEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "퀄컴이 에이아이모티브를 인수하며 피지컬 AI 분야로 사업 확대",
-    "keywords": [
-      "퀄컴",
-      "에이아이모티브",
-      "피지컬AI"
-    ]
-  },
-  {
-    "title": "네이버, 일상 AI 에이전트 ‘버드’ 출시...검색부터 예약·구매·길찾기까지 대신",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43247",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "네이버가 사용자 일상 업무를 돕는 AI 에이전트 '버드' 출시",
-    "keywords": [
-      "네이버",
-      "버드",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "더 적은 에너지로 더 뛰어난 코딩 성능 구현…깃허브 ‘코파일럿 퓨전’, AI 에너지 소비 41%·비용 58% 절감",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43265",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "깃허브 코파일럿의 에너지 절감 기술을 통한 효율적인 AI 개발 제시",
-    "keywords": [
-      "깃허브",
-      "코파일럿",
-      "AI에너지"
-    ]
-  },
-  {
-    "title": "라인플러스, 코딩 없이 10분 만에 AI 에이전트 구축…‘액트엔진 AI’ SaaS 공개 베타 출시",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43246",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "라인플러스의 액트엔진 AI를 통해 누구나 손쉽게 AI 에이전트 구축 가능",
-    "keywords": [
-      "라인플러스",
-      "액트엔진",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "흩어진 바이오데이터 AI로 연결한다…정부, 2030년 국가 통합연계플랫폼 구축",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43266",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "정부가 2030년까지 바이오데이터를 AI로 연결하는 통합 플랫폼 구축",
-    "keywords": [
-      "바이오데이터",
-      "국가플랫폼",
-      "AI"
-    ]
-  },
-  {
-    "title": "초지능 거버넌스에 국가 주권 명문화…G20, 도럴 선언 채택 ＇자발적 국제협력과 AI 기반 사이버 방어＇ 강조",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43261",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "G20이 AI 기반 사이버 방어와 안전장치 마련을 위한 도럴 선언 채택",
-    "keywords": [
-      "G20",
-      "도럴선언",
-      "AI사이버방어"
-    ]
-  },
-  {
-    "title": "피지컬AI에 신뢰를 더하다…＇2026 전주 AI 신뢰성 혁신 포럼＇ 개최",
-    "link": "https://www.etnews.com/20261216000397",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "전주에서 피지컬 AI의 신뢰성을 높이기 위한 기술 혁신 포럼 개최",
-    "keywords": [
-      "피지컬AI",
-      "신뢰성",
-      "포럼"
-    ]
-  },
-  {
-    "title": "오픈AI ＇닷츠＇, 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218503",
-    "site": "AITIMES",
     "category": "해외",
     "score": 4,
-    "reason": "오픈AI의 닷츠가 외부인과 이메일 소통 등 복합적인 업무 처리 기능 공개",
+    "reason": "미 육군이 자율운항 선박을 활용한 군수물자 수송 실전 검증에 착수함",
     "keywords": [
-      "오픈AI",
-      "닷츠",
-      "AI에이전트"
+      "미육군",
+      "자율운항선박"
     ]
   },
   {
-    "title": "메타, 개인용 AI 에이전트 ＇뮤즈＇ 윈도우 앱 출시...PC 직접 조작",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218506",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "메타가 PC를 직접 조작하는 개인용 AI 에이전트 윈도우 앱 출시",
-    "keywords": [
-      "메타",
-      "뮤즈",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "오픈AI ＇GPT-6 사이버＇, 기존 공격 실패하자 실시간으로 공격 방식 변경",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218523",
-    "site": "AITIMES",
-    "category": "해외",
+    "title": "네이버클라우드, 軍은 통제하고 민간은 운영하는 ‘민군협력 AI 데이터센터’ 제안",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43285",
+    "site": "AINEWS",
+    "category": "국방",
     "score": 5,
-    "reason": "오픈AI의 GPT-6가 사이버 공격 실패 시 실시간으로 공격 전략 수정",
+    "reason": "네이버클라우드가 민군 협력형 AI 데이터센터 구축 모델을 국방 분야에 제안함",
     "keywords": [
-      "오픈AI",
-      "GPT-6",
-      "AI사이버공격"
+      "네이버클라우드",
+      "국방AI데이터센터"
     ]
   },
   {
-    "title": "오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218525",
-    "site": "AITIMES",
-    "category": "해외",
+    "title": "마키나락스, LIG시스템과 국방·제조 AI 상호 협력 시동",
+    "link": "https://www.etnews.com/20261217000002",
+    "site": "ETNEWS",
+    "category": "국방",
     "score": 4,
-    "reason": "오픈AI가 국제적 차원의 AI 감독기구 신설을 정부에 제안",
+    "reason": "마키나락스와 LIG시스템이 국방 제조 현장에 특화된 AI 운영체제 협력을 추진함",
     "keywords": [
-      "오픈AI",
-      "AI감독기구",
-      "정부규제"
+      "마키나락스",
+      "국방AI"
     ]
   },
   {
-    "title": "딥시크도 ＇RSI＇ 개발 선언...중국 AI 자기개선 경쟁 본격화",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218521",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 3,
-    "reason": "중국 딥시크가 자기개선 AI 개발을 선언하며 글로벌 경쟁 본격화",
-    "keywords": [
-      "딥시크",
-      "자기개선AI",
-      "중국"
-    ]
-  },
-  {
-    "title": "[포토] 서울대학교 휴머노이드 AI 로봇 센터 개소",
-    "link": "https://www.etnews.com/20261216000376",
+    "title": "[국산 NPU 기반 AI CCTV 전환]국산 NPU로 공공 CCTV 1만7613대 AI 전환…목표치 1.5배 초과 달성",
+    "link": "https://www.etnews.com/20261217000257",
     "site": "ETNEWS",
     "category": "기관",
     "score": 4,
-    "reason": "서울대가 휴머노이드 AI 로봇 센터를 개소하여 연구 및 상용화에 박차를 가함.",
+    "reason": "국산 NPU 기반 AI CCTV를 공공 분야에 대규모 확산하며 실증 성과를 달성함",
     "keywords": [
-      "서울대",
-      "휴머노이드",
-      "AI로봇"
+      "NPU",
+      "AI CCTV"
     ]
   },
   {
-    "title": "[이슈분석] 통신 3사, 2027년 진용 구축…AI 사업 실행력 높였다",
-    "link": "https://www.etnews.com/20261216000292",
+    "title": "산업은행, 국내 첫 GPU 금융 주선…현대차 새만금 AI 인프라 지원",
+    "link": "https://www.etnews.com/20261217000453",
     "site": "ETNEWS",
     "category": "민간",
     "score": 4,
-    "reason": "국내 통신 3사가 AI 에이전트 및 사업 역량을 대폭 강화하며 2027년 체제 구축.",
+    "reason": "산업은행이 국내 최초로 GPU 금융을 주선하며 현대차의 AI 인프라 확충을 지원함",
     "keywords": [
-      "통신3사",
-      "AI사업",
-      "AI에이전트"
+      "산업은행",
+      "GPU금융"
     ]
   },
   {
-    "title": "라인플러스, 코딩 없이 만드는 기업용 AI 에이전트 출시",
-    "link": "https://www.etnews.com/20261216000345",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "라인플러스가 기업용 AI 에이전트 개발 도구를 출시하며 접근성을 높임.",
-    "keywords": [
-      "라인플러스",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "네이버 AI 에이전트 ＇버드＇ 출격…친구와 약속 잡고 결제·예약까지",
-    "link": "https://www.etnews.com/20261216000294",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 5,
-    "reason": "네이버의 AI 에이전트 '버드'가 실사용 영역(약속, 결제)에 본격 투입됨.",
-    "keywords": [
-      "네이버",
-      "버드",
-      "AI에이전트"
-    ]
-  },
-  {
-    "title": "AI에 뚫린 은행권, AI로 막는다…보안점검 ＇AI 전환＇ 가속",
-    "link": "https://www.etnews.com/20261216000293",
-    "site": "ETNEWS",
+    "title": "〃하나의 AI보다 협업하는 AI가 강하다〃…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43294",
+    "site": "AINEWS",
     "category": "민간",
     "score": 4,
-    "reason": "금융권의 보안 사고 대응을 위해 AI 기반의 보안 시스템 전환이 가속화됨.",
+    "reason": "퍼플렉시티가 멀티에이전트 시스템을 공개하며 AI 에이전트 시장 경쟁을 주도함",
     "keywords": [
-      "금융보안",
-      "AI보안"
+      "퍼플렉시티",
+      "멀티에이전트"
     ]
   },
   {
-    "title": "[경남창원 AX 대표 선도공장] 두산에너빌리티, AI로 가스터빈 제조 혁신 가속화",
-    "link": "https://www.etnews.com/20261216000124",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "두산에너빌리티가 제조 AI를 가스터빈 공정에 도입하여 생산성 혁신 달성.",
-    "keywords": [
-      "두산에너빌리티",
-      "제조AI"
-    ]
-  },
-  {
-    "title": "美 SES AI, 드론 배터리 사업 본격화…충주공장 300만셀로 증설",
-    "link": "https://www.etnews.com/20261216000227",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 3,
-    "reason": "미국 기업 SES AI가 드론 배터리 생산을 위해 국내 공장을 증설함.",
-    "keywords": [
-      "SES AI",
-      "드론배터리"
-    ]
-  },
-  {
-    "title": "딥엑스, 대학생 피지컬 AI 경진대회 개최…총 상금 4000만원",
-    "link": "https://www.etnews.com/20261216000219",
-    "site": "ETNEWS",
+    "title": "('26. 12. 17.) 국가AI전략위, AI 시대 민주주의의 미래와 대응 방향 모색",
+    "link": "https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1235",
+    "site": "AIKOREA",
     "category": "기관",
     "score": 3,
-    "reason": "딥엑스가 대학생 대상 피지컬 AI 경진대회를 개최하여 인재 육성 지원.",
+    "reason": "국가AI전략위가 AI 시대의 민주주의 변화와 미래 대응 방향을 심도 있게 논의함",
     "keywords": [
-      "딥엑스",
-      "피지컬AI",
-      "경진대회"
+      "국가AI전략위",
+      "AI거버넌스"
     ]
   },
   {
-    "title": "[위클리 경제 이슈] AI 시대, 살아남는 청년의 조건",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261217/1/ATCE_CTGR_0020020007/view.do;JSESSIONID_kookbnagWEB=slaAPoif7D15ERr4ePEym-AxYwPxWyZKTJkwR5PLBtTfSWNFlkYf!296806669",
+    "title": "민간의 국방반도체 참여 촉진한다",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 4,
+    "reason": "국방반도체 분야 민간 기술 도입을 촉진해 AI 방산 경쟁력을 강화하고자 함",
+    "keywords": [
+      "국방반도체",
+      "민관협력"
+    ]
+  },
+  {
+    "title": "“권역별 대드론 방호체계 정착 역량 집중”",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/9/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 4,
+    "reason": "대드론 방호체계 구축을 통해 드론 기반 AI 전장 대응 능력을 강화함",
+    "keywords": [
+      "대드론",
+      "방호체계"
+    ]
+  },
+  {
+    "title": "AI 시대, 영상직 군무원의 역할은",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/2/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
     "site": "kookbang",
     "category": "국방",
     "score": 3,
-    "reason": "국방일보가 AI 시대에 생존하고 성장하기 위한 청년 군 장병의 요건을 분석.",
+    "reason": "국방 영상직 군무원의 AI 기술 활용 및 역할 변화에 대한 논의",
     "keywords": [
-      "국방일보",
-      "AI시대",
-      "청년인재"
+      "AI 시대",
+      "영상직 군무원"
     ]
   },
   {
-    "title": "이 대통령 G20서 릴레이 회담…경제·안보·AI 협력 확대 뜻 모아",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261217/2/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=slaAPoif7D15ERr4ePEym-AxYwPxWyZKTJkwR5PLBtTfSWNFlkYf!296806669",
+    "title": "미 육군 변혁의 최전선에서 미래전을 보다",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0050040000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
     "site": "kookbang",
+    "category": "해외",
+    "score": 4,
+    "reason": "미 육군의 변혁 사례를 통해 미래전과 AI 적용 현황을 조망함",
+    "keywords": [
+      "미 육군",
+      "미래전"
+    ]
+  },
+  {
+    "title": "국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188113&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
     "category": "기관",
     "score": 5,
-    "reason": "대통령이 G20에서 경제 및 AI 분야 국제 협력을 강화하기로 합의함.",
+    "reason": "국산 NPU 기반 AI CCTV 전환을 통해 공공 안전 및 AI 인프라 고도화 추진",
     "keywords": [
-      "G20",
-      "대통령",
-      "AI협력"
+      "국산 AI 반도체",
+      "공공CCTV"
     ]
   },
   {
-    "title": "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188108&searchOpt=ALL&searchTxt=",
+    "title": "7대 SEED 양자 분야 추진 가속화…국산 양자컴퓨터 개발 본격 착수",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188111&searchOpt=ALL&searchTxt=",
     "site": "MSIT",
     "category": "기관",
     "score": 4,
-    "reason": "소아 의료 분야에 인공지능 활용 범위를 확대하여 진료 효율성을 높임",
+    "reason": "양자 컴퓨팅과 AI의 연계를 통한 차세대 기술 경쟁력 확보 정책",
     "keywords": [
-      "의료AI",
-      "과기정통부"
+      "양자컴퓨터",
+      "AI 연계"
     ]
   },
   {
-    "title": "인공지능 시대 핵심 자산 ‘데이터’, 가치 입증과 품질 신뢰로 기업 성장 견인",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188106&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "AI 시대 핵심 자산인 데이터의 품질 신뢰성 확보 및 기업 성장 지원 정책",
+    "title": "전남광주 AX실증밸리, 26개 R&D 과제 본격 착수AI 이노스페이스·피지컬 AI 구축",
+    "link": "https://www.etnews.com/20261217000432",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 3,
+    "reason": "전남광주 AX실증밸리 R&D 과제 본격화로 피지컬 AI 생태계 조성",
     "keywords": [
-      "데이터 품질",
-      "AI인프라"
+      "AX실증밸리",
+      "피지컬 AI"
     ]
   },
   {
-    "title": "국내 연구진, 인공지능 기상예측 연산 효율을 획기적으로 개선 제한된 연산자원으로 고해상도 전 지구 기상예측 구현",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188109&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
+    "title": "삼성, 日 KDDI에 AI네트워크 공급…AI-RAN 앞세워 통신장비 사업 확대",
+    "link": "https://www.etnews.com/20261217000326",
+    "site": "ETNEWS",
+    "category": "민간",
     "score": 4,
-    "reason": "AI 기상 예측 연산 효율을 개선해 고해상도 예측 정확도 및 속도 향상",
+    "reason": "삼성전자가 KDDI에 AI 네트워크 장비를 공급하며 글로벌 AI-RAN 시장 공략",
     "keywords": [
-      "AI기상예측",
-      "연산효율"
+      "삼성전자",
+      "AI-RAN"
     ]
   },
   {
-    "title": "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188105&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
+    "title": "오픈AI, 내년 韓 AI 보안인재 1000명 육성…금융권 정조준",
+    "link": "https://www.etnews.com/20261217000304",
+    "site": "ETNEWS",
+    "category": "해외",
     "score": 4,
-    "reason": "바이오 데이터와 AI를 결합하여 첨단 바이오 산업의 글로벌 경쟁력 강화",
+    "reason": "오픈AI가 한국 내 금융권 보안 AI 인재 양성을 본격화함",
     "keywords": [
-      "바이오AI",
-      "국가전략기술"
+      "오픈AI",
+      "보안 인재"
+    ]
+  },
+  {
+    "title": "스페이스X, 브로드컴과 AI칩 자체 개발…“TSMC 위탁생산”",
+    "link": "https://www.etnews.com/20261217000303",
+    "site": "ETNEWS",
+    "category": "해외",
+    "score": 4,
+    "reason": "스페이스X가 브로드컴과 협력해 AI 칩을 자체 개발하며 AI 생태계 확장",
+    "keywords": [
+      "스페이스X",
+      "AI 칩"
     ]
   }
 ]
