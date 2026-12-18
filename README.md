@@ -193,7 +193,7 @@
 - 로컬 실행:
   - 파이썬: `python -m pytest -q tests`
   - 자바스크립트: `node --test "tests/js/*.test.mjs"`
-- 파이썬 패키지 버전은 `requirements.txt`에 고정되어 있고, 데이터 워크플로우도 `pip install -c requirements.txt ...`로 같은 버전을 씁니다. Dependabot이 한 달에 한 번 버전 올리기 PR을 만듭니다. CI가 통과하면 병합하세요.
+- 파이썬 패키지 버전은 `requirements.txt`에 고정되어 있고, 데이터 워크플로우도 `pip install -c requirements.txt ...`로 같은 버전을 씁니다. 자동 버전 올리기(Dependabot)는 쓰지 않습니다. GitHub이 옛 버전 지원을 끊는 등 문제가 생기면 그때 직접 올립니다.
 
 ---
 
