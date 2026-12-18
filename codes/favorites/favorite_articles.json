@@ -1,242 +1,223 @@
 [
   {
-    "title": "군·학 협력 AI·디지털 활용 능력 강화",
-    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIyMSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
+    "title": "UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개…군 현장 실증 추진",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43311",
+    "site": "AINEWS",
     "category": "국방",
-    "score": 4,
-    "reason": "군과 학계가 협력하여 AI 및 디지털 기술 활용 역량을 강화하는 방안을 모색함",
+    "score": 5,
+    "reason": "해군·해병대 특화 AI 연구 성과 및 현장 실증 추진",
     "keywords": [
-      "군학협력",
-      "AI역량강화"
+      "UNIST",
+      "해군",
+      "국방AI"
     ]
   },
   {
-    "title": "‘아미타이거+’ 13개 시범부대 추가 지정",
-    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIxNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
+    "title": "경기대-국군지휘통신사령부, ＇국방 AI 성과공유회＇ 2년 연속 최우 수상 수상",
+    "link": "https://www.etnews.com/20261218000400",
+    "site": "ETNEWS",
+    "category": "국방",
+    "score": 4,
+    "reason": "경기대와 국군지휘통신사령부의 국방 AI 연구 성과 공유",
+    "keywords": [
+      "국군지휘통신사령부",
+      "국방AI"
+    ]
+  },
+  {
+    "title": "KENTECH-육군종합군수학교, 군 에너지 기술 개발·인력 양성 협력",
+    "link": "https://www.etnews.com/20261218000335",
+    "site": "ETNEWS",
     "category": "육군",
     "score": 4,
-    "reason": "아미타이거 기반의 AI·드론 운용 시범부대를 확대하며 육군 현대화를 가속화함",
+    "reason": "육군종합군수학교와 KENTECH의 군 에너지 기술 협력",
     "keywords": [
-      "아미타이거",
-      "육군AI"
+      "육군종합군수학교",
+      "에너지AI"
     ]
   },
   {
-    "title": "‘해양데이터 통합·고도화’ 군·산·학 뭉친다",
-    "link": "https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNjIyNSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
-    "category": "국방",
+    "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…피지컬 AI 거점 구축 본격화",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43308",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 5,
+    "reason": "현대차그룹의 새만금 AI 데이터센터 10조원 투자 규모 확대",
+    "keywords": [
+      "현대차그룹",
+      "데이터센터",
+      "피지컬AI"
+    ]
+  },
+  {
+    "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
+    "site": "AINEWS",
+    "category": "기관",
+    "score": 5,
+    "reason": "2027년 AI 에이전트 산업 육성을 위한 정부의 본격적 정책 추진",
+    "keywords": [
+      "AI 에이전트",
+      "산업 육성"
+    ]
+  },
+  {
+    "title": "AI 공격에 AI로 맞선다…정부, 국가 사이버보안·개인정보 보호체계 전면 개편",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43304",
+    "site": "AINEWS",
+    "category": "기관",
+    "score": 5,
+    "reason": "AI를 활용한 사이버 보안 및 개인정보 보호 체계 전면 개편",
+    "keywords": [
+      "사이버보안",
+      "AI 방패"
+    ]
+  },
+  {
+    "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+    "site": "AITIMES",
+    "category": "기관",
     "score": 4,
-    "reason": "해양 데이터 통합 및 고도화를 위해 군·산·학 협력 체계를 구축함",
+    "reason": "정부의 AI 에이전트 실증 사업 추진 계획 발표",
     "keywords": [
-      "해양데이터",
-      "국방AI"
+      "AI 에이전트",
+      "실증"
     ]
   },
   {
-    "title": "美 육군 최초, 자율운항 선박으로 군수물자 수송한다…90일간 첫 실전 환경 검증 착수",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43290",
+    "title": "키보드 없이 말로 일한다!…앤트로픽, 클로드 음성 기반 업무 기능 대폭 확대",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43300",
     "site": "AINEWS",
     "category": "해외",
     "score": 4,
-    "reason": "미 육군이 자율운항 선박을 활용한 군수물자 수송 실전 검증에 착수함",
+    "reason": "앤트로픽, 클로드의 음성 기반 업무 자동화 기능 강화",
     "keywords": [
-      "미육군",
-      "자율운항선박"
+      "앤트로픽",
+      "클로드"
     ]
   },
   {
-    "title": "네이버클라우드, 軍은 통제하고 민간은 운영하는 ‘민군협력 AI 데이터센터’ 제안",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43285",
-    "site": "AINEWS",
-    "category": "국방",
-    "score": 5,
-    "reason": "네이버클라우드가 민군 협력형 AI 데이터센터 구축 모델을 국방 분야에 제안함",
-    "keywords": [
-      "네이버클라우드",
-      "국방AI데이터센터"
-    ]
-  },
-  {
-    "title": "마키나락스, LIG시스템과 국방·제조 AI 상호 협력 시동",
-    "link": "https://www.etnews.com/20261217000002",
-    "site": "ETNEWS",
-    "category": "국방",
-    "score": 4,
-    "reason": "마키나락스와 LIG시스템이 국방 제조 현장에 특화된 AI 운영체제 협력을 추진함",
-    "keywords": [
-      "마키나락스",
-      "국방AI"
-    ]
-  },
-  {
-    "title": "[국산 NPU 기반 AI CCTV 전환]국산 NPU로 공공 CCTV 1만7613대 AI 전환…목표치 1.5배 초과 달성",
-    "link": "https://www.etnews.com/20261217000257",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "국산 NPU 기반 AI CCTV를 공공 분야에 대규모 확산하며 실증 성과를 달성함",
-    "keywords": [
-      "NPU",
-      "AI CCTV"
-    ]
-  },
-  {
-    "title": "산업은행, 국내 첫 GPU 금융 주선…현대차 새만금 AI 인프라 지원",
-    "link": "https://www.etnews.com/20261217000453",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "산업은행이 국내 최초로 GPU 금융을 주선하며 현대차의 AI 인프라 확충을 지원함",
-    "keywords": [
-      "산업은행",
-      "GPU금융"
-    ]
-  },
-  {
-    "title": "〃하나의 AI보다 협업하는 AI가 강하다〃…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43294",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "퍼플렉시티가 멀티에이전트 시스템을 공개하며 AI 에이전트 시장 경쟁을 주도함",
-    "keywords": [
-      "퍼플렉시티",
-      "멀티에이전트"
-    ]
-  },
-  {
-    "title": "('26. 12. 17.) 국가AI전략위, AI 시대 민주주의의 미래와 대응 방향 모색",
-    "link": "https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1235",
-    "site": "AIKOREA",
-    "category": "기관",
+    "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+    "site": "AITIMES",
+    "category": "해외",
     "score": 3,
-    "reason": "국가AI전략위가 AI 시대의 민주주의 변화와 미래 대응 방향을 심도 있게 논의함",
+    "reason": "미스트랄 AI의 오픈 모델 글로벌 3위 도약",
     "keywords": [
-      "국가AI전략위",
-      "AI거버넌스"
+      "미스트랄",
+      "오픈모델"
     ]
   },
   {
-    "title": "민간의 국방반도체 참여 촉진한다",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
-    "site": "kookbang",
-    "category": "국방",
-    "score": 4,
-    "reason": "국방반도체 분야 민간 기술 도입을 촉진해 AI 방산 경쟁력을 강화하고자 함",
-    "keywords": [
-      "국방반도체",
-      "민관협력"
-    ]
-  },
-  {
-    "title": "“권역별 대드론 방호체계 정착 역량 집중”",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/9/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
-    "site": "kookbang",
-    "category": "국방",
-    "score": 4,
-    "reason": "대드론 방호체계 구축을 통해 드론 기반 AI 전장 대응 능력을 강화함",
-    "keywords": [
-      "대드론",
-      "방호체계"
-    ]
-  },
-  {
-    "title": "AI 시대, 영상직 군무원의 역할은",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/2/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
-    "site": "kookbang",
-    "category": "국방",
-    "score": 3,
-    "reason": "국방 영상직 군무원의 AI 기술 활용 및 역할 변화에 대한 논의",
-    "keywords": [
-      "AI 시대",
-      "영상직 군무원"
-    ]
-  },
-  {
-    "title": "미 육군 변혁의 최전선에서 미래전을 보다",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0050040000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293",
-    "site": "kookbang",
+    "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+    "site": "AITIMES",
     "category": "해외",
     "score": 4,
-    "reason": "미 육군의 변혁 사례를 통해 미래전과 AI 적용 현황을 조망함",
+    "reason": "엔비디아의 GPU 비즈니스 모델 변화 및 임대 전략",
     "keywords": [
-      "미 육군",
-      "미래전"
+      "엔비디아",
+      "GPU"
     ]
   },
   {
-    "title": "국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188113&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 5,
-    "reason": "국산 NPU 기반 AI CCTV 전환을 통해 공공 안전 및 AI 인프라 고도화 추진",
-    "keywords": [
-      "국산 AI 반도체",
-      "공공CCTV"
-    ]
-  },
-  {
-    "title": "7대 SEED 양자 분야 추진 가속화…국산 양자컴퓨터 개발 본격 착수",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188111&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "양자 컴퓨팅과 AI의 연계를 통한 차세대 기술 경쟁력 확보 정책",
-    "keywords": [
-      "양자컴퓨터",
-      "AI 연계"
-    ]
-  },
-  {
-    "title": "전남광주 AX실증밸리, 26개 R&D 과제 본격 착수AI 이노스페이스·피지컬 AI 구축",
-    "link": "https://www.etnews.com/20261217000432",
+    "title": "AI 토큰 단가 84% 하락에도 지출 8배 증가…변화하는 AI 인프라 경쟁 구도",
+    "link": "https://www.etnews.com/20261218000162",
     "site": "ETNEWS",
     "category": "민간",
-    "score": 3,
-    "reason": "전남광주 AX실증밸리 R&D 과제 본격화로 피지컬 AI 생태계 조성",
+    "score": 4,
+    "reason": "AI 인프라 경쟁 구도 변화 및 비용 효율화 트렌드 분석",
     "keywords": [
-      "AX실증밸리",
+      "AI 인프라",
+      "토큰 단가",
+      "AI 경쟁"
+    ]
+  },
+  {
+    "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 개발",
+    "link": "https://www.etnews.com/20261218000116",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "LG전자와 서울대의 피지컬 AI 로봇 원천기술 공동연구",
+    "keywords": [
+      "LG전자",
+      "서울대",
       "피지컬 AI"
     ]
   },
   {
-    "title": "삼성, 日 KDDI에 AI네트워크 공급…AI-RAN 앞세워 통신장비 사업 확대",
-    "link": "https://www.etnews.com/20261217000326",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "삼성전자가 KDDI에 AI 네트워크 장비를 공급하며 글로벌 AI-RAN 시장 공략",
+    "title": "「모두의 AI」, 국민적 관심과 참여 속에 첫걸음",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188122&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 3,
+    "reason": "모두의 AI 프로젝트 관련 대국민 참여 성과 확인",
     "keywords": [
-      "삼성전자",
-      "AI-RAN"
+      "모두의 AI",
+      "과기정통부"
     ]
   },
   {
-    "title": "오픈AI, 내년 韓 AI 보안인재 1000명 육성…금융권 정조준",
-    "link": "https://www.etnews.com/20261217000304",
-    "site": "ETNEWS",
-    "category": "해외",
+    "title": "인공지능 기본법 제도개선 방안 공청회 개최",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188116&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
     "score": 4,
-    "reason": "오픈AI가 한국 내 금융권 보안 AI 인재 양성을 본격화함",
+    "reason": "인공지능 기본법 마련을 위한 정책적 제도 개선 논의",
     "keywords": [
-      "오픈AI",
-      "보안 인재"
+      "인공지능 기본법",
+      "정책 개선"
     ]
   },
   {
-    "title": "스페이스X, 브로드컴과 AI칩 자체 개발…“TSMC 위탁생산”",
-    "link": "https://www.etnews.com/20261217000303",
-    "site": "ETNEWS",
-    "category": "해외",
+    "title": "인공지능으로 국민의 일상을 편리하게, 「공공 인공지능 전환·인공지능 민생 10대 사업 성과공유회」 개최",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188120&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
     "score": 4,
-    "reason": "스페이스X가 브로드컴과 협력해 AI 칩을 자체 개발하며 AI 생태계 확장",
+    "reason": "공공 AI 전환 사업 성과 공유 및 확산 계획 발표",
     "keywords": [
-      "스페이스X",
-      "AI 칩"
+      "공공 AI",
+      "과기정통부"
+    ]
+  },
+  {
+    "title": "과기정통부, 「에이전틱 AI 커넥트 2026」 개최",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188117&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 4,
+    "reason": "에이전틱 AI 생태계 연결을 위한 대규모 행사 개최",
+    "keywords": [
+      "에이전틱 AI",
+      "과기정통부"
+    ]
+  },
+  {
+    "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188118&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 5,
+    "reason": "국가 사이버보안 체계를 능동 방어형 AI로 전환",
+    "keywords": [
+      "사이버보안",
+      "능동 방어",
+      "AI"
+    ]
+  },
+  {
+    "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188119&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 3,
+    "reason": "AI 기술을 활용한 특허 검색 효율화 및 혁신",
+    "keywords": [
+      "특허검색",
+      "AI 도입"
     ]
   }
 ]

@@ -55326,5 +55326,541 @@
       ]
     },
     "briefing": "- 육군이 추진하는 ‘아미타이거+’ 시범부대가 13개 부대 추가 지정되었습니다.\n- 네이버클라우드가 군 통제와 민간 운영을 결합한 ‘민군협력 AI 데이터센터’ 구축을 제안했습니다.\n- 마키나락스와 LIG시스템이 국방 및 제조 분야 AI 기술 상호 협력을 위한 업무협약을 체결했습니다."
+  },
+  "26.12.19": {
+    "ai_pick": [
+      {
+        "title": "UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개…군 현장 실증 추진",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43311",
+        "site": "AINEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "해군·해병대 특화 AI 연구 성과 및 현장 실증 추진",
+        "keywords": [
+          "UNIST",
+          "해군",
+          "국방AI"
+        ]
+      },
+      {
+        "title": "경기대-국군지휘통신사령부, ＇국방 AI 성과공유회＇ 2년 연속 최우 수상 수상",
+        "link": "https://www.etnews.com/20261218000400",
+        "site": "ETNEWS",
+        "category": "국방",
+        "score": 4,
+        "reason": "경기대와 국군지휘통신사령부의 국방 AI 연구 성과 공유",
+        "keywords": [
+          "국군지휘통신사령부",
+          "국방AI"
+        ]
+      },
+      {
+        "title": "KENTECH-육군종합군수학교, 군 에너지 기술 개발·인력 양성 협력",
+        "link": "https://www.etnews.com/20261218000335",
+        "site": "ETNEWS",
+        "category": "육군",
+        "score": 4,
+        "reason": "육군종합군수학교와 KENTECH의 군 에너지 기술 협력",
+        "keywords": [
+          "육군종합군수학교",
+          "에너지AI"
+        ]
+      },
+      {
+        "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…피지컬 AI 거점 구축 본격화",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43308",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 5,
+        "reason": "현대차그룹의 새만금 AI 데이터센터 10조원 투자 규모 확대",
+        "keywords": [
+          "현대차그룹",
+          "데이터센터",
+          "피지컬AI"
+        ]
+      },
+      {
+        "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "2027년 AI 에이전트 산업 육성을 위한 정부의 본격적 정책 추진",
+        "keywords": [
+          "AI 에이전트",
+          "산업 육성"
+        ]
+      },
+      {
+        "title": "AI 공격에 AI로 맞선다…정부, 국가 사이버보안·개인정보 보호체계 전면 개편",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43304",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "AI를 활용한 사이버 보안 및 개인정보 보호 체계 전면 개편",
+        "keywords": [
+          "사이버보안",
+          "AI 방패"
+        ]
+      },
+      {
+        "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+        "site": "AITIMES",
+        "category": "기관",
+        "score": 4,
+        "reason": "정부의 AI 에이전트 실증 사업 추진 계획 발표",
+        "keywords": [
+          "AI 에이전트",
+          "실증"
+        ]
+      },
+      {
+        "title": "키보드 없이 말로 일한다!…앤트로픽, 클로드 음성 기반 업무 기능 대폭 확대",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43300",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "앤트로픽, 클로드의 음성 기반 업무 자동화 기능 강화",
+        "keywords": [
+          "앤트로픽",
+          "클로드"
+        ]
+      },
+      {
+        "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "미스트랄 AI의 오픈 모델 글로벌 3위 도약",
+        "keywords": [
+          "미스트랄",
+          "오픈모델"
+        ]
+      },
+      {
+        "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "엔비디아의 GPU 비즈니스 모델 변화 및 임대 전략",
+        "keywords": [
+          "엔비디아",
+          "GPU"
+        ]
+      },
+      {
+        "title": "AI 토큰 단가 84% 하락에도 지출 8배 증가…변화하는 AI 인프라 경쟁 구도",
+        "link": "https://www.etnews.com/20261218000162",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "AI 인프라 경쟁 구도 변화 및 비용 효율화 트렌드 분석",
+        "keywords": [
+          "AI 인프라",
+          "토큰 단가",
+          "AI 경쟁"
+        ]
+      },
+      {
+        "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 개발",
+        "link": "https://www.etnews.com/20261218000116",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "LG전자와 서울대의 피지컬 AI 로봇 원천기술 공동연구",
+        "keywords": [
+          "LG전자",
+          "서울대",
+          "피지컬 AI"
+        ]
+      },
+      {
+        "title": "「모두의 AI」, 국민적 관심과 참여 속에 첫걸음",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188122&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 3,
+        "reason": "모두의 AI 프로젝트 관련 대국민 참여 성과 확인",
+        "keywords": [
+          "모두의 AI",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "인공지능 기본법 제도개선 방안 공청회 개최",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188116&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "인공지능 기본법 마련을 위한 정책적 제도 개선 논의",
+        "keywords": [
+          "인공지능 기본법",
+          "정책 개선"
+        ]
+      },
+      {
+        "title": "인공지능으로 국민의 일상을 편리하게, 「공공 인공지능 전환·인공지능 민생 10대 사업 성과공유회」 개최",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188120&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "공공 AI 전환 사업 성과 공유 및 확산 계획 발표",
+        "keywords": [
+          "공공 AI",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "과기정통부, 「에이전틱 AI 커넥트 2026」 개최",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188117&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "에이전틱 AI 생태계 연결을 위한 대규모 행사 개최",
+        "keywords": [
+          "에이전틱 AI",
+          "과기정통부"
+        ]
+      },
+      {
+        "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188118&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 5,
+        "reason": "국가 사이버보안 체계를 능동 방어형 AI로 전환",
+        "keywords": [
+          "사이버보안",
+          "능동 방어",
+          "AI"
+        ]
+      },
+      {
+        "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188119&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 3,
+        "reason": "AI 기술을 활용한 특허 검색 효율화 및 혁신",
+        "keywords": [
+          "특허검색",
+          "AI 도입"
+        ]
+      },
+      {
+        "title": "AI-Ready 데이터 관련 국내외 정책 동향과 시사점",
+        "link": "https://www.kisti.re.kr/post/policy-report/7197",
+        "site": "KISTI",
+        "category": "간행물",
+        "score": 4,
+        "reason": "AI 모델 학습에 필수적인 데이터 정책 및 전략을 다루고 있음.",
+        "keywords": [
+          "AI-Ready",
+          "데이터 정책"
+        ]
+      },
+      {
+        "title": "HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)]",
+        "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261218-000001&cpage=1&rows=10&searchTarget=all",
+        "site": "IITP",
+        "category": "간행물",
+        "score": 5,
+        "reason": "AI 가속기에 필수적인 차세대 메모리 기술 및 대응 전략 분석.",
+        "keywords": [
+          "HBM",
+          "차세대 메모리"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-19T04:15:35+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-18",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 71
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 113,
+        "publications": 4
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 18,
+        "publications": 2
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개…군 현장 실증 추진",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43311",
+          "site": "AINEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "해군·해병대 특화 AI 연구 성과 및 현장 실증 추진",
+          "keywords": [
+            "UNIST",
+            "해군",
+            "국방AI"
+          ]
+        },
+        {
+          "title": "경기대-국군지휘통신사령부, ＇국방 AI 성과공유회＇ 2년 연속 최우 수상 수상",
+          "link": "https://www.etnews.com/20261218000400",
+          "site": "ETNEWS",
+          "category": "국방",
+          "score": 4,
+          "reason": "경기대와 국군지휘통신사령부의 국방 AI 연구 성과 공유",
+          "keywords": [
+            "국군지휘통신사령부",
+            "국방AI"
+          ]
+        }
+      ],
+      "육군": [
+        {
+          "title": "KENTECH-육군종합군수학교, 군 에너지 기술 개발·인력 양성 협력",
+          "link": "https://www.etnews.com/20261218000335",
+          "site": "ETNEWS",
+          "category": "육군",
+          "score": 4,
+          "reason": "육군종합군수학교와 KENTECH의 군 에너지 기술 협력",
+          "keywords": [
+            "육군종합군수학교",
+            "에너지AI"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…피지컬 AI 거점 구축 본격화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43308",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 5,
+          "reason": "현대차그룹의 새만금 AI 데이터센터 10조원 투자 규모 확대",
+          "keywords": [
+            "현대차그룹",
+            "데이터센터",
+            "피지컬AI"
+          ]
+        },
+        {
+          "title": "AI 토큰 단가 84% 하락에도 지출 8배 증가…변화하는 AI 인프라 경쟁 구도",
+          "link": "https://www.etnews.com/20261218000162",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "AI 인프라 경쟁 구도 변화 및 비용 효율화 트렌드 분석",
+          "keywords": [
+            "AI 인프라",
+            "토큰 단가",
+            "AI 경쟁"
+          ]
+        },
+        {
+          "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 개발",
+          "link": "https://www.etnews.com/20261218000116",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "LG전자와 서울대의 피지컬 AI 로봇 원천기술 공동연구",
+          "keywords": [
+            "LG전자",
+            "서울대",
+            "피지컬 AI"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "2027년 AI 에이전트 산업 육성을 위한 정부의 본격적 정책 추진",
+          "keywords": [
+            "AI 에이전트",
+            "산업 육성"
+          ]
+        },
+        {
+          "title": "AI 공격에 AI로 맞선다…정부, 국가 사이버보안·개인정보 보호체계 전면 개편",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43304",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "AI를 활용한 사이버 보안 및 개인정보 보호 체계 전면 개편",
+          "keywords": [
+            "사이버보안",
+            "AI 방패"
+          ]
+        },
+        {
+          "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+          "site": "AITIMES",
+          "category": "기관",
+          "score": 4,
+          "reason": "정부의 AI 에이전트 실증 사업 추진 계획 발표",
+          "keywords": [
+            "AI 에이전트",
+            "실증"
+          ]
+        },
+        {
+          "title": "「모두의 AI」, 국민적 관심과 참여 속에 첫걸음",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188122&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 3,
+          "reason": "모두의 AI 프로젝트 관련 대국민 참여 성과 확인",
+          "keywords": [
+            "모두의 AI",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "인공지능 기본법 제도개선 방안 공청회 개최",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188116&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "인공지능 기본법 마련을 위한 정책적 제도 개선 논의",
+          "keywords": [
+            "인공지능 기본법",
+            "정책 개선"
+          ]
+        },
+        {
+          "title": "인공지능으로 국민의 일상을 편리하게, 「공공 인공지능 전환·인공지능 민생 10대 사업 성과공유회」 개최",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188120&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "공공 AI 전환 사업 성과 공유 및 확산 계획 발표",
+          "keywords": [
+            "공공 AI",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "과기정통부, 「에이전틱 AI 커넥트 2026」 개최",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188117&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "에이전틱 AI 생태계 연결을 위한 대규모 행사 개최",
+          "keywords": [
+            "에이전틱 AI",
+            "과기정통부"
+          ]
+        },
+        {
+          "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188118&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 5,
+          "reason": "국가 사이버보안 체계를 능동 방어형 AI로 전환",
+          "keywords": [
+            "사이버보안",
+            "능동 방어",
+            "AI"
+          ]
+        },
+        {
+          "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188119&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 3,
+          "reason": "AI 기술을 활용한 특허 검색 효율화 및 혁신",
+          "keywords": [
+            "특허검색",
+            "AI 도입"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "키보드 없이 말로 일한다!…앤트로픽, 클로드 음성 기반 업무 기능 대폭 확대",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43300",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "앤트로픽, 클로드의 음성 기반 업무 자동화 기능 강화",
+          "keywords": [
+            "앤트로픽",
+            "클로드"
+          ]
+        },
+        {
+          "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "미스트랄 AI의 오픈 모델 글로벌 3위 도약",
+          "keywords": [
+            "미스트랄",
+            "오픈모델"
+          ]
+        },
+        {
+          "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "엔비디아의 GPU 비즈니스 모델 변화 및 임대 전략",
+          "keywords": [
+            "엔비디아",
+            "GPU"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "AI-Ready 데이터 관련 국내외 정책 동향과 시사점",
+          "link": "https://www.kisti.re.kr/post/policy-report/7197",
+          "site": "KISTI",
+          "category": "간행물",
+          "score": 4,
+          "reason": "AI 모델 학습에 필수적인 데이터 정책 및 전략을 다루고 있음.",
+          "keywords": [
+            "AI-Ready",
+            "데이터 정책"
+          ]
+        },
+        {
+          "title": "HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)]",
+          "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261218-000001&cpage=1&rows=10&searchTarget=all",
+          "site": "IITP",
+          "category": "간행물",
+          "score": 5,
+          "reason": "AI 가속기에 필수적인 차세대 메모리 기술 및 대응 전략 분석.",
+          "keywords": [
+            "HBM",
+            "차세대 메모리"
+          ]
+        }
+      ]
+    }
   }
 }

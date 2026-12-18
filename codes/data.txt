@@ -1,77 +1,71 @@
-📢26.12.18 AI 일일 동향📢
+📢26.12.19 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 군·학 협력 AI·디지털 활용 능력 강화
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIyMSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ UNIST, 해군·해병대 맞춤형 국방 AI 연구성과 공개…군 현장 실증 추진
+https://www.aitimes.kr/news/articleView.html?idxno=43311
 
-◾ ‘해양데이터 통합·고도화’ 군·산·학 뭉친다
-https://www.mnd.go.kr/mnd/161/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDMlMkZEUElNXzEyNjIyNSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ 네이버클라우드, 軍은 통제하고 민간은 운영하는 ‘민군협력 AI 데이터센터’ 제안
-https://www.aitimes.kr/news/articleView.html?idxno=43285
-
-◾ 마키나락스, LIG시스템과 국방·제조 AI 상호 협력 시동
-https://www.etnews.com/20261217000002
-
-◾ 민간의 국방반도체 참여 촉진한다
-https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
-
-◾ “권역별 대드론 방호체계 정착 역량 집중”
-https://kookbang.dema.mil.kr/newsWeb/20261218/9/ATCE_CTGR_0010030000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
-
-◾ AI 시대, 영상직 군무원의 역할은
-https://kookbang.dema.mil.kr/newsWeb/20261218/2/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
+◾ 경기대-국군지휘통신사령부, ＇국방 AI 성과공유회＇ 2년 연속 최우 수상 수상
+https://www.etnews.com/20261218000400
 
 [육군]
-◾ ‘아미타이거+’ 13개 시범부대 추가 지정
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjIxNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ KENTECH-육군종합군수학교, 군 에너지 기술 개발·인력 양성 협력
+https://www.etnews.com/20261218000335
 
 [민간]
-◾ 산업은행, 국내 첫 GPU 금융 주선…현대차 새만금 AI 인프라 지원
-https://www.etnews.com/20261217000453
+◾ 현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…피지컬 AI 거점 구축 본격화
+https://www.aitimes.kr/news/articleView.html?idxno=43308
 
-◾ 〃하나의 AI보다 협업하는 AI가 강하다〃…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43294
+◾ AI 토큰 단가 84% 하락에도 지출 8배 증가…변화하는 AI 인프라 경쟁 구도
+https://www.etnews.com/20261218000162
 
-◾ 전남광주 AX실증밸리, 26개 R&D 과제 본격 착수AI 이노스페이스·피지컬 AI 구축
-https://www.etnews.com/20261217000432
-
-◾ 삼성, 日 KDDI에 AI네트워크 공급…AI-RAN 앞세워 통신장비 사업 확대
-https://www.etnews.com/20261217000326
+◾ LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 개발
+https://www.etnews.com/20261218000116
 
 [기관]
-◾ [국산 NPU 기반 AI CCTV 전환]국산 NPU로 공공 CCTV 1만7613대 AI 전환…목표치 1.5배 초과 달성
-https://www.etnews.com/20261217000257
+◾ 배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화
+https://www.aitimes.kr/news/articleView.html?idxno=43313
 
-◾ ('26. 12. 17.) 국가AI전략위, AI 시대 민주주의의 미래와 대응 방향 모색
-https://aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1235
+◾ AI 공격에 AI로 맞선다…정부, 국가 사이버보안·개인정보 보호체계 전면 개편
+https://www.aitimes.kr/news/articleView.html?idxno=43304
 
-◾ 국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188113&searchOpt=ALL&searchTxt=
+◾ 과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진
+https://www.aitimes.com/news/articleView.html?idxno=218625
 
-◾ 7대 SEED 양자 분야 추진 가속화…국산 양자컴퓨터 개발 본격 착수
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188111&searchOpt=ALL&searchTxt=
+◾ 「모두의 AI」, 국민적 관심과 참여 속에 첫걸음
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188122&searchOpt=ALL&searchTxt=
+
+◾ 인공지능 기본법 제도개선 방안 공청회 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188116&searchOpt=ALL&searchTxt=
+
+◾ 인공지능으로 국민의 일상을 편리하게, 「공공 인공지능 전환·인공지능 민생 10대 사업 성과공유회」 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188120&searchOpt=ALL&searchTxt=
+
+◾ 과기정통부, 「에이전틱 AI 커넥트 2026」 개최
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188117&searchOpt=ALL&searchTxt=
+
+◾ [관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188118&searchOpt=ALL&searchTxt=
+
+◾ [관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188119&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 美 육군 최초, 자율운항 선박으로 군수물자 수송한다…90일간 첫 실전 환경 검증 착수
-https://www.aitimes.kr/news/articleView.html?idxno=43290
+◾ 키보드 없이 말로 일한다!…앤트로픽, 클로드 음성 기반 업무 기능 대폭 확대
+https://www.aitimes.kr/news/articleView.html?idxno=43300
 
-◾ 미 육군 변혁의 최전선에서 미래전을 보다
-https://kookbang.dema.mil.kr/newsWeb/20261218/1/ATCE_CTGR_0050040000/view.do;JSESSIONID_kookbnagWEB=HEGFZJ-fX8Mtn7PyGzhY6zhIkZIDzp4_1COZZZZ4ttdeuQ3AkluL!965578293
+◾ 미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차
+https://www.aitimes.com/news/articleView.html?idxno=218599
 
-◾ 오픈AI, 내년 韓 AI 보안인재 1000명 육성…금융권 정조준
-https://www.etnews.com/20261217000304
-
-◾ 스페이스X, 브로드컴과 AI칩 자체 개발…“TSMC 위탁생산”
-https://www.etnews.com/20261217000303
+◾ 엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보
+https://www.aitimes.com/news/articleView.html?idxno=218620
 
 📚 간행물
-◾ 2026 정보보호 해외진출 전략보고서(북미·동북아, 동남아, 중남미, 중동·아프리카 4개 권역 합본)
-https://www.kisa.or.kr/20203/form?postSeq=226&page=1
+◾ AI-Ready 데이터 관련 국내외 정책 동향과 시사점
+https://www.kisti.re.kr/post/policy-report/7197
 
-◾ 2026 정보보호 해외진출 전략보고서(북미·동북아, 동남아, 중남미, 중동·아프리카)
-https://www.kisa.or.kr/20203/form?postSeq=225&page=1
+◾ HBM 이후 차세대 메모리 계층, HBF 부상과 대응 방향 [ICT SPOT ISSUE(2026-12호)]
+https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261218-000001&cpage=1&rows=10&searchTarget=all
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
