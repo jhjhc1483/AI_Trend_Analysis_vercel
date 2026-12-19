@@ -27,7 +27,7 @@
       "status": "FAILED",
       "new_count": 0,
       "fetched_count": 0,
-      "elapsed": 49.23
+      "elapsed": 41.2
     },
     "aitimes.py": {
       "name": "AI타임스",
@@ -1716,5 +1716,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-20T04:16:13+09:00"
+  "updated_at": "2026-12-20T07:31:45+09:00"
 }

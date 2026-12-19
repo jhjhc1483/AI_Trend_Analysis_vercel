@@ -4161,7 +4161,7 @@
       "fetched": 0,
       "new": 0,
       "total": 1081,
-      "attempts": 1,
+      "attempts": 2,
       "error": "전체 프로세스 에러: Message: timeout: Timed out receiving message from renderer: -0.001"
     },
     "aitimes.py": {
