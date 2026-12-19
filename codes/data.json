@@ -55863,5 +55863,283 @@
       ]
     },
     "briefing": "- KENTECH과 육군종합군수학교가 군 에너지 기술 개발 및 전문 인력 양성을 위해 상호 협력하기로 했습니다.\n- 정부가 AI 공격에 대응하기 위해 국가 사이버보안 및 개인정보 보호체계를 능동 방어 중심으로 개편하기로 했습니다.\n- 정부가 2027년까지 에이전틱 AI 산업 육성을 본격화하고, 공공 분야에서의 AI 전환을 위한 민생 사업 성과를 공유했습니다."
+  },
+  "26.12.20": {
+    "ai_pick": [
+      {
+        "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 3,
+        "reason": "AI 기술 발전과 글로벌 디지털 격차에 대한 경고",
+        "keywords": [
+          "에이전틱 AI",
+          "디지털 불평등"
+        ]
+      },
+      {
+        "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "오픈AI의 실시간 상호작용 AI 모델 고도화",
+        "keywords": [
+          "오픈AI",
+          "GPT 라이브"
+        ]
+      },
+      {
+        "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "AI 위협 대응을 위한 양자내성암호 도입 가속화",
+        "keywords": [
+          "MS",
+          "양자내성암호"
+        ]
+      },
+      {
+        "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "AI 모델의 미세조정 시간을 대폭 단축한 기술 공개",
+        "keywords": [
+          "구글",
+          "에이전트"
+        ]
+      },
+      {
+        "title": "메타, ＇뮤즈 글리머 1.5＇ 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "온디바이스 환경에서 초거대 모델 구동 가능한 모델 공개",
+        "keywords": [
+          "메타",
+          "뮤즈 글리머"
+        ]
+      },
+      {
+        "title": "일본, 독자 AI 개발 첫 성과...오픈AI ＇GPT-OSS＇·알리바바 ＇큐원3＇ 앞서",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "일본의 독자 AI 개발 성과와 글로벌 경쟁력 확보",
+        "keywords": [
+          "일본",
+          "독자 AI"
+        ]
+      },
+      {
+        "title": "AI가 키운 ＇디지털 출처 증명＇ 시장…2033년 22조원으로 커진다",
+        "link": "https://www.etnews.com/20261219000057",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "AI 생성 콘텐츠의 출처 증명 기술 시장 전망",
+        "keywords": [
+          "디지털 출처 증명",
+          "AI 신뢰성"
+        ]
+      },
+      {
+        "title": "KETI, 변형·가공에 강한 비가시성 워터마크로 ＇AI 콘텐츠 신뢰성 ↑＇",
+        "link": "https://www.etnews.com/20261218000278",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "비가시성 워터마크 기술을 통한 AI 콘텐츠 신뢰성 강화",
+        "keywords": [
+          "KETI",
+          "AI 워터마크"
+        ]
+      },
+      {
+        "title": "AI 모델 개방성·시장 집중도 ＇역U자형 관계＇…韓 AI 기업, 생태계 선점 경쟁",
+        "link": "https://www.etnews.com/20261219000005",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "AI 모델 시장 경쟁 구도와 기업들의 생태계 전략",
+        "keywords": [
+          "AI 시장",
+          "생태계"
+        ]
+      },
+      {
+        "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+        "link": "https://www.etnews.com/20261218000413",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "AI를 활용한 보안 위협(비밀번호 추측) 사례",
+        "keywords": [
+          "AI 보안",
+          "비밀번호 추측"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-20T04:16:43+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-19",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 66
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 38,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 10,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "해외": [
+        {
+          "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 3,
+          "reason": "AI 기술 발전과 글로벌 디지털 격차에 대한 경고",
+          "keywords": [
+            "에이전틱 AI",
+            "디지털 불평등"
+          ]
+        },
+        {
+          "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "오픈AI의 실시간 상호작용 AI 모델 고도화",
+          "keywords": [
+            "오픈AI",
+            "GPT 라이브"
+          ]
+        },
+        {
+          "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "AI 위협 대응을 위한 양자내성암호 도입 가속화",
+          "keywords": [
+            "MS",
+            "양자내성암호"
+          ]
+        },
+        {
+          "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "AI 모델의 미세조정 시간을 대폭 단축한 기술 공개",
+          "keywords": [
+            "구글",
+            "에이전트"
+          ]
+        },
+        {
+          "title": "메타, ＇뮤즈 글리머 1.5＇ 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "온디바이스 환경에서 초거대 모델 구동 가능한 모델 공개",
+          "keywords": [
+            "메타",
+            "뮤즈 글리머"
+          ]
+        },
+        {
+          "title": "일본, 독자 AI 개발 첫 성과...오픈AI ＇GPT-OSS＇·알리바바 ＇큐원3＇ 앞서",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "일본의 독자 AI 개발 성과와 글로벌 경쟁력 확보",
+          "keywords": [
+            "일본",
+            "독자 AI"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "AI가 키운 ＇디지털 출처 증명＇ 시장…2033년 22조원으로 커진다",
+          "link": "https://www.etnews.com/20261219000057",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "AI 생성 콘텐츠의 출처 증명 기술 시장 전망",
+          "keywords": [
+            "디지털 출처 증명",
+            "AI 신뢰성"
+          ]
+        },
+        {
+          "title": "AI 모델 개방성·시장 집중도 ＇역U자형 관계＇…韓 AI 기업, 생태계 선점 경쟁",
+          "link": "https://www.etnews.com/20261219000005",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "AI 모델 시장 경쟁 구도와 기업들의 생태계 전략",
+          "keywords": [
+            "AI 시장",
+            "생태계"
+          ]
+        },
+        {
+          "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+          "link": "https://www.etnews.com/20261218000413",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "AI를 활용한 보안 위협(비밀번호 추측) 사례",
+          "keywords": [
+            "AI 보안",
+            "비밀번호 추측"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "KETI, 변형·가공에 강한 비가시성 워터마크로 ＇AI 콘텐츠 신뢰성 ↑＇",
+          "link": "https://www.etnews.com/20261218000278",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "비가시성 워터마크 기술을 통한 AI 콘텐츠 신뢰성 강화",
+          "keywords": [
+            "KETI",
+            "AI 워터마크"
+          ]
+        }
+      ]
+    }
   }
 }
