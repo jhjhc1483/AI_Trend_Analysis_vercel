@@ -1,122 +1,156 @@
 [
   {
-    "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 3,
-    "reason": "AI 기술 발전과 글로벌 디지털 격차에 대한 경고",
-    "keywords": [
-      "에이전틱 AI",
-      "디지털 불평등"
-    ]
-  },
-  {
-    "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "오픈AI의 실시간 상호작용 AI 모델 고도화",
-    "keywords": [
-      "오픈AI",
-      "GPT 라이브"
-    ]
-  },
-  {
-    "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "AI 위협 대응을 위한 양자내성암호 도입 가속화",
-    "keywords": [
-      "MS",
-      "양자내성암호"
-    ]
-  },
-  {
-    "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 3,
-    "reason": "AI 모델의 미세조정 시간을 대폭 단축한 기술 공개",
-    "keywords": [
-      "구글",
-      "에이전트"
-    ]
-  },
-  {
-    "title": "메타, ＇뮤즈 글리머 1.5＇ 오픈 공개...노트북서 1조 매개변수 AI 넘어",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218638",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "온디바이스 환경에서 초거대 모델 구동 가능한 모델 공개",
-    "keywords": [
-      "메타",
-      "뮤즈 글리머"
-    ]
-  },
-  {
-    "title": "일본, 독자 AI 개발 첫 성과...오픈AI ＇GPT-OSS＇·알리바바 ＇큐원3＇ 앞서",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "일본의 독자 AI 개발 성과와 글로벌 경쟁력 확보",
-    "keywords": [
-      "일본",
-      "독자 AI"
-    ]
-  },
-  {
-    "title": "AI가 키운 ＇디지털 출처 증명＇ 시장…2033년 22조원으로 커진다",
-    "link": "https://www.etnews.com/20261219000057",
+    "title": "기획처, 함정 지능화 예산 신규 반영…2032년 AI 함정 구현 시동",
+    "link": "https://www.etnews.com/20261220000046",
     "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "AI 생성 콘텐츠의 출처 증명 기술 시장 전망",
+    "category": "국방",
+    "score": 5,
+    "reason": "기획재정부가 함정 지능화 예산을 신규 반영하여 AI 함정 구현을 본격화함",
     "keywords": [
-      "디지털 출처 증명",
-      "AI 신뢰성"
+      "AI 함정",
+      "지능화",
+      "국방예산"
     ]
   },
   {
-    "title": "KETI, 변형·가공에 강한 비가시성 워터마크로 ＇AI 콘텐츠 신뢰성 ↑＇",
-    "link": "https://www.etnews.com/20261218000278",
+    "title": "AI 전력 수요에 美 원전 투자 확대…K-원전 기자재 수출길 넓어진다",
+    "link": "https://www.etnews.com/20261220000074",
     "site": "ETNEWS",
     "category": "기관",
     "score": 4,
-    "reason": "비가시성 워터마크 기술을 통한 AI 콘텐츠 신뢰성 강화",
+    "reason": "AI 전력 수요 급증에 따른 원전 투자 확대로 K-원전 기자재 수출 기회 확대",
     "keywords": [
-      "KETI",
-      "AI 워터마크"
+      "AI 전력",
+      "원전",
+      "기자재"
     ]
   },
   {
-    "title": "AI 모델 개방성·시장 집중도 ＇역U자형 관계＇…韓 AI 기업, 생태계 선점 경쟁",
-    "link": "https://www.etnews.com/20261219000005",
+    "title": "두 개 AI 힘합쳐 ＇차세대 메모리＇ 신소재 탐색...KAIST, 후보 8종 발굴",
+    "link": "https://www.etnews.com/20261220000055",
     "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "AI 모델 시장 경쟁 구도와 기업들의 생태계 전략",
+    "category": "기관",
+    "score": 4,
+    "reason": "KAIST가 AI를 활용해 차세대 메모리 신소재 후보 8종을 성공적으로 발굴함",
     "keywords": [
-      "AI 시장",
+      "KAIST",
+      "AI 신소재",
+      "메모리"
+    ]
+  },
+  {
+    "title": "[에이전틱 AI 커넥트] 미소정보기술·오브젠·신한카드·티냅스, 에이전틱 AI 혁신 유공 부총리 표창",
+    "link": "https://www.etnews.com/20261220000035",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "에이전틱 AI 생태계 구축을 위한 유공자 표창 및 산업 육성 본격화",
+    "keywords": [
+      "에이전틱 AI",
+      "정부 표창",
       "생태계"
     ]
   },
   {
-    "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
-    "link": "https://www.etnews.com/20261218000413",
+    "title": "[에이전틱 AI 커넥트] K-AI 에이전트 판 깔았다…335개사 결집 에이전틱 AI 생태계 구축",
+    "link": "https://www.etnews.com/20261220000032",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "335개 기업이 결집하여 K-AI 에이전트 생태계 구축을 위한 플랫폼 마련",
+    "keywords": [
+      "K-AI 에이전트",
+      "에이전틱 AI",
+      "생태계"
+    ]
+  },
+  {
+    "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
+    "link": "https://www.etnews.com/20261220000040",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "LG이노텍이 CES 2027에서 로봇 핵심 부품을 공개하며 피지컬 AI 시장 공략",
+    "keywords": [
+      "LG이노텍",
+      "피지컬 AI",
+      "CES 2027"
+    ]
+  },
+  {
+    "title": "[부산 온디바이스 AI 서비스 실증·확산 사업] 〈하〉AI 에지카메라·수상드론 사업화 성과 발판 국산 NPU ＇세계로＇",
+    "link": "https://www.etnews.com/20261218000081",
     "site": "ETNEWS",
     "category": "민간",
     "score": 3,
-    "reason": "AI를 활용한 보안 위협(비밀번호 추측) 사례",
+    "reason": "부산 온디바이스 AI 실증사업을 통해 국산 NPU 탑재 수상드론 등 사업화",
     "keywords": [
-      "AI 보안",
-      "비밀번호 추측"
+      "온디바이스 AI",
+      "NPU",
+      "수상드론"
+    ]
+  },
+  {
+    "title": "LG전자, CES서 990g 노트북 ＇그램 프로＇ 공개…“전작보다 209g 경량화”",
+    "link": "https://www.etnews.com/20261220000028",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 3,
+    "reason": "LG전자가 온디바이스 AI 기능을 강화한 2027년형 경량 노트북 그램 프로 공개",
+    "keywords": [
+      "LG전자",
+      "온디바이스 AI",
+      "그램 프로"
+    ]
+  },
+  {
+    "title": "“AI 안전인가, 기술 독점인가”… 앤트로픽, 클로드의 AI 연구 역량 제한 논쟁",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 4,
+    "reason": "앤트로픽 클로드의 AI 연구 역량 제한을 둘러싼 기술 독점 및 안전성 논쟁",
+    "keywords": [
+      "앤트로픽",
+      "AI 안전",
+      "클로드"
+    ]
+  },
+  {
+    "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 〃여객기 충돌 위험〃",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "미국 FAA의 항공관제 AI 도입 추진과 이에 따른 안전성 우려 제기",
+    "keywords": [
+      "FAA",
+      "항공관제",
+      "AI 안전"
+    ]
+  },
+  {
+    "title": "이 와중에…“항공관제사 AI로 대체”",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261221/6/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=nSuU1-S6crCVSmL-WQN7WBsXN8LSchrVSAnd4ZjUAogw_paQDBli!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 4,
+    "reason": "AI 기술을 활용한 항공관제 자동화 도입 추진 계획",
+    "keywords": [
+      "AI 항공관제",
+      "국방부"
+    ]
+  },
+  {
+    "title": "AI 사이버 공격 폭주…“핵심정보 종이 보관”",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261221/7/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=nSuU1-S6crCVSmL-WQN7WBsXN8LSchrVSAnd4ZjUAogw_paQDBli!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 5,
+    "reason": "AI 사이버 위협 증가에 따른 국방 보안 체계의 취약점과 대응책",
+    "keywords": [
+      "AI 사이버 공격",
+      "국방 보안"
     ]
   }
 ]
