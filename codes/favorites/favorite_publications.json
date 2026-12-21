@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "title": "안전한 국제협력을 위한 연구안보 자가점검 안내서",
+    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=103&cateCont=A0204&cbIdx=0&searchKey=",
+    "site": "STEPI",
+    "category": "간행물",
+    "score": 5,
+    "reason": "국방 및 첨단 기술 보호를 위한 필수적인 연구 보안 지침을 제공함",
+    "keywords": [
+      "연구안보",
+      "기술 보호",
+      "국제협력"
+    ]
+  },
+  {
+    "title": "[IT&Future Strategy 2026-3] 사회적 위험 해결을 위한 주요분야 AI 활용 현황 및 이슈",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30294&parentSeq=30294",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 4,
+    "reason": "사회적 위험 해결을 위한 AI 기술의 실질적인 활용 사례와 이슈 분석",
+    "keywords": [
+      "AI",
+      "활용 전략",
+      "사회적 이슈"
+    ]
+  },
+  {
+    "title": "지능정보윤리 이슈리포트 2026년 3호(Vol.7, No.3)",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99858&bcIdx=30293&parentSeq=30293",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 3,
+    "reason": "지능형 정보 기술의 윤리적 가이드라인 및 정책 방향 제시",
+    "keywords": [
+      "지능정보윤리",
+      "AI 윤리"
+    ]
+  },
+  {
+    "title": "[ AI Policy Insights 2026-10 ] 생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30289&parentSeq=30289",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 4,
+    "reason": "생성형 AI 도입에 따른 고용 및 노동 시장 변화를 분석한 정책 보고서",
+    "keywords": [
+      "생성형 AI",
+      "고용 분석",
+      "AI 정책"
+    ]
+  },
+  {
+    "title": "[제1321호] 광기반 THz 무선전송 기술과 표준화",
+    "link": "https://www.tta.or.kr/tta/selectBbsNttList?bbsNo=63&key=441&title=%5B%EC%A0%9C1321%ED%98%B8%5D%20%EA%B4%91%EA%B8%B0%EB%B0%98%20THz%20%EB%AC%B4%EC%84%A0%EC%A0%84%EC%86%A1%20%EA%B8%B0%EC%88%A0%EA%B3%BC%20%ED%91%9C%EC%A4%80%ED%99%94",
+    "site": "TTA",
+    "category": "간행물",
+    "score": 5,
+    "reason": "차세대 통신 국방 기술의 핵심인 THz 무선 전송 기술 및 표준화 동향",
+    "keywords": [
+      "THz",
+      "무선통신",
+      "표준화"
+    ]
+  }
+]
