@@ -1454,5 +1454,37 @@
         "년": "2026",
         "월": "11",
         "일": "27"
+    },
+    {
+        "제목": "직업-숙련 네트워크 구조 분석",
+        "분류": "KISDI AI Outlook",
+        "링크": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024736",
+        "년": "2026",
+        "월": "12",
+        "일": "31"
+    },
+    {
+        "제목": "AI·데이터 분야 규제특례에 관한 국내 입법 동향 및 시사점",
+        "분류": "KISDI AI Outlook",
+        "링크": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024716",
+        "년": "2026",
+        "월": "12",
+        "일": "31"
+    },
+    {
+        "제목": "데이터 활용 규제환경별 사회적 편익 분석: 개인정보 보호와 AI 발전의 상충을 중심으로",
+        "분류": "KISDI AI Outlook",
+        "링크": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024696",
+        "년": "2026",
+        "월": "12",
+        "일": "31"
+    },
+    {
+        "제목": "Bank-run 시뮬레이션으로 살펴본 AI 에이전트 시대의 정책과제",
+        "분류": "KISDI AI Outlook",
+        "링크": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024676",
+        "년": "2026",
+        "월": "12",
+        "일": "31"
     }
 ]
