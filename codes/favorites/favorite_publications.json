@@ -1,28 +1,28 @@
 [
   {
-    "title": "AI 보안 이슈 리포트(AGI 시대 도래 선언과 AI 보안 이슈)",
-    "link": "https://www.kisa.or.kr/20302/form?postSeq=605&page=1",
-    "site": "KISA",
+    "title": "중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화 [ICT SPOT ISSUE(2026-13호)]",
+    "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261223-000001&cpage=1&rows=10&searchTarget=all",
+    "site": "IITP",
     "category": "간행물",
     "score": 5,
-    "reason": "AGI 시대의 핵심 보안 위협과 방어 전략을 제시하여 국방 보안 연구에 필수적임",
+    "reason": "중국의 AI 반도체 자립화 전략과 경쟁 구도 변화를 분석하여 기술 안보 관점에서 필수적임.",
     "keywords": [
-      "AI 보안",
-      "AGI",
-      "사이버 보안"
+      "AI 반도체",
+      "중국 기술 패권",
+      "기술 안보"
     ]
   },
   {
-    "title": "\"린치핀(Linchpin) 전략기술\" 중견국 구상 '전략적 상호의존' 개념에 입각한 미들파워 가교국가로",
-    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=76&cateCont=A0513&cbIdx=0&searchKey=",
-    "site": "STEPI",
+    "title": "[NIA 미래전략 정책자료집] 이슈 카드덱으로 읽는 AI 2026~2050 미래 지형도",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30309&parentSeq=30309",
+    "site": "NIA",
     "category": "간행물",
     "score": 4,
-    "reason": "국가 전략기술 확보를 위한 외교 및 정책 방향성을 제시하여 기술 안보 정책 수립에 유용함",
+    "reason": "2050년까지의 AI 기술 지형 변화를 예측하고 미래 대응 정책 방향성을 제시함.",
     "keywords": [
-      "전략기술",
-      "기술 안보",
-      "미들파워"
+      "AI 미래 지형",
+      "미래 전략",
+      "국가 정책"
     ]
   }
 ]
