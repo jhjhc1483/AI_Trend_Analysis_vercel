@@ -1,70 +1,37 @@
-📢26.12.24 AI 일일 동향📢
+📢26.12.25 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 위플로, 美 레드캣과 손잡고 방산 드론 AI 검사·진단 시장 공략
-https://www.aitimes.kr/news/articleView.html?idxno=43390
-
-◾ 인공지능 시대, 인간의 통제권은 어디까지 보장되는가…군사·공공 영역으로 확산되는 AI 거버넌스 논쟁
-https://www.aitimes.kr/news/articleView.html?idxno=43386
+◾ 코난테크놀로지, AI 동시통역 ＇링고엑스＇ 국방·안보 분야로 확대
+https://www.etnews.com/20261224000202
 
 [민간]
-◾ 휴머노이드와 로보택시의 만남…현대차그룹, 피지컬 AI 생태계 선보인다
-https://www.aitimes.kr/news/articleView.html?idxno=43396
+◾ 인터엑스, 위아공작기계와 ＇공작기계 피지컬AI＇ 현장 적용 추진…완전자율제조 앞당긴다
+https://www.etnews.com/20261223000496
 
-◾ 맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박
-https://www.aitimes.com/news/articleView.html?idxno=218789
-
-◾ 새만금개발청, 현대차그룹 AI 데이터센터(165MW) 건축허가…내년 3월 착공
-https://www.etnews.com/20261223000438
-
-◾ 메가존클라우드, AI OS ＇에어 스튜디오 v3＇ GS 1등급 인증 획득
-https://www.etnews.com/20261223000427
-
-◾ “AI 에이전트 행위 통제해야”…KOZETA, 제로트러스트 적용 방향 모색
-https://www.etnews.com/20261223000408
-
-◾ 카카오, 카나나 상담 매니저에 ＇오픈AI＇ 두뇌 더한다
-https://www.etnews.com/20261223000280
-
-◾ 더존비즈온, 내년 ＇AI 컨퍼런스＇ 개최…새 AI 에이전트 ＇원 AI 데스크톱＇ 시연
-https://www.etnews.com/20261223000350
-
-◾ [AI·클라우드 네이티브 서밋] 이노그리드, AI 에이전트 시대 AIDC 통합 운영 플랫폼 제시
-https://www.etnews.com/20261223000024
-
-◾ [AI·클라우드 네이티브 서밋] 오케스트로 “AI 인프라 경쟁, 학습 넘어 추론 운영으로 이동”
-https://www.etnews.com/20261223000029
+◾ SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대
+https://www.aitimes.kr/news/articleView.html?idxno=43418
 
 [기관]
-◾ 과기정통부-국방부-방사청, 미래국방 R&D 정책협의회 출범
-https://www.etnews.com/20261223000452
+◾ [르포] AI가 ＇풍덩＇ 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대
+https://www.etnews.com/20261224000199
 
-◾ 정부, 미래 바이오 기술 선점에 8736억원 투입…AI 신약부터 뇌-컴퓨터 인터페이스까지
-https://www.aitimes.kr/news/articleView.html?idxno=43392
+◾ 대한민국 과학기술의 자부심, 「리더급 국가과학기술자」 첫 선정
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188151&searchOpt=ALL&searchTxt=
 
-◾ ETRI, 피지컬 AI 국제표준 개발 주도한다...ISO 프로젝트 리더 수임
-https://www.etnews.com/20261223000472
-
-◾ 질병청, 확진자 전파경로 분석 5시간→30분…2031년까지 AI 전환
-https://www.etnews.com/20261223000340
-
-◾ 한강 투신 소리 AI가 감지하고 드론 출동…서울시 ＇풍덩＇ 내년 2월 가동
-https://www.etnews.com/20261223000308
+◾ 과기정통부, 생각만으로 컴퓨터와 소통하는 뇌-컴퓨터 인터페이스(BCI) 임상진입 가속화
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188149&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 〃휴머노이드 400대, 5분마다 집단학습!〃…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43400
+◾ 샘 올트먼, “AI 지능에 상한선 필요”…美 연방정부에 초지능 감독기관 신설 제안
+https://www.aitimes.kr/news/articleView.html?idxno=43409
 
-◾ 미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력
-https://www.aitimes.com/news/articleView.html?idxno=218820
+◾ NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”
+https://www.etnews.com/20261224000003
 
 📚 간행물
-◾ 중국 AI 반도체 자립화 전략과 기술·산업 경쟁 구도 변화 [ICT SPOT ISSUE(2026-13호)]
-https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261223-000001&cpage=1&rows=10&searchTarget=all
-
-◾ [NIA 미래전략 정책자료집] 이슈 카드덱으로 읽는 AI 2026~2050 미래 지형도
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30309&parentSeq=30309
+◾ [IT & Future Strategy 2026-4] AI 에이전트 사고 분석을 통한 미래 위험 전망과 대응 과제
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30311&parentSeq=30311
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

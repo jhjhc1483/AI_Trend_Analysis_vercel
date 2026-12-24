@@ -1,235 +1,105 @@
 [
   {
-    "title": "위플로, 美 레드캣과 손잡고 방산 드론 AI 검사·진단 시장 공략",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43390",
-    "site": "AINEWS",
+    "title": "코난테크놀로지, AI 동시통역 ＇링고엑스＇ 국방·안보 분야로 확대",
+    "link": "https://www.etnews.com/20261224000202",
+    "site": "ETNEWS",
     "category": "국방",
     "score": 4,
-    "reason": "위플로가 美 레드캣과 협력해 방산 드론 AI 검사 시장에 진출",
+    "reason": "코난테크놀로지의 AI 동시통역 솔루션이 국방 및 안보 분야로 확장 적용됨",
     "keywords": [
-      "위플로",
-      "레드캣",
-      "방산 드론"
+      "코난테크놀로지",
+      "AI 동시통역",
+      "국방"
     ]
   },
   {
-    "title": "인공지능 시대, 인간의 통제권은 어디까지 보장되는가…군사·공공 영역으로 확산되는 AI 거버넌스 논쟁",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43386",
-    "site": "AINEWS",
-    "category": "국방",
-    "score": 4,
-    "reason": "군사·공공 영역 내 AI 거버넌스와 통제권에 관한 논쟁 확산",
-    "keywords": [
-      "AI 거버넌스",
-      "군사 AI",
-      "통제권"
-    ]
-  },
-  {
-    "title": "과기정통부-국방부-방사청, 미래국방 R&D 정책협의회 출범",
-    "link": "https://www.etnews.com/20261223000452",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 5,
-    "reason": "과기정통부·국방부·방사청이 미래국방 R&D 정책협의회 발족",
-    "keywords": [
-      "과기정통부",
-      "미래국방",
-      "R&D"
-    ]
-  },
-  {
-    "title": "〃휴머노이드 400대, 5분마다 집단학습!〃…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43400",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "피규어AI가 400대의 휴머노이드를 동시 학습하는 시설 '더 루프' 공개",
-    "keywords": [
-      "피규어AI",
-      "휴머노이드",
-      "더 루프"
-    ]
-  },
-  {
-    "title": "휴머노이드와 로보택시의 만남…현대차그룹, 피지컬 AI 생태계 선보인다",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43396",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "현대차그룹이 휴머노이드와 로보택시를 결합한 피지컬 AI 생태계 제시",
-    "keywords": [
-      "현대차그룹",
-      "피지컬 AI",
-      "휴머노이드"
-    ]
-  },
-  {
-    "title": "정부, 미래 바이오 기술 선점에 8736억원 투입…AI 신약부터 뇌-컴퓨터 인터페이스까지",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43392",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "정부가 미래 바이오 기술 선점을 위해 AI 신약 개발 등에 대규모 예산 투입",
-    "keywords": [
-      "바이오 기술",
-      "AI 신약",
-      "정부 예산"
-    ]
-  },
-  {
-    "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
-    "site": "AITIMES",
-    "category": "민간",
-    "score": 4,
-    "reason": "맞춤형 AI 칩 출하량이 GPU를 추월하는 등 AI 하드웨어 시장 변화 가속",
-    "keywords": [
-      "AI 칩",
-      "GPU",
-      "HBM"
-    ]
-  },
-  {
-    "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218820",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 3,
-    "reason": "미스트랄 AI가 과학 연구 조직을 신설하며 글로벌 기업들과 협력",
-    "keywords": [
-      "미스트랄AI",
-      "과학 연구"
-    ]
-  },
-  {
-    "title": "ETRI, 피지컬 AI 국제표준 개발 주도한다...ISO 프로젝트 리더 수임",
-    "link": "https://www.etnews.com/20261223000472",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "ETRI가 피지컬 AI 분야 국제 표준 개발 프로젝트 리더 수임",
-    "keywords": [
-      "ETRI",
-      "피지컬 AI",
-      "국제표준"
-    ]
-  },
-  {
-    "title": "새만금개발청, 현대차그룹 AI 데이터센터(165MW) 건축허가…내년 3월 착공",
-    "link": "https://www.etnews.com/20261223000438",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "현대차그룹의 대규모 AI 데이터센터 건축허가 승인 및 착공 예정",
-    "keywords": [
-      "현대차그룹",
-      "데이터센터",
-      "새만금"
-    ]
-  },
-  {
-    "title": "메가존클라우드, AI OS ＇에어 스튜디오 v3＇ GS 1등급 인증 획득",
-    "link": "https://www.etnews.com/20261223000427",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "메가존클라우드의 AI 운영체제가 GS인증을 획득하며 공공 및 기업 AI 인프라 시장 공략 본격화",
-    "keywords": [
-      "메가존클라우드",
-      "AI OS",
-      "에어 스튜디오"
-    ]
-  },
-  {
-    "title": "“AI 에이전트 행위 통제해야”…KOZETA, 제로트러스트 적용 방향 모색",
-    "link": "https://www.etnews.com/20261223000408",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "AI 에이전트 확산에 따른 보안 위협 및 제로트러스트 적용의 중요성 강조",
-    "keywords": [
-      "AI 에이전트",
-      "제로트러스트",
-      "보안"
-    ]
-  },
-  {
-    "title": "카카오, 카나나 상담 매니저에 ＇오픈AI＇ 두뇌 더한다",
-    "link": "https://www.etnews.com/20261223000280",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "카카오가 자사 AI 서비스에 오픈AI 모델을 도입하여 성능 고도화",
-    "keywords": [
-      "카카오",
-      "카나나",
-      "오픈AI"
-    ]
-  },
-  {
-    "title": "더존비즈온, 내년 ＇AI 컨퍼런스＇ 개최…새 AI 에이전트 ＇원 AI 데스크톱＇ 시연",
-    "link": "https://www.etnews.com/20261223000350",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "더존비즈온이 신규 AI 에이전트 데스크톱 시연을 예고하며 B2B AI 시장 경쟁 가속화",
-    "keywords": [
-      "더존비즈온",
-      "AI 에이전트",
-      "원 AI 데스크톱"
-    ]
-  },
-  {
-    "title": "질병청, 확진자 전파경로 분석 5시간→30분…2031년까지 AI 전환",
-    "link": "https://www.etnews.com/20261223000340",
+    "title": "[르포] AI가 ＇풍덩＇ 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대",
+    "link": "https://www.etnews.com/20261224000199",
     "site": "ETNEWS",
     "category": "기관",
     "score": 4,
-    "reason": "질병청이 AI 전환을 통해 전파경로 분석 시간을 획기적으로 단축하는 등 공공 의료 AI 도입 확대",
-    "keywords": [
-      "질병관리청",
-      "AI 전환",
-      "공공 AI"
-    ]
-  },
-  {
-    "title": "한강 투신 소리 AI가 감지하고 드론 출동…서울시 ＇풍덩＇ 내년 2월 가동",
-    "link": "https://www.etnews.com/20261223000308",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "서울시가 AI 감지 기술과 드론을 결합한 스마트 구조 체계 구축으로 시민 안전망 강화",
+    "reason": "AI 기반 한강 소리 감지 및 드론 구조 시스템이 공공 현장에 실질적으로 도입됨",
     "keywords": [
       "서울시",
-      "AI 감지",
+      "피지컬 AI",
       "드론"
     ]
   },
   {
-    "title": "[AI·클라우드 네이티브 서밋] 이노그리드, AI 에이전트 시대 AIDC 통합 운영 플랫폼 제시",
-    "link": "https://www.etnews.com/20261223000024",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "이노그리드가 AI 에이전트 시대의 AIDC 통합 운영 플랫폼을 제시하며 인프라 주도권 확보",
-    "keywords": [
-      "이노그리드",
-      "AIDC",
-      "AI 에이전트"
-    ]
-  },
-  {
-    "title": "[AI·클라우드 네이티브 서밋] 오케스트로 “AI 인프라 경쟁, 학습 넘어 추론 운영으로 이동”",
-    "link": "https://www.etnews.com/20261223000029",
+    "title": "인터엑스, 위아공작기계와 ＇공작기계 피지컬AI＇ 현장 적용 추진…완전자율제조 앞당긴다",
+    "link": "https://www.etnews.com/20261223000496",
     "site": "ETNEWS",
     "category": "민간",
     "score": 3,
-    "reason": "오케스트로가 AI 인프라의 핵심을 학습에서 추론 및 운영으로 이동해야 한다고 지적",
+    "reason": "공작기계 피지컬 AI 적용을 통해 제조 현장의 자율 제조 혁신을 추진함",
     "keywords": [
-      "오케스트로",
-      "AI 인프라",
-      "추론"
+      "인터엑스",
+      "피지컬 AI",
+      "자율제조"
+    ]
+  },
+  {
+    "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43418",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "SK하이닉스가 AI 반도체 생태계 강화를 위해 대규모 자금 출자를 결정함",
+    "keywords": [
+      "SK하이닉스",
+      "AI 펀드",
+      "반도체"
+    ]
+  },
+  {
+    "title": "샘 올트먼, “AI 지능에 상한선 필요”…美 연방정부에 초지능 감독기관 신설 제안",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43409",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 5,
+    "reason": "샘 올트먼이 초지능 통제 및 안전을 위한 연방 감독기관 신설을 공식 제안함",
+    "keywords": [
+      "샘 올트먼",
+      "오픈AI",
+      "AI 감독기관"
+    ]
+  },
+  {
+    "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”",
+    "link": "https://www.etnews.com/20261224000003",
+    "site": "ETNEWS",
+    "category": "해외",
+    "score": 4,
+    "reason": "스페이스X의 대규모 AI 칩 구매 계획은 글로벌 AI 인프라 경쟁의 핵심 지표임",
+    "keywords": [
+      "스페이스X",
+      "엔비디아",
+      "AI 칩"
+    ]
+  },
+  {
+    "title": "대한민국 과학기술의 자부심, 「리더급 국가과학기술자」 첫 선정",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188151&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 3,
+    "reason": "AI 및 로봇 분야 연구자를 포함한 국가 차원의 핵심 과학기술 리더를 선정함",
+    "keywords": [
+      "과학기술정보통신부",
+      "리더급 과학기술자"
+    ]
+  },
+  {
+    "title": "과기정통부, 생각만으로 컴퓨터와 소통하는 뇌-컴퓨터 인터페이스(BCI) 임상진입 가속화",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188149&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 4,
+    "reason": "뇌-컴퓨터 인터페이스(BCI) 임상 가속화는 미래 AI 기술의 핵심 분야임",
+    "keywords": [
+      "BCI",
+      "뇌-컴퓨터 인터페이스",
+      "과기정통부"
     ]
   }
 ]
