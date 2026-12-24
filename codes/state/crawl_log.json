@@ -4678,12 +4678,11 @@
     },
     "msit.py": {
       "name": "과학기술정보통신부",
-      "status": "FAILED",
-      "fetched": 0,
-      "new": 0,
-      "total": 1096,
-      "attempts": 2,
-      "error": "전체 프로세스 에러: Message: timeout: Timed out receiving message from renderer: -0.001"
+      "status": "SUCCESS",
+      "fetched": 30,
+      "new": 12,
+      "total": 1108,
+      "attempts": 3
     },
     "aitimes.py": {
       "name": "AI타임스",

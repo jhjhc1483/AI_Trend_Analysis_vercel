@@ -24,10 +24,10 @@
     },
     "msit.py": {
       "name": "과학기술정보통신부",
-      "status": "FAILED",
-      "new_count": 0,
-      "fetched_count": 0,
-      "elapsed": 36.57
+      "status": "SUCCESS",
+      "new_count": 12,
+      "fetched_count": 30,
+      "elapsed": 21.52
     },
     "aitimes.py": {
       "name": "AI타임스",
@@ -1410,9 +1410,9 @@
       {
         "date": "26.12.24",
         "name": "과학기술정보통신부",
-        "status": "FAILED",
-        "fetched": 0,
-        "new": 0
+        "status": "SUCCESS",
+        "fetched": 30,
+        "new": 12
       }
     ],
     "KISA.py": [
@@ -1716,5 +1716,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T08:52:09+09:00"
+  "updated_at": "2026-12-24T09:41:17+09:00"
 }
