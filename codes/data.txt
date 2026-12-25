@@ -1,37 +1,38 @@
-📢26.12.25 AI 일일 동향📢
+📢26.12.26 AI 일일 동향📢
 
 📰 오늘의 기사
-[국방]
-◾ 코난테크놀로지, AI 동시통역 ＇링고엑스＇ 국방·안보 분야로 확대
-https://www.etnews.com/20261224000202
-
 [민간]
-◾ 인터엑스, 위아공작기계와 ＇공작기계 피지컬AI＇ 현장 적용 추진…완전자율제조 앞당긴다
-https://www.etnews.com/20261223000496
+◾ 오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용
+https://www.aitimes.com/news/articleView.html?idxno=218871
 
-◾ SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대
-https://www.aitimes.kr/news/articleView.html?idxno=43418
+◾ 애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지
+https://www.aitimes.com/news/articleView.html?idxno=218868
+
+◾ 오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
+https://www.aitimes.com/news/articleView.html?idxno=218864
+
+◾ 우림아이씨티, 하와이 코나 커피로 스마트팜·식품 검사 시장 진출 추진… 수확부터 원두까지 AI로 선별
+https://www.etnews.com/20261224000103
 
 [기관]
-◾ [르포] AI가 ＇풍덩＇ 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대
-https://www.etnews.com/20261224000199
-
-◾ 대한민국 과학기술의 자부심, 「리더급 국가과학기술자」 첫 선정
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188151&searchOpt=ALL&searchTxt=
-
-◾ 과기정통부, 생각만으로 컴퓨터와 소통하는 뇌-컴퓨터 인터페이스(BCI) 임상진입 가속화
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188149&searchOpt=ALL&searchTxt=
+◾ 대구형 제조 AX 상설 협력체계 ＇디맥스(D-M.AX) 얼라이언스＇ 본격화
+https://www.etnews.com/20261225000012
 
 [해외]
-◾ 샘 올트먼, “AI 지능에 상한선 필요”…美 연방정부에 초지능 감독기관 신설 제안
-https://www.aitimes.kr/news/articleView.html?idxno=43409
+◾ 美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다
+https://www.etnews.com/20261225000046
 
-◾ NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”
-https://www.etnews.com/20261224000003
+◾ MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러
+https://www.aitimes.com/news/articleView.html?idxno=218870
 
-📚 간행물
-◾ [IT & Future Strategy 2026-4] AI 에이전트 사고 분석을 통한 미래 위험 전망과 대응 과제
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=25932&bcIdx=30311&parentSeq=30311
+◾ 미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상
+https://www.aitimes.com/news/articleView.html?idxno=218859
+
+◾ 트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행
+https://www.aitimes.com/news/articleView.html?idxno=218855
+
+◾ EU AI 과학자문단 〃AI의 재귀적 자기개선 막을 국제 협약 필요〃
+https://www.aitimes.com/news/articleView.html?idxno=218867
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

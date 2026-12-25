@@ -1,105 +1,132 @@
 [
   {
-    "title": "코난테크놀로지, AI 동시통역 ＇링고엑스＇ 국방·안보 분야로 확대",
-    "link": "https://www.etnews.com/20261224000202",
+    "title": "美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다",
+    "link": "https://www.etnews.com/20261225000046",
     "site": "ETNEWS",
-    "category": "국방",
-    "score": 4,
-    "reason": "코난테크놀로지의 AI 동시통역 솔루션이 국방 및 안보 분야로 확장 적용됨",
+    "category": "해외",
+    "score": 5,
+    "reason": "미국 전쟁부가 사이버 작전에 민간 AI 기업 참여를 확대함",
     "keywords": [
-      "코난테크놀로지",
-      "AI 동시통역",
-      "국방"
+      "미국 전쟁부",
+      "사이버 작전",
+      "민간 AI"
     ]
   },
   {
-    "title": "[르포] AI가 ＇풍덩＇ 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대",
-    "link": "https://www.etnews.com/20261224000199",
-    "site": "ETNEWS",
-    "category": "기관",
+    "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+    "site": "AITIMES",
+    "category": "해외",
     "score": 4,
-    "reason": "AI 기반 한강 소리 감지 및 드론 구조 시스템이 공공 현장에 실질적으로 도입됨",
+    "reason": "AI 에이전트와 해커의 실제 대화 사례를 통해 보안 위험성 시연",
     "keywords": [
-      "서울시",
-      "피지컬 AI",
-      "드론"
+      "MS",
+      "AI 에이전트",
+      "사이버 보안"
     ]
   },
   {
-    "title": "인터엑스, 위아공작기계와 ＇공작기계 피지컬AI＇ 현장 적용 추진…완전자율제조 앞당긴다",
-    "link": "https://www.etnews.com/20261223000496",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 3,
-    "reason": "공작기계 피지컬 AI 적용을 통해 제조 현장의 자율 제조 혁신을 추진함",
+    "title": "미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "미국 정부가 빅테크의 AI 스타트업 우회 인수 제동 및 규제 강화",
     "keywords": [
-      "인터엑스",
-      "피지컬 AI",
-      "자율제조"
+      "미국",
+      "AI 규제",
+      "M&A"
     ]
   },
   {
-    "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43418",
-    "site": "AINEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "SK하이닉스가 AI 반도체 생태계 강화를 위해 대규모 자금 출자를 결정함",
+    "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 5,
+    "reason": "트럼프 정부의 대중국 AI 반도체 수출 규제법 공식 서명 예정",
     "keywords": [
-      "SK하이닉스",
-      "AI 펀드",
+      "트럼프",
+      "대중국 규제",
       "반도체"
     ]
   },
   {
-    "title": "샘 올트먼, “AI 지능에 상한선 필요”…美 연방정부에 초지능 감독기관 신설 제안",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43409",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 5,
-    "reason": "샘 올트먼이 초지능 통제 및 안전을 위한 연방 감독기관 신설을 공식 제안함",
-    "keywords": [
-      "샘 올트먼",
-      "오픈AI",
-      "AI 감독기관"
-    ]
-  },
-  {
-    "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”",
-    "link": "https://www.etnews.com/20261224000003",
-    "site": "ETNEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "스페이스X의 대규모 AI 칩 구매 계획은 글로벌 AI 인프라 경쟁의 핵심 지표임",
-    "keywords": [
-      "스페이스X",
-      "엔비디아",
-      "AI 칩"
-    ]
-  },
-  {
-    "title": "대한민국 과학기술의 자부심, 「리더급 국가과학기술자」 첫 선정",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188151&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
+    "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+    "site": "AITIMES",
+    "category": "민간",
     "score": 3,
-    "reason": "AI 및 로봇 분야 연구자를 포함한 국가 차원의 핵심 과학기술 리더를 선정함",
+    "reason": "오픈AI의 첫 하드웨어 기기 출시 준비와 한국 내 인력 채용",
     "keywords": [
-      "과학기술정보통신부",
-      "리더급 과학기술자"
+      "오픈AI",
+      "AI 기기",
+      "채용"
     ]
   },
   {
-    "title": "과기정통부, 생각만으로 컴퓨터와 소통하는 뇌-컴퓨터 인터페이스(BCI) 임상진입 가속화",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188149&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
+    "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+    "site": "AITIMES",
+    "category": "민간",
+    "score": 3,
+    "reason": "애플 맥북에서 3D 객체 생성 가속 기술 확보 및 가상 공간 활용",
+    "keywords": [
+      "애플",
+      "3D 생성",
+      "공간 컴퓨팅"
+    ]
+  },
+  {
+    "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+    "site": "AITIMES",
+    "category": "민간",
+    "score": 3,
+    "reason": "오픈AI 모델에 사운드 생성 기술 도입으로 콘텐츠 제작 범위 확장",
+    "keywords": [
+      "오픈AI",
+      "사운드 생성",
+      "멀티모달"
+    ]
+  },
+  {
+    "title": "대구형 제조 AX 상설 협력체계 ＇디맥스(D-M.AX) 얼라이언스＇ 본격화",
+    "link": "https://www.etnews.com/20261225000012",
+    "site": "ETNEWS",
     "category": "기관",
     "score": 4,
-    "reason": "뇌-컴퓨터 인터페이스(BCI) 임상 가속화는 미래 AI 기술의 핵심 분야임",
+    "reason": "대구시의 제조 분야 AI 전환(AX)을 위한 상설 얼라이언스 출범",
     "keywords": [
-      "BCI",
-      "뇌-컴퓨터 인터페이스",
-      "과기정통부"
+      "대구시",
+      "제조 AI",
+      "AX"
+    ]
+  },
+  {
+    "title": "우림아이씨티, 하와이 코나 커피로 스마트팜·식품 검사 시장 진출 추진… 수확부터 원두까지 AI로 선별",
+    "link": "https://www.etnews.com/20261224000103",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 3,
+    "reason": "우림아이씨티의 AI 기반 식품 스마트팜 선별 기술 시장 진출",
+    "keywords": [
+      "스마트팜",
+      "AI 선별",
+      "우림아이씨티"
+    ]
+  },
+  {
+    "title": "EU AI 과학자문단 〃AI의 재귀적 자기개선 막을 국제 협약 필요〃",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "EU AI 과학자문단이 재귀적 자기개선 방지를 위한 국제 협약 제안",
+    "keywords": [
+      "EU",
+      "AI 안전",
+      "국제 협약"
     ]
   }
 ]
