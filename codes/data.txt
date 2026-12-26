@@ -1,38 +1,35 @@
-📢26.12.26 AI 일일 동향📢
+📢26.12.27 AI 일일 동향📢
 
 📰 오늘의 기사
 [민간]
-◾ 오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용
-https://www.aitimes.com/news/articleView.html?idxno=218871
+◾ 젠슨 황 〃네모트론으로 특화 AI 공략...범용 모델과 차별화〃
+https://www.aitimes.com/news/articleView.html?idxno=218890
 
-◾ 애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지
-https://www.aitimes.com/news/articleView.html?idxno=218868
-
-◾ 오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
-https://www.aitimes.com/news/articleView.html?idxno=218864
-
-◾ 우림아이씨티, 하와이 코나 커피로 스마트팜·식품 검사 시장 진출 추진… 수확부터 원두까지 AI로 선별
-https://www.etnews.com/20261224000103
+◾ MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월
+https://www.aitimes.com/news/articleView.html?idxno=218878
 
 [기관]
-◾ 대구형 제조 AX 상설 협력체계 ＇디맥스(D-M.AX) 얼라이언스＇ 본격화
-https://www.etnews.com/20261225000012
+◾ 李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”
+https://www.etnews.com/20261226000017
+
+◾ 농생명자원에 AI를 더하다…전북도, K-푸드 미래산업 거점 도약!
+https://www.etnews.com/20261224000129
 
 [해외]
-◾ 美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다
-https://www.etnews.com/20261225000046
+◾ 4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용
+https://www.aitimes.com/news/articleView.html?idxno=218889
 
-◾ MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러
-https://www.aitimes.com/news/articleView.html?idxno=218870
+◾ 일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배
+https://www.aitimes.com/news/articleView.html?idxno=218883
 
-◾ 미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상
-https://www.aitimes.com/news/articleView.html?idxno=218859
+◾ “美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”
+https://www.etnews.com/20261226000046
 
-◾ 트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행
-https://www.aitimes.com/news/articleView.html?idxno=218855
+◾ 코히어, 독일 ＇알레프 알파＇ 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생
+https://www.aitimes.kr/news/articleView.html?idxno=43429
 
-◾ EU AI 과학자문단 〃AI의 재귀적 자기개선 막을 국제 협약 필요〃
-https://www.aitimes.com/news/articleView.html?idxno=218867
+◾ 텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지
+https://www.aitimes.kr/news/articleView.html?idxno=43427
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

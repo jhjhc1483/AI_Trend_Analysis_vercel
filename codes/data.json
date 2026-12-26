@@ -59044,5 +59044,277 @@
       ]
     },
     "briefing": "- 미 전쟁부, 공세적 사이버 작전 확대를 위해 민간 기업과의 협력 강화를 모색하고 있습니다.\n- MS가 해커와 AI 에이전트 간의 실제 대화 사례를 공개하며 AI 보안의 중요성을 시사했습니다.\n- 미국 정부가 AI 칩의 중국 수출을 제한하는 법안에 서명할 방침을 밝혔습니다."
+  },
+  "26.12.27": {
+    "ai_pick": [
+      {
+        "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "북한 해커들이 미국산 AI를 활용해 가상화폐를 탈취하는 등 사이버 안보 위협이 실체화됨",
+        "keywords": [
+          "북한 해커",
+          "AI 사이버 위협",
+          "가상화폐 탈취"
+        ]
+      },
+      {
+        "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 4,
+        "reason": "일본 정부가 독자적인 피지컬 AI 모델 개발에 대규모 예산을 편성하며 경쟁력을 강화함",
+        "keywords": [
+          "일본",
+          "피지컬 AI",
+          "기술 투자"
+        ]
+      },
+      {
+        "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+        "link": "https://www.etnews.com/20261226000046",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "미국 반도체 수출통제법이 중국과의 AI 기술 격차를 의도적으로 확대하는 결과로 이어짐",
+        "keywords": [
+          "반도체 수출통제",
+          "미중 기술 격차",
+          "AI 제재"
+        ]
+      },
+      {
+        "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”",
+        "link": "https://www.etnews.com/20261226000017",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 5,
+        "reason": "대통령이 국가적 차원의 AI 역량 강화와 활용 의무를 공식적으로 강조함",
+        "keywords": [
+          "AI 정책",
+          "국가 AI 역량",
+          "디지털 전환"
+        ]
+      },
+      {
+        "title": "코히어, 독일 ＇알레프 알파＇ 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 3,
+        "reason": "코히어와 알레프 알파의 합병으로 유럽 내 소버린 AI 주권 확보 움직임이 가속화됨",
+        "keywords": [
+          "코히어",
+          "알레프 알파",
+          "소버린 AI"
+        ]
+      },
+      {
+        "title": "젠슨 황 〃네모트론으로 특화 AI 공략...범용 모델과 차별화〃",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "엔비디아가 범용 모델을 넘어 특화 AI 시장을 공략하기 위한 네모트론 전략을 발표",
+        "keywords": [
+          "엔비디아",
+          "네모트론",
+          "특화 AI"
+        ]
+      },
+      {
+        "title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43427",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 3,
+        "reason": "텐센트가 고성능 오픈 웨이트 모델을 공개하며 사무 및 컴퓨터 제어 AI 경쟁에 참전",
+        "keywords": [
+          "텐센트",
+          "오픈 웨이트",
+          "하이4.1"
+        ]
+      },
+      {
+        "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 3,
+        "reason": "마이크로소프트가 코딩 에이전트 다수 협업을 통해 개발 효율성을 획기적으로 개선",
+        "keywords": [
+          "마이크로소프트",
+          "코딩 에이전트",
+          "생산성"
+        ]
+      },
+      {
+        "title": "농생명자원에 AI를 더하다…전북도, K-푸드 미래산업 거점 도약!",
+        "link": "https://www.etnews.com/20261224000129",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 3,
+        "reason": "전북도가 농생명 산업에 AI를 접목하여 K-푸드 미래 전략을 구체화함",
+        "keywords": [
+          "전북도",
+          "AI 농생명",
+          "K-푸드"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2026-12-27T04:11:28+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-26",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 36
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 51,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 9,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "해외": [
+        {
+          "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "북한 해커들이 미국산 AI를 활용해 가상화폐를 탈취하는 등 사이버 안보 위협이 실체화됨",
+          "keywords": [
+            "북한 해커",
+            "AI 사이버 위협",
+            "가상화폐 탈취"
+          ]
+        },
+        {
+          "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 4,
+          "reason": "일본 정부가 독자적인 피지컬 AI 모델 개발에 대규모 예산을 편성하며 경쟁력을 강화함",
+          "keywords": [
+            "일본",
+            "피지컬 AI",
+            "기술 투자"
+          ]
+        },
+        {
+          "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+          "link": "https://www.etnews.com/20261226000046",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "미국 반도체 수출통제법이 중국과의 AI 기술 격차를 의도적으로 확대하는 결과로 이어짐",
+          "keywords": [
+            "반도체 수출통제",
+            "미중 기술 격차",
+            "AI 제재"
+          ]
+        },
+        {
+          "title": "코히어, 독일 ＇알레프 알파＇ 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 3,
+          "reason": "코히어와 알레프 알파의 합병으로 유럽 내 소버린 AI 주권 확보 움직임이 가속화됨",
+          "keywords": [
+            "코히어",
+            "알레프 알파",
+            "소버린 AI"
+          ]
+        },
+        {
+          "title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43427",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 3,
+          "reason": "텐센트가 고성능 오픈 웨이트 모델을 공개하며 사무 및 컴퓨터 제어 AI 경쟁에 참전",
+          "keywords": [
+            "텐센트",
+            "오픈 웨이트",
+            "하이4.1"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”",
+          "link": "https://www.etnews.com/20261226000017",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 5,
+          "reason": "대통령이 국가적 차원의 AI 역량 강화와 활용 의무를 공식적으로 강조함",
+          "keywords": [
+            "AI 정책",
+            "국가 AI 역량",
+            "디지털 전환"
+          ]
+        },
+        {
+          "title": "농생명자원에 AI를 더하다…전북도, K-푸드 미래산업 거점 도약!",
+          "link": "https://www.etnews.com/20261224000129",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 3,
+          "reason": "전북도가 농생명 산업에 AI를 접목하여 K-푸드 미래 전략을 구체화함",
+          "keywords": [
+            "전북도",
+            "AI 농생명",
+            "K-푸드"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "젠슨 황 〃네모트론으로 특화 AI 공략...범용 모델과 차별화〃",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "엔비디아가 범용 모델을 넘어 특화 AI 시장을 공략하기 위한 네모트론 전략을 발표",
+          "keywords": [
+            "엔비디아",
+            "네모트론",
+            "특화 AI"
+          ]
+        },
+        {
+          "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 3,
+          "reason": "마이크로소프트가 코딩 에이전트 다수 협업을 통해 개발 효율성을 획기적으로 개선",
+          "keywords": [
+            "마이크로소프트",
+            "코딩 에이전트",
+            "생산성"
+          ]
+        }
+      ]
+    }
   }
 }
