@@ -1,119 +1,132 @@
 [
   {
-    "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218889",
-    "site": "AITIMES",
-    "category": "해외",
+    "title": "AI로 얼굴까지 훔치는 北 해커들",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261228/2/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=Rfe45E6fV7BBV9GFAFXfJrcHo1gxnAden8-BzkoOEZI44YyqG6_7!296806669",
+    "site": "kookbang",
+    "category": "국방",
     "score": 5,
-    "reason": "북한 해커들이 미국산 AI를 활용해 가상화폐를 탈취하는 등 사이버 안보 위협이 실체화됨",
+    "reason": "북한 해커들의 AI를 활용한 신원 도용 및 사이버 범죄 위협 증가 경고",
     "keywords": [
       "북한 해커",
       "AI 사이버 위협",
-      "가상화폐 탈취"
+      "신원 도용"
     ]
   },
   {
-    "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218883",
-    "site": "AITIMES",
+    "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43436",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "SK하이닉스의 차세대 AI 메모리 HBM4E 조기 양산으로 글로벌 시장 선점 추진",
+    "keywords": [
+      "SK하이닉스",
+      "HBM4E",
+      "AI 반도체"
+    ]
+  },
+  {
+    "title": "중국, 2027년 피지컬 AI 산업화 가속…휴머노이드부터 에이전트 인터넷까지 국가 역량 집중",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43435",
+    "site": "AINEWS",
     "category": "해외",
     "score": 4,
-    "reason": "일본 정부가 독자적인 피지컬 AI 모델 개발에 대규모 예산을 편성하며 경쟁력을 강화함",
+    "reason": "중국이 2027년까지 휴머노이드 등 피지컬 AI 산업화에 국가 역량 집중",
     "keywords": [
-      "일본",
+      "중국",
       "피지컬 AI",
-      "기술 투자"
+      "휴머노이드"
     ]
   },
   {
-    "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
-    "link": "https://www.etnews.com/20261226000046",
-    "site": "ETNEWS",
+    "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 3,
+    "reason": "클로드를 포함한 7종의 AI가 자기 개선을 통해 성능 향상 성공",
+    "keywords": [
+      "클로드",
+      "자기개선",
+      "AI 성능"
+    ]
+  },
+  {
+    "title": "EU 독자 AI ＇유로파＇ 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+    "site": "AITIMES",
     "category": "해외",
     "score": 4,
-    "reason": "미국 반도체 수출통제법이 중국과의 AI 기술 격차를 의도적으로 확대하는 결과로 이어짐",
+    "reason": "EU가 미중 AI 패권 경쟁에 대응하여 독자 모델 유로파 공개 예정",
     "keywords": [
-      "반도체 수출통제",
-      "미중 기술 격차",
-      "AI 제재"
+      "EU",
+      "유로파",
+      "독자 AI 모델"
     ]
   },
   {
-    "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”",
-    "link": "https://www.etnews.com/20261226000017",
+    "title": "전 세계 AI 해킹 에이전트 ＇8000개＇ 육박…한국 내 IP는 7번째로 많아",
+    "link": "https://www.etnews.com/20261227000054",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 3,
+    "reason": "전 세계 AI 해킹 에이전트 급증 및 한국의 해킹 타깃 노출 빈도 증가",
+    "keywords": [
+      "AI 에이전트",
+      "해킹",
+      "사이버 보안"
+    ]
+  },
+  {
+    "title": "대구시, ＇Physical AI 로봇산업 협의체＇ 출범…국가 R&D 공동기획 시동",
+    "link": "https://www.etnews.com/20261227000131",
     "site": "ETNEWS",
     "category": "기관",
-    "score": 5,
-    "reason": "대통령이 국가적 차원의 AI 역량 강화와 활용 의무를 공식적으로 강조함",
+    "score": 4,
+    "reason": "대구시 피지컬 AI 로봇산업 협의체 출범으로 국가 R&D 공동기획 본격화",
     "keywords": [
-      "AI 정책",
-      "국가 AI 역량",
-      "디지털 전환"
+      "대구시",
+      "피지컬 AI",
+      "로봇산업"
     ]
   },
   {
-    "title": "코히어, 독일 ＇알레프 알파＇ 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 3,
-    "reason": "코히어와 알레프 알파의 합병으로 유럽 내 소버린 AI 주권 확보 움직임이 가속화됨",
-    "keywords": [
-      "코히어",
-      "알레프 알파",
-      "소버린 AI"
-    ]
-  },
-  {
-    "title": "젠슨 황 〃네모트론으로 특화 AI 공략...범용 모델과 차별화〃",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-    "site": "AITIMES",
-    "category": "민간",
-    "score": 3,
-    "reason": "엔비디아가 범용 모델을 넘어 특화 AI 시장을 공략하기 위한 네모트론 전략을 발표",
-    "keywords": [
-      "엔비디아",
-      "네모트론",
-      "특화 AI"
-    ]
-  },
-  {
-    "title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43427",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 3,
-    "reason": "텐센트가 고성능 오픈 웨이트 모델을 공개하며 사무 및 컴퓨터 제어 AI 경쟁에 참전",
-    "keywords": [
-      "텐센트",
-      "오픈 웨이트",
-      "하이4.1"
-    ]
-  },
-  {
-    "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218878",
-    "site": "AITIMES",
-    "category": "민간",
-    "score": 3,
-    "reason": "마이크로소프트가 코딩 에이전트 다수 협업을 통해 개발 효율성을 획기적으로 개선",
-    "keywords": [
-      "마이크로소프트",
-      "코딩 에이전트",
-      "생산성"
-    ]
-  },
-  {
-    "title": "농생명자원에 AI를 더하다…전북도, K-푸드 미래산업 거점 도약!",
-    "link": "https://www.etnews.com/20261224000129",
+    "title": "[경남 온디바이스 AI 실증·확산 사업] 국산 AI 반도체 탑재한 드론·CCTV로 경남의 안전 빈틈없이 지킨다",
+    "link": "https://www.etnews.com/20261224000086",
     "site": "ETNEWS",
     "category": "기관",
     "score": 3,
-    "reason": "전북도가 농생명 산업에 AI를 접목하여 K-푸드 미래 전략을 구체화함",
+    "reason": "국산 AI 반도체를 탑재한 드론 및 CCTV 활용 경남 지역 안전망 강화",
     "keywords": [
-      "전북도",
-      "AI 농생명",
-      "K-푸드"
+      "온디바이스 AI",
+      "경남",
+      "AI 드론"
+    ]
+  },
+  {
+    "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지",
+    "link": "https://www.etnews.com/20261227000064",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 3,
+    "reason": "행안부, CCTV 기반 침수 및 유인 탐지 재난안전 AI 서비스 공개",
+    "keywords": [
+      "행안부",
+      "재난안전 AI",
+      "CCTV"
+    ]
+  },
+  {
+    "title": "국세청, 내부망에 AI 서비스 4종 구축…업무 효율 높인다",
+    "link": "https://www.etnews.com/20261227000013",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 3,
+    "reason": "국세청 업무 효율화를 위한 내부망 특화 AI 서비스 4종 도입",
+    "keywords": [
+      "국세청",
+      "AI 행정",
+      "업무 자동화"
     ]
   }
 ]

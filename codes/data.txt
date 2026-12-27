@@ -1,35 +1,39 @@
-📢26.12.27 AI 일일 동향📢
+📢26.12.28 AI 일일 동향📢
 
 📰 오늘의 기사
-[민간]
-◾ 젠슨 황 〃네모트론으로 특화 AI 공략...범용 모델과 차별화〃
-https://www.aitimes.com/news/articleView.html?idxno=218890
+[국방]
+◾ AI로 얼굴까지 훔치는 北 해커들
+https://kookbang.dema.mil.kr/newsWeb/20261228/2/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=Rfe45E6fV7BBV9GFAFXfJrcHo1gxnAden8-BzkoOEZI44YyqG6_7!296806669
 
-◾ MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월
-https://www.aitimes.com/news/articleView.html?idxno=218878
+[민간]
+◾ SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현
+https://www.aitimes.kr/news/articleView.html?idxno=43436
+
+◾ 전 세계 AI 해킹 에이전트 ＇8000개＇ 육박…한국 내 IP는 7번째로 많아
+https://www.etnews.com/20261227000054
 
 [기관]
-◾ 李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”
-https://www.etnews.com/20261226000017
+◾ 대구시, ＇Physical AI 로봇산업 협의체＇ 출범…국가 R&D 공동기획 시동
+https://www.etnews.com/20261227000131
 
-◾ 농생명자원에 AI를 더하다…전북도, K-푸드 미래산업 거점 도약!
-https://www.etnews.com/20261224000129
+◾ [경남 온디바이스 AI 실증·확산 사업] 국산 AI 반도체 탑재한 드론·CCTV로 경남의 안전 빈틈없이 지킨다
+https://www.etnews.com/20261224000086
+
+◾ 행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지
+https://www.etnews.com/20261227000064
+
+◾ 국세청, 내부망에 AI 서비스 4종 구축…업무 효율 높인다
+https://www.etnews.com/20261227000013
 
 [해외]
-◾ 4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용
-https://www.aitimes.com/news/articleView.html?idxno=218889
+◾ 중국, 2027년 피지컬 AI 산업화 가속…휴머노이드부터 에이전트 인터넷까지 국가 역량 집중
+https://www.aitimes.kr/news/articleView.html?idxno=43435
 
-◾ 일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배
-https://www.aitimes.com/news/articleView.html?idxno=218883
+◾ 클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공
+https://www.aitimes.com/news/articleView.html?idxno=218905
 
-◾ “美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”
-https://www.etnews.com/20261226000046
-
-◾ 코히어, 독일 ＇알레프 알파＇ 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생
-https://www.aitimes.kr/news/articleView.html?idxno=43429
-
-◾ 텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지
-https://www.aitimes.kr/news/articleView.html?idxno=43427
+◾ EU 독자 AI ＇유로파＇ 수개월 내 공개...미중 최첨단 모델 경쟁 도전
+https://www.aitimes.com/news/articleView.html?idxno=218903
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen
