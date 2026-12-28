@@ -1,132 +1,279 @@
 [
   {
-    "title": "AI로 얼굴까지 훔치는 北 해커들",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261228/2/ATCE_CTGR_0030020000/view.do;JSESSIONID_kookbnagWEB=Rfe45E6fV7BBV9GFAFXfJrcHo1gxnAden8-BzkoOEZI44YyqG6_7!296806669",
-    "site": "kookbang",
+    "title": "피지컬 AI로 국방 무인체계 미래 열다",
+    "link": "https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjY2NiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
+    "site": "MND",
     "category": "국방",
     "score": 5,
-    "reason": "북한 해커들의 AI를 활용한 신원 도용 및 사이버 범죄 위협 증가 경고",
+    "reason": "국방 무인체계의 미래 핵심인 피지컬 AI 도입을 공식화함",
     "keywords": [
-      "북한 해커",
-      "AI 사이버 위협",
-      "신원 도용"
+      "피지컬 AI",
+      "국방 무인체계"
     ]
   },
   {
-    "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43436",
+    "title": "[관계부처 합동] 민간 첨단기술을 미래국방의 핵심전력으로!  과기정통부, 국방부, 방사청이 힘을 모은다.",
+    "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59727&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
+    "site": "DAPA",
+    "category": "기관",
+    "score": 5,
+    "reason": "범부처 협력을 통해 민간 첨단 기술을 국방 핵심 전력으로 전환하는 정책",
+    "keywords": [
+      "국방부",
+      "방사청",
+      "민간 기술"
+    ]
+  },
+  {
+    "title": "“해킹된 로봇의 반란, 출시 전에 막는다”…포항에 ＇AI 로봇 보안 거점＇ 문 연다",
+    "link": "https://www.etnews.com/20261228000026",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "AI 로봇 보안 거점 구축을 통해 로봇 기반 전력의 보안 취약성 대응",
+    "keywords": [
+      "AI 로봇",
+      "보안 거점"
+    ]
+  },
+  {
+    "title": "새만금, 피지컬 AI·자율주행·로봇이 작동하는 도시로…AI 특화 시범도시 조성 본격화",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43457",
     "site": "AINEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "새만금을 피지컬 AI 특화 시범도시로 조성하여 차세대 기술 실증 추진",
+    "keywords": [
+      "피지컬 AI",
+      "AI 특화 도시"
+    ]
+  },
+  {
+    "title": "AI 추론 비용 30달러로 금융기관 호스트 25곳 표적…마이크로소프트, 에이전틱 AI 공격 실태 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43455",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 5,
+    "reason": "AI 에이전트를 활용한 저비용 금융기관 사이버 공격 실태 경고",
+    "keywords": [
+      "에이전틱 AI",
+      "사이버 공격"
+    ]
+  },
+  {
+    "title": "〃인간의 손기술, 6분 만에 로봇의 능력으로〃…UC버클리·칭화대·스탠퍼드대, ‘린리타깃’ 오픈 모델로 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43447",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 4,
+    "reason": "글로벌 대학들이 로봇 학습을 가속화할 수 있는 오픈 모델 기술을 공개",
+    "keywords": [
+      "린리타깃",
+      "로봇 학습"
+    ]
+  },
+  {
+    "title": "로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218934",
+    "site": "AITIMES",
+    "category": "해외",
+    "score": 4,
+    "reason": "중국의 휴머노이드 로봇 생산 라인에 AI 로봇이 직접 투입되는 사례",
+    "keywords": [
+      "휴머노이드",
+      "AI 로봇"
+    ]
+  },
+  {
+    "title": "[기획] AI로 커진 보안 사각…베스핀글로벌, 4단계 통합 방어체계로 승부",
+    "link": "https://www.etnews.com/20261228000159",
+    "site": "ETNEWS",
     "category": "민간",
     "score": 4,
-    "reason": "SK하이닉스의 차세대 AI 메모리 HBM4E 조기 양산으로 글로벌 시장 선점 추진",
+    "reason": "AI 시대가 도래함에 따라 변화해야 할 기업 보안 방어 체계 제시",
     "keywords": [
-      "SK하이닉스",
-      "HBM4E",
-      "AI 반도체"
+      "AI 보안",
+      "통합 방어체계"
     ]
   },
   {
-    "title": "중국, 2027년 피지컬 AI 산업화 가속…휴머노이드부터 에이전트 인터넷까지 국가 역량 집중",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43435",
-    "site": "AINEWS",
-    "category": "해외",
-    "score": 4,
-    "reason": "중국이 2027년까지 휴머노이드 등 피지컬 AI 산업화에 국가 역량 집중",
-    "keywords": [
-      "중국",
-      "피지컬 AI",
-      "휴머노이드"
-    ]
-  },
-  {
-    "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218905",
-    "site": "AITIMES",
-    "category": "해외",
+    "title": "[기고] 쓰나미처럼 밀려오는 AI 해킹, NSC 차원 대응 검토해야",
+    "link": "https://www.etnews.com/20261228000223",
+    "site": "ETNEWS",
+    "category": "기타",
     "score": 3,
-    "reason": "클로드를 포함한 7종의 AI가 자기 개선을 통해 성능 향상 성공",
+    "reason": "AI 해킹 위협에 대응하기 위한 NSC급 차원의 국가 전략 필요성 제기",
     "keywords": [
-      "클로드",
-      "자기개선",
-      "AI 성능"
+      "AI 해킹",
+      "NSC"
     ]
   },
   {
-    "title": "EU 독자 AI ＇유로파＇ 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218903",
-    "site": "AITIMES",
-    "category": "해외",
-    "score": 4,
-    "reason": "EU가 미중 AI 패권 경쟁에 대응하여 독자 모델 유로파 공개 예정",
-    "keywords": [
-      "EU",
-      "유로파",
-      "독자 AI 모델"
-    ]
-  },
-  {
-    "title": "전 세계 AI 해킹 에이전트 ＇8000개＇ 육박…한국 내 IP는 7번째로 많아",
-    "link": "https://www.etnews.com/20261227000054",
+    "title": "AI에 해킹 의사결정까지 맡긴 공격자…“30달러로 금융기관 25곳 노렸다”",
+    "link": "https://www.etnews.com/20261228000377",
     "site": "ETNEWS",
     "category": "민간",
     "score": 3,
-    "reason": "전 세계 AI 해킹 에이전트 급증 및 한국의 해킹 타깃 노출 빈도 증가",
+    "reason": "AI를 활용한 공격 기법이 고도화됨에 따라 보안 위협 증가 분석",
     "keywords": [
+      "AI 공격",
+      "금융 보안"
+    ]
+  },
+  {
+    "title": "육군·아주대, 국방 피지컬 AI 연구성과 공개…“말로 지시하면 로봇이 움직인다”",
+    "link": "https://www.etnews.com/20261228000352",
+    "site": "ETNEWS",
+    "category": "육군",
+    "score": 5,
+    "reason": "육군과 아주대가 국방 피지컬 AI 연구 성과를 공개하며 로봇 제어 기술을 실증함",
+    "keywords": [
+      "육군",
+      "피지컬 AI",
+      "로봇"
+    ]
+  },
+  {
+    "title": "전투원부터 지휘관까지 통합훈련 지원 ‘육군합성전장훈련체계’ 완성",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261229/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=Xa2-CrgE4f7Tqz9D5e9Ol4myOo0il4y9WJuju9AfCVrQkUeOenUy!965578293",
+    "site": "kookbang",
+    "category": "육군",
+    "score": 4,
+    "reason": "AI 기반 전투원 및 지휘관 통합 훈련을 지원하는 육군합성전장훈련체계 완성",
+    "keywords": [
+      "육군",
+      "합성전장훈련체계",
+      "AI 훈련"
+    ]
+  },
+  {
+    "title": "아이티센엔텍, 공군전술C4I체계 성능개량 사업 착수…“차세대 KCCS 사업 선점”",
+    "link": "https://www.etnews.com/20261228000125",
+    "site": "ETNEWS",
+    "category": "국방",
+    "score": 4,
+    "reason": "아이티센엔텍이 공군전술C4I체계 성능개량을 통해 차세대 KCCS 사업을 선점함",
+    "keywords": [
+      "공군",
+      "C4I",
+      "KCCS"
+    ]
+  },
+  {
+    "title": "한화시스템, 지상·공중·우주 잇는 ＇미래형 전술통신망＇ 개발 착수",
+    "link": "https://www.etnews.com/20261228000192",
+    "site": "ETNEWS",
+    "category": "국방",
+    "score": 4,
+    "reason": "한화시스템이 지상·공중·우주를 통합하는 미래형 전술통신망 개발에 착수",
+    "keywords": [
+      "한화시스템",
+      "전술통신망",
+      "방산AI"
+    ]
+  },
+  {
+    "title": "장병이 직접 코딩하는 과학기술 강군",
+    "link": "https://kookbang.dema.mil.kr/newsWeb/20261229/2/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=Xa2-CrgE4f7Tqz9D5e9Ol4myOo0il4y9WJuju9AfCVrQkUeOenUy!965578293",
+    "site": "kookbang",
+    "category": "국방",
+    "score": 3,
+    "reason": "장병들의 소프트웨어 역량 강화를 통해 과학기술 강군으로의 전환을 도모함",
+    "keywords": [
+      "장병",
+      "코딩",
+      "과학기술강군"
+    ]
+  },
+  {
+    "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…사업자 책임 명확화",
+    "link": "https://www.etnews.com/20261228000266",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "개인정보위가 AI 에이전트의 개인정보 처리 기준을 마련하여 사업자 책임 명확화",
+    "keywords": [
+      "개인정보위",
       "AI 에이전트",
-      "해킹",
-      "사이버 보안"
+      "개인정보"
     ]
   },
   {
-    "title": "대구시, ＇Physical AI 로봇산업 협의체＇ 출범…국가 R&D 공동기획 시동",
-    "link": "https://www.etnews.com/20261227000131",
+    "title": "TTA, 12대 디지털 핵심기술 육성 ＇ICT 표준화전략맵＇ 제시",
+    "link": "https://www.etnews.com/20261228000087",
     "site": "ETNEWS",
     "category": "기관",
+    "score": 3,
+    "reason": "TTA가 AI 등 12대 디지털 핵심기술 육성을 위한 표준화 전략맵을 제시함",
+    "keywords": [
+      "TTA",
+      "ICT 표준화",
+      "디지털 핵심기술"
+    ]
+  },
+  {
+    "title": "KETI, ＇산업AI 데이터 전처리 플랫폼＇ 무료 공개…제조 AI 전환 가속",
+    "link": "https://www.etnews.com/20261228000100",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 3,
+    "reason": "KETI가 산업용 AI 데이터 전처리 플랫폼을 무료로 공개해 제조 AI 전환 지원",
+    "keywords": [
+      "KETI",
+      "산업AI",
+      "데이터 전처리"
+    ]
+  },
+  {
+    "title": "두산로보틱스, CES 2027서 AI 로봇 솔루션 ＇에이전틱 샌딩＇ 첫 공개",
+    "link": "https://www.etnews.com/20261228000189",
+    "site": "ETNEWS",
+    "category": "민간",
     "score": 4,
-    "reason": "대구시 피지컬 AI 로봇산업 협의체 출범으로 국가 R&D 공동기획 본격화",
+    "reason": "두산로보틱스가 CES 2027에서 AI 기반의 새로운 로봇 솔루션을 공개할 예정",
     "keywords": [
-      "대구시",
-      "피지컬 AI",
-      "로봇산업"
+      "두산로보틱스",
+      "AI 로봇",
+      "CES 2027"
     ]
   },
   {
-    "title": "[경남 온디바이스 AI 실증·확산 사업] 국산 AI 반도체 탑재한 드론·CCTV로 경남의 안전 빈틈없이 지킨다",
-    "link": "https://www.etnews.com/20261224000086",
+    "title": "이원진 삼성전자 사장 “에이전틱 AI로 TV 초개인화 시대 연다”",
+    "link": "https://www.etnews.com/20261228000078",
     "site": "ETNEWS",
-    "category": "기관",
+    "category": "민간",
     "score": 3,
-    "reason": "국산 AI 반도체를 탑재한 드론 및 CCTV 활용 경남 지역 안전망 강화",
+    "reason": "삼성전자가 에이전틱 AI를 TV에 탑재하여 초개인화된 사용자 경험 제공 강조",
     "keywords": [
-      "온디바이스 AI",
-      "경남",
-      "AI 드론"
+      "삼성전자",
+      "에이전틱 AI",
+      "초개인화"
     ]
   },
   {
-    "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지",
-    "link": "https://www.etnews.com/20261227000064",
+    "title": "크리스마스 밤 노렸다…“한곳만 수억원 털려” 中 결제업체 50여곳 AI 해킹에 당해",
+    "link": "https://www.etnews.com/20261228000247",
     "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "행안부, CCTV 기반 침수 및 유인 탐지 재난안전 AI 서비스 공개",
+    "category": "해외",
+    "score": 4,
+    "reason": "중국 결제업체들이 AI 기반 해킹 공격으로 거액의 피해를 입는 사건 발생",
     "keywords": [
-      "행안부",
-      "재난안전 AI",
-      "CCTV"
+      "AI 해킹",
+      "중국",
+      "결제 보안"
     ]
   },
   {
-    "title": "국세청, 내부망에 AI 서비스 4종 구축…업무 효율 높인다",
-    "link": "https://www.etnews.com/20261227000013",
+    "title": "텐센트, 자국산 AI 반도체 조달 확대…엔플레임과 2028년까지 공급 추진",
+    "link": "https://www.etnews.com/20261228000136",
     "site": "ETNEWS",
-    "category": "기관",
+    "category": "해외",
     "score": 3,
-    "reason": "국세청 업무 효율화를 위한 내부망 특화 AI 서비스 4종 도입",
+    "reason": "텐센트가 자국산 AI 반도체 조달을 확대하며 기술 자립화 가속",
     "keywords": [
-      "국세청",
-      "AI 행정",
-      "업무 자동화"
+      "텐센트",
+      "AI 반도체",
+      "기술 자립"
     ]
   }
 ]
