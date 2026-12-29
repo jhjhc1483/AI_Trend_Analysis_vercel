@@ -1,84 +1,68 @@
-📢26.12.29 AI 일일 동향📢
+📢26.12.30 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 피지컬 AI로 국방 무인체계 미래 열다
-https://www.mnd.go.kr/mnd/159/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDElMkZEUElNXzEyNjY2NiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+◾ [ET단상] 국방 AI 운용 승인에도 ＇성능 유통기한＇이 필요하다
+https://www.etnews.com/20261229000092
 
-◾ 아이티센엔텍, 공군전술C4I체계 성능개량 사업 착수…“차세대 KCCS 사업 선점”
-https://www.etnews.com/20261228000125
-
-◾ 한화시스템, 지상·공중·우주 잇는 ＇미래형 전술통신망＇ 개발 착수
-https://www.etnews.com/20261228000192
-
-◾ 장병이 직접 코딩하는 과학기술 강군
-https://kookbang.dema.mil.kr/newsWeb/20261229/2/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=Xa2-CrgE4f7Tqz9D5e9Ol4myOo0il4y9WJuju9AfCVrQkUeOenUy!965578293
+◾ 靑 독자 개발 ‘보안 특화 AI’ 1월 투입
+https://kookbang.dema.mil.kr/newsWeb/20261230/3/ATCE_CTGR_0030010000/view.do;JSESSIONID_kookbnagWEB=imXDMUrcAOaj3W_qQP4TSGbfBxyXssWF8Vzf5qmuwrsMz_88PGT3!965578293
 
 [육군]
-◾ 육군·아주대, 국방 피지컬 AI 연구성과 공개…“말로 지시하면 로봇이 움직인다”
-https://www.etnews.com/20261228000352
-
-◾ 전투원부터 지휘관까지 통합훈련 지원 ‘육군합성전장훈련체계’ 완성
-https://kookbang.dema.mil.kr/newsWeb/20261229/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=Xa2-CrgE4f7Tqz9D5e9Ol4myOo0il4y9WJuju9AfCVrQkUeOenUy!965578293
+◾ 기계화부대 앞서 위험지역 정보 수집 ‘무인수색차량’ 개발 완료
+https://kookbang.dema.mil.kr/newsWeb/20261230/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=imXDMUrcAOaj3W_qQP4TSGbfBxyXssWF8Vzf5qmuwrsMz_88PGT3!965578293
 
 [민간]
-◾ [기획] AI로 커진 보안 사각…베스핀글로벌, 4단계 통합 방어체계로 승부
-https://www.etnews.com/20261228000159
+◾ 삼성청년SW·AI아카데미, 누적 취업자 1만600명…피지컬 AI 시대 실전형 인재 양성 가속
+https://www.aitimes.kr/news/articleView.html?idxno=43459
 
-◾ AI에 해킹 의사결정까지 맡긴 공격자…“30달러로 금융기관 25곳 노렸다”
-https://www.etnews.com/20261228000377
+◾ 카카오, 통합 AI 서비스 ＇하츠＇ 출격…에이전트 경쟁 본격 참전
+https://www.etnews.com/20261229000451
 
-◾ 두산로보틱스, CES 2027서 AI 로봇 솔루션 ＇에이전틱 샌딩＇ 첫 공개
-https://www.etnews.com/20261228000189
+◾ 휴머노이드 안전기준 첫 마련…펜스 없이 사람과 일한다
+https://www.etnews.com/20261229000269
 
-◾ 이원진 삼성전자 사장 “에이전틱 AI로 TV 초개인화 시대 연다”
-https://www.etnews.com/20261228000078
+◾ 위세아이텍, 피지컬 AI 시장 진출…아이엘과 로봇 데이터 플랫폼 공동개발
+https://www.etnews.com/20261229000248
+
+◾ 이노티움, 데이터 가치 기반 AI DLP ＇innoAI ZIKION＇ 출시
+https://www.etnews.com/20261229000060
 
 [기관]
-◾ [관계부처 합동] 민간 첨단기술을 미래국방의 핵심전력으로!  과기정통부, 국방부, 방사청이 힘을 모은다.
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59727&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+◾ 靑, 사이버 공격에 AI로 맞불…내년 1월 독자 개발 보안 AI 조기 투입
+https://www.etnews.com/20261229000402
 
-◾ “해킹된 로봇의 반란, 출시 전에 막는다”…포항에 ＇AI 로봇 보안 거점＇ 문 연다
-https://www.etnews.com/20261228000026
+◾ 가상 도로서 3만 번 운전하며 스스로 진화한 자율주행 AI…KAIST, 엔비디아 국제대회 혁신상
+https://www.aitimes.kr/news/articleView.html?idxno=43460
 
-◾ 새만금, 피지컬 AI·자율주행·로봇이 작동하는 도시로…AI 특화 시범도시 조성 본격화
-https://www.aitimes.kr/news/articleView.html?idxno=43457
+◾ 與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해야”
+https://www.etnews.com/20261229000351
 
-◾ 개인정보위, AI 에이전트 개인정보 처리기준 마련…사업자 책임 명확화
-https://www.etnews.com/20261228000266
-
-◾ TTA, 12대 디지털 핵심기술 육성 ＇ICT 표준화전략맵＇ 제시
-https://www.etnews.com/20261228000087
-
-◾ KETI, ＇산업AI 데이터 전처리 플랫폼＇ 무료 공개…제조 AI 전환 가속
-https://www.etnews.com/20261228000100
+◾ 학습용부터 RAG·에이전틱 데이터까지…과기정통부, 구축·활용 가이드 발간
+https://www.etnews.com/20261229000295
 
 [해외]
-◾ AI 추론 비용 30달러로 금융기관 호스트 25곳 표적…마이크로소프트, 에이전틱 AI 공격 실태 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43455
+◾ 엔비디아, 반도체 공급 넘어 AI 인프라 직접 투자…인도 기가와트급 AI 팩토리 구축 나선다
+https://www.aitimes.kr/news/articleView.html?idxno=43461
 
-◾ 〃인간의 손기술, 6분 만에 로봇의 능력으로〃…UC버클리·칭화대·스탠퍼드대, ‘린리타깃’ 오픈 모델로 공개
-https://www.aitimes.kr/news/articleView.html?idxno=43447
+◾ 中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리·법적 책임까지
+https://www.aitimes.kr/news/articleView.html?idxno=43465
 
-◾ 로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입
-https://www.aitimes.com/news/articleView.html?idxno=218934
+◾ AI 해킹에 글로벌 은행들 비상...보안 예산 ＇무제한＇ 지원까지
+https://www.aitimes.com/news/articleView.html?idxno=218978
 
-◾ 크리스마스 밤 노렸다…“한곳만 수억원 털려” 中 결제업체 50여곳 AI 해킹에 당해
-https://www.etnews.com/20261228000247
+◾ 국정원 “새해 자율해킹 AI 확산…생활가전까지 공격 대상”
+https://www.etnews.com/20261229000262
 
-◾ 텐센트, 자국산 AI 반도체 조달 확대…엔플레임과 2028년까지 공급 추진
-https://www.etnews.com/20261228000136
-
-[기타]
-◾ [기고] 쓰나미처럼 밀려오는 AI 해킹, NSC 차원 대응 검토해야
-https://www.etnews.com/20261228000223
+◾ 美, 중국 CXMT ＇군사기업＇ 명단서 삭제…메모리 3강 위협 우려 고조
+https://www.etnews.com/20261229000311
 
 📚 간행물
-◾ 한국 R&D 혁신방안 10년, 향후 혁신방안의 설계방향
-https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=77&cateCont=A0513&cbIdx=0&searchKey=
+◾ 「AI 데이터 구축·활용 가이드」 배포
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=26537&bcIdx=30336&parentSeq=30336
 
-◾ 에이전트 경제의 조건, 결제·인증 체계 [ICT SPOT ISSUE(2026-14호)]
-https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261228-000001&cpage=1&rows=10&searchTarget=all
+◾ 피지컬 AI를 위한 네트워크 인프라 전략보고서
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99959&bcIdx=30335&parentSeq=30335
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

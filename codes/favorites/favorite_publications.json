@@ -1,27 +1,26 @@
 [
   {
-    "title": "한국 R&D 혁신방안 10년, 향후 혁신방안의 설계방향",
-    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=77&cateCont=A0513&cbIdx=0&searchKey=",
-    "site": "STEPI",
+    "title": "「AI 데이터 구축·활용 가이드」 배포",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=26537&bcIdx=30336&parentSeq=30336",
+    "site": "NIA",
     "category": "간행물",
     "score": 4,
-    "reason": "국가 R&D 체계의 근본적인 혁신 방향과 전략을 제시하는 주요 정책 보고서입니다.",
+    "reason": "AI 학습 데이터 구축 및 활용 표준을 제시하여 기술 개발의 기초를 마련함",
     "keywords": [
-      "R&D 혁신",
-      "국가 과학기술 전략"
+      "AI 데이터",
+      "데이터 구축"
     ]
   },
   {
-    "title": "에이전트 경제의 조건, 결제·인증 체계 [ICT SPOT ISSUE(2026-14호)]",
-    "link": "https://www.iitp.kr/web/lay1/program/S1T62C68/itfind/view.do?seq=02-001-261228-000001&cpage=1&rows=10&searchTarget=all",
-    "site": "IITP",
+    "title": "피지컬 AI를 위한 네트워크 인프라 전략보고서",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99959&bcIdx=30335&parentSeq=30335",
+    "site": "NIA",
     "category": "간행물",
     "score": 5,
-    "reason": "AI 에이전트 확산에 따른 필수적인 결제 및 인증 체계 구축 방안을 다룹니다.",
+    "reason": "국방 무기체계와 직결되는 피지컬 AI 구현을 위한 핵심 인프라 전략을 제시함",
     "keywords": [
-      "AI 에이전트",
-      "디지털 인증",
-      "경제 생태계"
+      "피지컬 AI",
+      "네트워크 인프라"
     ]
   }
 ]
