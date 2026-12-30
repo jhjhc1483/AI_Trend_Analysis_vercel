@@ -1,105 +1,106 @@
-from selenium import webdriver
-from selenium.webdriver.chrome.service import Service
-from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.common.by import By
-from webdriver_manager.chrome import ChromeDriverManager
-import time
+"""
+과학기술정보통신부 보도자료 목록 크롤러.
+
+목록의 제목·링크·날짜가 모두 HTML 안에 들어 있어 브라우저(Selenium) 없이 직접 요청합니다.
+ - 사이트가 접속을 가끔 무시합니다(응답 없음). 예전에는 30초 한 번 기다리다 실패해 그날 수집이 0건이 됐으므로,
+   짧게 기다리고 여러 번 다시 시도합니다. 한 번 연결되면 그 연결(Session)로 나머지 페이지를 이어서 받습니다.
+ - 페이지마다 따로 처리해, 한 페이지를 못 받아도 받은 페이지는 저장합니다.
+ - 끝내 못 받은 페이지가 있으면 저장한 뒤 실패로 끝내, 2회차·예비 예약이 다시 수집하도록 합니다.
+"""
 import re
+import sys
+import time
+
 import pandas as pd
-from datetime import datetime
+import requests
+from bs4 import BeautifulSoup
 
-from crawler_common import save_results
+from crawler_common import BROWSER_HEADERS, save_results
 
-# 1. 옵션 설정
-chrome_options = Options()
-chrome_options.add_argument("--headless=new") # 최신 헤드리스 모드 사용 권장
-chrome_options.add_argument("--no-sandbox")
-chrome_options.add_argument("--disable-dev-shm-usage")
-chrome_options.add_argument("--disable-gpu")
-chrome_options.add_argument("--window-size=1920,1080") 
-chrome_options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
-chrome_options.add_argument("--disable-blink-features=AutomationControlled") # 자동화 제어 흔적 제거
-chrome_options.add_experimental_option("excludeSwitches", ["enable-automation"])
-chrome_options.add_experimental_option("useAutomationExtension", False)
-chrome_options.add_argument('--ignore-certificate-errors')
-chrome_options.add_argument('--allow-running-insecure-content')
-chrome_options.add_argument('--lang=ko_KR') # 한국어 설정
+LIST_URL = "https://www.msit.go.kr/bbs/list.do?sCode=user&mId=307&mPid=208&pageIndex={page}&bbsSeqNo=94"
+VIEW_URL = ("https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94"
+            "&nttSeqNo={code}&searchOpt=ALL&searchTxt=")
+CATEGORY = "과기정통부 보도자료"
+PAGES = (1, 2, 3)
 
-service = Service(executable_path=ChromeDriverManager().install())
-driver = webdriver.Chrome(service=service, options=chrome_options)
-driver.set_page_load_timeout(30)
+TIMEOUT = (8, 12)    # (연결, 응답) 초. 정상일 때는 1~2초면 받음
+RETRY_WAIT = 3       # 실패한 뒤 다음 시도까지 쉬는 시간(초)
+TIME_BUDGET = 180    # 전체 시도 시간(초). run_crawlers 의 5분 제한보다 넉넉히 짧게
 
-driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+# 등록일 칸은 비어 있고, 페이지 아래쪽 스크립트가 $('#td_'+'REG_DT'+'_0').html('2026. 12. 28') 처럼 채운다.
+# 그 앞에 주석 처리된 같은 모양의 줄이 있고 날짜가 다를 때도 있어, 마지막 값(화면에 보이는 게시일)을 쓴다
+DATE_RE = re.compile(r"'REG_DT'\s*\+\s*'_(\d+)'\s*\)\.html\('(20\d{2})\D{1,3}(\d{1,2})\D{1,3}(\d{1,2})")
 
-data = []
 
-try:
-    for i in range(1, 4):
-        url = f"https://www.msit.go.kr/bbs/list.do?sCode=user&mId=307&mPid=208&pageIndex={i}&bbsSeqNo=94"
-        print(f"페이지 접속 시도: {url}")
-        driver.get(url)
-        
-        # 페이지 로딩 대기 (GitHub Actions는 느릴 수 있으므로 넉넉하게)
-        driver.implicitly_wait(15) 
-        time.sleep(2) 
+def parse_list(html):
+    """목록 HTML에서 [기사명, 분류, 링크, 년, 월, 일] 행을 뽑는다."""
+    dates = {}
+    for index, y, m, d in DATE_RE.findall(html):
+        dates[int(index)] = (y, m.zfill(2), d.zfill(2))
 
-        items = driver.find_elements(By.CSS_SELECTOR, ".board_list .toggle:not(.thead)")
-        
-        if not items:
-            print(f"!!! {i} 페이지에서 게시글을 찾지 못했습니다.")
-            print(f"현재 페이지 제목: {driver.title}")
-            print("페이지 소스 일부(500자):")
-            print(driver.page_source[:500])
+    rows = []
+    items = BeautifulSoup(html, "html.parser").select(".board_list .toggle:not(.thead)")
+    for index, item in enumerate(items):
+        title_el = item.select_one("p.title")
+        link_el = item.find("a")
+        code = re.search(r"\d+", link_el.get("onclick", "")) if link_el else None
+        name = re.sub(r"\s+", " ", title_el.get_text()).strip() if title_el else ""
+        if not (name and code and index in dates):
+            print(f"항목을 읽지 못해 건너뜀: 제목={name!r}, 링크={bool(code)}, 날짜={index in dates}")
             continue
+        rows.append([name, CATEGORY, VIEW_URL.format(code=code.group()), *dates[index]])
+    return rows
 
-        for item in items:
+
+def fetch_pages(session, pages=PAGES, budget=TIME_BUDGET):
+    """
+    못 받은 페이지를 돌아가며 다시 시도한다.
+    반환: ({페이지: 행 목록}, 끝내 못 받은 페이지 목록)
+    """
+    results = {}
+    pending = list(pages)
+    deadline = time.monotonic() + budget
+    attempt = 0
+    while pending and time.monotonic() < deadline:
+        for page in list(pending):
+            if time.monotonic() >= deadline:
+                break
+            attempt += 1
+            started = time.monotonic()
             try:
-                title_el = item.find_element(By.CSS_SELECTOR, "p.title")
-                name = title_el.text.strip()
-                category = "과기정통부 보도자료"
-                date_el = item.find_element(By.CSS_SELECTOR, ".date")
-                date_text = date_el.text.strip()
-                years, month, day = "", "", ""
-                
-                try:
-                    dt = datetime.strptime(date_text, "%b %d, %Y")
-                    years = str(dt.year)
-                    month = f"{dt.month:02d}"
-                    day = f"{dt.day:02d}"
-                except ValueError:
-                    date_parts = re.findall(r'\d+', date_text)
-                    if len(date_parts) >= 3:
-                        years = date_parts[0]
-                        month = date_parts[1]
-                        day = date_parts[2]
-                    else:
-                        print(f"날짜 형식 인식 불가: {date_text}")
-                        continue
-                link_element = item.find_element(By.TAG_NAME, "a")
-                onclick_text = link_element.get_attribute("onclick")
-                
-                code_match = re.search(r'\d+', onclick_text)
-                if code_match:
-                    code = code_match.group()
-                    link = f"https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo={code}&searchOpt=ALL&searchTxt="
-                    
-                    data.append([name, category, link, years, month, day])
-                    print(f"추출 성공: {name} ({years}-{month}-{day})")
-                else:
-                    print(f"링크 코드 추출 실패: {name}")
-            except Exception as e:
-                print(f"항목 파싱 중 에러: {e}")
+                response = session.get(LIST_URL.format(page=page), timeout=TIMEOUT)
+                response.raise_for_status()
+                rows = parse_list(response.text)
+                if not rows:
+                    raise ValueError(f"게시글을 찾지 못함 (페이지 길이 {len(response.text)}자)")
+            except (requests.RequestException, ValueError) as e:
+                reason = str(e) if isinstance(e, ValueError) else type(e).__name__
+                print(f"{page}페이지 받지 못함 (시도 {attempt}, {time.monotonic() - started:.1f}초): {reason}")
+                time.sleep(RETRY_WAIT)
                 continue
-except Exception as e:
-    print(f"전체 프로세스 에러: {e}")
+            results[page] = rows
+            pending.remove(page)
+            print(f"{page}페이지 {len(rows)}건 (시도 {attempt}, {time.monotonic() - started:.1f}초)")
+    return results, pending
 
-finally:
-    driver.quit()
+
+def main():
+    session = requests.Session()
+    session.headers.update(BROWSER_HEADERS)
+    results, missing = fetch_pages(session)
+
+    data = [row for page in sorted(results) for row in results[page]]
+    print(f"\n총 {len(data)} 건 추출 완료")
+
+    df15 = pd.DataFrame(data, columns=['기사명', '분류', '링크', '년', '월', '일'])
+    # 기존 데이터와 합쳐 중복 제거 후 저장 (crawler_common.save_results)
+    save_results(df15.to_dict('records'), 'codes/msit.json', "과기정통부")
+
+    if missing:
+        print(f"수집 실패: {missing} 페이지를 {TIME_BUDGET}초 동안 받지 못함 (받은 페이지는 저장함)")
+        return 1
+    return 0
 
 
-print(f"\n총 {len(data)} 건 추출 완료")
-
-df15 = pd.DataFrame(data, columns=['기사명','분류', '링크','년','월','일'])
-# 기존 데이터와 합쳐 중복 제거 후 저장 (crawler_common.save_results)
-full_path = 'codes/msit.json'
-save_results(df15.to_dict('records'), full_path, "과기정통부")
+if __name__ == "__main__":
+    sys.exit(main())
