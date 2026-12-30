@@ -1,68 +1,92 @@
-📢26.12.30 AI 일일 동향📢
+📢26.12.31 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ [ET단상] 국방 AI 운용 승인에도 ＇성능 유통기한＇이 필요하다
-https://www.etnews.com/20261229000092
+◾ 국방기술정보 특화 생성형 AI ‘AHAI’ 개발 완료
+https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjgwNCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
 
-◾ 靑 독자 개발 ‘보안 특화 AI’ 1월 투입
-https://kookbang.dema.mil.kr/newsWeb/20261230/3/ATCE_CTGR_0030010000/view.do;JSESSIONID_kookbnagWEB=imXDMUrcAOaj3W_qQP4TSGbfBxyXssWF8Vzf5qmuwrsMz_88PGT3!965578293
+◾ AI 기반 미래 기지방어체계 가능성 확인
+https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNjgwOSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
+
+◾ 인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협
+https://www.aitimes.kr/news/articleView.html?idxno=43486
+
+◾ AI 하이브리드전 대비 사이버방패 재설계할 때
+https://kookbang.dema.mil.kr/newsWeb/20261231/1/ATCE_CTGR_0050030000/view.do;JSESSIONID_kookbnagWEB=CzLJQVKZgM4FDrS-Gy7QoAZj--9CUAmCqgZ2drtu8TdLcJX9JKK0!296806669
 
 [육군]
-◾ 기계화부대 앞서 위험지역 정보 수집 ‘무인수색차량’ 개발 완료
-https://kookbang.dema.mil.kr/newsWeb/20261230/1/ATCE_CTGR_0010020000/view.do;JSESSIONID_kookbnagWEB=imXDMUrcAOaj3W_qQP4TSGbfBxyXssWF8Vzf5qmuwrsMz_88PGT3!965578293
+◾ 무인수색차량 Block-I 체계개발 완료, 미래 전장 감시·정찰의 새로운 가능성을 열다
+https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59754&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+
+◾ 육군합성전장훈련체계(Build-I) 체계개발 성공
+https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59751&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
+
+◾ 육군의 변화·혁신 선도한 아미타이거 플러스 전투실험
+https://kookbang.dema.mil.kr/newsWeb/20261231/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=CzLJQVKZgM4FDrS-Gy7QoAZj--9CUAmCqgZ2drtu8TdLcJX9JKK0!296806669
 
 [민간]
-◾ 삼성청년SW·AI아카데미, 누적 취업자 1만600명…피지컬 AI 시대 실전형 인재 양성 가속
-https://www.aitimes.kr/news/articleView.html?idxno=43459
+◾ 래블업, 프롬 스크래치 방식 독자 AI 언어모델 ＇미르＇ 공개
+https://www.etnews.com/20261230000366
 
-◾ 카카오, 통합 AI 서비스 ＇하츠＇ 출격…에이전트 경쟁 본격 참전
-https://www.etnews.com/20261229000451
+◾ [AI·NET 임팩트 2026] SKT, AI-RAN으로 일반 차량 무인주행…완성차 공장으로 실증 확대
+https://www.etnews.com/20261230000364
 
-◾ 휴머노이드 안전기준 첫 마련…펜스 없이 사람과 일한다
-https://www.etnews.com/20261229000269
+◾ [AI·NET 임팩트 2026] 위즈코어, AI-RAN으로 제철소 휴머노이드 운용
+https://www.etnews.com/20261230000362
 
-◾ 위세아이텍, 피지컬 AI 시장 진출…아이엘과 로봇 데이터 플랫폼 공동개발
-https://www.etnews.com/20261229000248
+◾ [AI·NET 임팩트 2026] KT, 조선소 피지컬 AI 확대…용접 이어 도장로봇 실증
+https://www.etnews.com/20261230000359
 
-◾ 이노티움, 데이터 가치 기반 AI DLP ＇innoAI ZIKION＇ 출시
-https://www.etnews.com/20261229000060
+◾ BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입
+https://www.etnews.com/20261230000293
+
+◾ 더존비즈온·포스코DX, 제조기업 AX 지원…“피지컬 AI·에이전틱 AI과 ERP 결합”
+https://www.etnews.com/20261230000230
 
 [기관]
-◾ 靑, 사이버 공격에 AI로 맞불…내년 1월 독자 개발 보안 AI 조기 투입
-https://www.etnews.com/20261229000402
+◾ 대한민국, 독자 AI 넘어 ＇프런티어 AI＇로…민·관 11조원대 출자 추진, 세계 최고 지능에 도전
+https://www.aitimes.kr/news/articleView.html?idxno=43496
 
-◾ 가상 도로서 3만 번 운전하며 스스로 진화한 자율주행 AI…KAIST, 엔비디아 국제대회 혁신상
-https://www.aitimes.kr/news/articleView.html?idxno=43460
+◾ 내년 AI로 ‘대체불가 대한민국’ 가속…4.6조 ＇프론티어AI 기업＇ 출범
+https://www.aitimes.com/news/articleView.html?idxno=219023
 
-◾ 與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해야”
-https://www.etnews.com/20261229000351
+◾ 포티투마루, 병무청 등 6개 공공기관 AX 지원…구독형 반복 매출 확대
+https://www.etnews.com/20261230000464
 
-◾ 학습용부터 RAG·에이전틱 데이터까지…과기정통부, 구축·활용 가이드 발간
-https://www.etnews.com/20261229000295
+◾ 연구·행정 돕는 ＇AI 동료＇ 원자력연에...출연연 최초로 온프레미스 AI 에이전트 통합 플랫폼 구축
+https://www.etnews.com/20261230000450
+
+◾ 美·中 추격할 ＇한국형 프런티어 AI 기업＇ 내년 7월 출범
+https://www.etnews.com/20261230000299
+
+◾ 과학기술 AI 얼라이언스에 230개 기관 동참
+https://www.etnews.com/20261230000335
+
+◾ 공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단
+https://www.etnews.com/20261230000092
+
+◾ TTA, AI 에이전트 시대 핵심 보안 표준 개발
+https://www.etnews.com/20261230000183
+
+◾ 노동부, 일터 AI 윤리원칙 발표…“주요 의사결정은 사람이 주도해야”
+https://www.etnews.com/20261230000131
+
+◾ (보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188175&searchOpt=ALL&searchTxt=
+
+◾ (보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188174&searchOpt=ALL&searchTxt=
+
+◾ 과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188167&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 엔비디아, 반도체 공급 넘어 AI 인프라 직접 투자…인도 기가와트급 AI 팩토리 구축 나선다
-https://www.aitimes.kr/news/articleView.html?idxno=43461
-
-◾ 中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리·법적 책임까지
-https://www.aitimes.kr/news/articleView.html?idxno=43465
-
-◾ AI 해킹에 글로벌 은행들 비상...보안 예산 ＇무제한＇ 지원까지
-https://www.aitimes.com/news/articleView.html?idxno=218978
-
-◾ 국정원 “새해 자율해킹 AI 확산…생활가전까지 공격 대상”
-https://www.etnews.com/20261229000262
-
-◾ 美, 중국 CXMT ＇군사기업＇ 명단서 삭제…메모리 3강 위협 우려 고조
-https://www.etnews.com/20261229000311
+◾ 〃2027년, 인간 뛰어넘는 AI 온다〃…술레이만 마이크로소프트 AI 수장, 초지능 통제 경고
+https://www.aitimes.kr/news/articleView.html?idxno=43479
 
 📚 간행물
-◾ 「AI 데이터 구축·활용 가이드」 배포
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=26537&bcIdx=30336&parentSeq=30336
-
-◾ 피지컬 AI를 위한 네트워크 인프라 전략보고서
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99959&bcIdx=30335&parentSeq=30335
+◾ STI Policy Review: Dec 2026 Vol.17
+https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=19&cateCont=A0514&cbIdx=0&searchKey=
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

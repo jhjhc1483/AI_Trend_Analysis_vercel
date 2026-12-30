@@ -1,26 +1,15 @@
 [
   {
-    "title": "「AI 데이터 구축·활용 가이드」 배포",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=26537&bcIdx=30336&parentSeq=30336",
-    "site": "NIA",
+    "title": "STI Policy Review: Dec 2026 Vol.17",
+    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=19&cateCont=A0514&cbIdx=0&searchKey=",
+    "site": "STEPI",
     "category": "간행물",
     "score": 4,
-    "reason": "AI 학습 데이터 구축 및 활용 표준을 제시하여 기술 개발의 기초를 마련함",
+    "reason": "국가 과학기술 정책 방향과 주요 기술 트렌드를 분석하는 핵심 보고서입니다.",
     "keywords": [
-      "AI 데이터",
-      "데이터 구축"
-    ]
-  },
-  {
-    "title": "피지컬 AI를 위한 네트워크 인프라 전략보고서",
-    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99959&bcIdx=30335&parentSeq=30335",
-    "site": "NIA",
-    "category": "간행물",
-    "score": 5,
-    "reason": "국방 무기체계와 직결되는 피지컬 AI 구현을 위한 핵심 인프라 전략을 제시함",
-    "keywords": [
-      "피지컬 AI",
-      "네트워크 인프라"
+      "과학기술 정책",
+      "기술 트렌드",
+      "STEPI"
     ]
   }
 ]
