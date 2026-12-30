@@ -109,7 +109,7 @@
 
 - Claude 예약 작업은 저장소 밖(claude.ai 계정의 예약 작업)에 있습니다.
 - GitHub 예약은 실제로 몇 시간씩 늦게 도는 일이 잦습니다. (예전 00:06 예약이 08~11시에 실행됨) 그래서 시작 신호로 쓰지 않고, Claude 쪽이 모두 실패한 날의 예비로만 씁니다.
-- GitHub 예약 시각을 자정~05:13 사이로 옮기면 안 됩니다. GitHub이 먼저 돌면 Claude 작업이 '이미 실행됨'으로 건너뛰어 순서가 뒤집힙니다. (`tests/test_workflows.py`가 확인)
+- GitHub 예약 시각을 자정~04:03 사이로 옮기면 안 됩니다. GitHub이 먼저 돌면 Claude 작업이 '이미 실행됨'으로 건너뛰어 순서가 뒤집힙니다. (`tests/test_workflows.py`가 확인)
 - 시작을 자정 전으로 옮기면 안 됩니다. AI 자동 선정이 KST 기준 '어제' 날짜 기사를 고르기 때문입니다.
 - 크롤링이 하루에 여러 번 끝나도 **AI 선정·오디오·메일은 하루 한 번씩만** 실행됩니다. 대시보드 버튼으로 직접 실행하면 항상 실행됩니다.
 - 각 단계는 결과를 main에 커밋하고, 사이트(Vercel)는 그 커밋으로 다시 배포됩니다. 사이트에 배포되지 않는 파일(`codes/state/`, 구독자 목록, 파이썬 코드, 워크플로우, 문서)만 바뀐 커밋은 배포하지 않습니다. (`scripts/vercel-ignore-build.sh`)
@@ -157,7 +157,7 @@
   - `subscribe.html`의 `SUBSCRIBE_OPEN`을 `true`로
   - `index.html`의 구독 버튼(`subscribeRedirectBtn`)에서 `hidden` 제거
 - 출처 추가: `codes/pycode/<이름>.py` 크롤러를 만들고(`crawler_common.save_results`로 `codes/<파일>.json`에 저장) `config/sources.json`에 한 줄 추가합니다. 크롤링·AI 선정·대시보드 메뉴에 모두 반영됩니다.
-- 크롤링 시작 시각: claude.ai의 예약 작업 'AI 동향 매일 크롤링 시작 (04:03 KST)'에서 변경. 예비용 GitHub 예약은 `.github/workflows/main.yml`의 `cron` (UTC 기준, KST = UTC + 9시간)이며, 항상 Claude 점검·복구(05:13 KST)보다 뒤여야 합니다.
+- 크롤링 시작 시각: claude.ai의 예약 작업 'AI 동향 매일 크롤링 시작 (04:03 KST)'에서 변경. 예비용 GitHub 예약은 `.github/workflows/main.yml`의 `cron` (UTC 기준, KST = UTC + 9시간)이며, 항상 Claude 크롤링 시작(04:03 KST)보다 뒤여야 합니다.
 
 ---
 

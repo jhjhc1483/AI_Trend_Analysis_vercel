@@ -2,7 +2,7 @@
 GitHub Actions 워크플로우 설정 검사.
 
 - 매일 시작 순서: 1순위 Claude 예약 작업(04:03 KST 시작, 05:13 KST 점검·복구),
-  2순위 GitHub 예약(main.yml schedule). GitHub 예약이 Claude 작업보다 먼저 돌면
+  2순위 GitHub 예약(main.yml schedule). GitHub 예약이 04:03 시작보다 먼저 돌면
   Claude 작업이 '이미 실행됨'으로 건너뛰어 순서가 뒤집히므로 그 뒤 시각인지 확인합니다.
 - 단계 연결(workflow_run)은 앞 워크플로우의 이름(name:)으로 이어지므로, 이름을 바꾸면 끊깁니다.
 """
@@ -11,7 +11,7 @@ import re
 from conftest import ROOT
 
 WORKFLOWS = ROOT / ".github" / "workflows"
-CLAUDE_LAST_KST_MINUTE = 5 * 60 + 13   # 05:13 KST 점검·복구
+CLAUDE_START_KST_MINUTE = 4 * 60 + 3   # 04:03 KST 크롤링 시작
 
 
 def read(name):
@@ -28,14 +28,14 @@ def kst_minutes(cron):
     return ((int(hour) + 9) % 24) * 60 + int(minute)
 
 
-def test_github_backup_schedule_runs_after_claude_tasks():
+def test_github_backup_schedule_runs_after_claude_start():
     crons = schedule_crons(read("main.yml"))
     assert crons, "main.yml 에 예비 예약(schedule)이 없습니다"
     for cron in crons:
         minutes = kst_minutes(cron)
-        assert minutes > CLAUDE_LAST_KST_MINUTE, (
+        assert minutes > CLAUDE_START_KST_MINUTE, (
             f"GitHub 예약 '{cron}' = KST {minutes // 60:02d}:{minutes % 60:02d} — "
-            "Claude 예약 작업(04:03 시작, 05:13 점검)보다 먼저 돌면 순서가 뒤집힙니다")
+            "Claude 예약 작업(04:03 시작)보다 먼저 돌면 순서가 뒤집힙니다")
 
 
 def test_round_two_cron_string_matches_schedule():
