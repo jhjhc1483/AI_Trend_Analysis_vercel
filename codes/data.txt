@@ -1,92 +1,52 @@
-📢26.12.31 AI 일일 동향📢
+📢27.01.01 AI 일일 동향📢
 
 📰 오늘의 기사
 [국방]
-◾ 국방기술정보 특화 생성형 AI ‘AHAI’ 개발 완료
-https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjgwNCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ AI 기반 미래 기지방어체계 가능성 확인
-https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNjgwOSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2
-
-◾ 인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협
-https://www.aitimes.kr/news/articleView.html?idxno=43486
-
-◾ AI 하이브리드전 대비 사이버방패 재설계할 때
-https://kookbang.dema.mil.kr/newsWeb/20261231/1/ATCE_CTGR_0050030000/view.do;JSESSIONID_kookbnagWEB=CzLJQVKZgM4FDrS-Gy7QoAZj--9CUAmCqgZ2drtu8TdLcJX9JKK0!296806669
-
-[육군]
-◾ 무인수색차량 Block-I 체계개발 완료, 미래 전장 감시·정찰의 새로운 가능성을 열다
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59754&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
-
-◾ 육군합성전장훈련체계(Build-I) 체계개발 성공
-https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59751&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10
-
-◾ 육군의 변화·혁신 선도한 아미타이거 플러스 전투실험
-https://kookbang.dema.mil.kr/newsWeb/20261231/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=CzLJQVKZgM4FDrS-Gy7QoAZj--9CUAmCqgZ2drtu8TdLcJX9JKK0!296806669
+◾ 국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화
+https://www.aitimes.kr/news/articleView.html?idxno=43511
 
 [민간]
-◾ 래블업, 프롬 스크래치 방식 독자 AI 언어모델 ＇미르＇ 공개
-https://www.etnews.com/20261230000366
+◾ “AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련
+https://www.aitimes.kr/news/articleView.html?idxno=43512
 
-◾ [AI·NET 임팩트 2026] SKT, AI-RAN으로 일반 차량 무인주행…완성차 공장으로 실증 확대
-https://www.etnews.com/20261230000364
+◾ 네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지
+https://www.aitimes.kr/news/articleView.html?idxno=43503
 
-◾ [AI·NET 임팩트 2026] 위즈코어, AI-RAN으로 제철소 휴머노이드 운용
-https://www.etnews.com/20261230000362
-
-◾ [AI·NET 임팩트 2026] KT, 조선소 피지컬 AI 확대…용접 이어 도장로봇 실증
-https://www.etnews.com/20261230000359
-
-◾ BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입
-https://www.etnews.com/20261230000293
-
-◾ 더존비즈온·포스코DX, 제조기업 AX 지원…“피지컬 AI·에이전틱 AI과 ERP 결합”
-https://www.etnews.com/20261230000230
+◾ LG전자, CES서 AI 통합 전장 솔루션 ＇LG 온스파이어＇ 공개
+https://www.etnews.com/20261231000002
 
 [기관]
-◾ 대한민국, 독자 AI 넘어 ＇프런티어 AI＇로…민·관 11조원대 출자 추진, 세계 최고 지능에 도전
-https://www.aitimes.kr/news/articleView.html?idxno=43496
+◾ 〃AI에 어디까지 맡길 것인가〃…NIA, 2027년 12대 AI·디지털 트렌드 발표
+https://www.aitimes.kr/news/articleView.html?idxno=43501
 
-◾ 내년 AI로 ‘대체불가 대한민국’ 가속…4.6조 ＇프론티어AI 기업＇ 출범
-https://www.aitimes.com/news/articleView.html?idxno=219023
-
-◾ 포티투마루, 병무청 등 6개 공공기관 AX 지원…구독형 반복 매출 확대
-https://www.etnews.com/20261230000464
-
-◾ 연구·행정 돕는 ＇AI 동료＇ 원자력연에...출연연 최초로 온프레미스 AI 에이전트 통합 플랫폼 구축
-https://www.etnews.com/20261230000450
-
-◾ 美·中 추격할 ＇한국형 프런티어 AI 기업＇ 내년 7월 출범
-https://www.etnews.com/20261230000299
-
-◾ 과학기술 AI 얼라이언스에 230개 기관 동참
-https://www.etnews.com/20261230000335
-
-◾ 공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단
-https://www.etnews.com/20261230000092
-
-◾ TTA, AI 에이전트 시대 핵심 보안 표준 개발
-https://www.etnews.com/20261230000183
-
-◾ 노동부, 일터 AI 윤리원칙 발표…“주요 의사결정은 사람이 주도해야”
-https://www.etnews.com/20261230000131
-
-◾ (보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188175&searchOpt=ALL&searchTxt=
-
-◾ (보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188174&searchOpt=ALL&searchTxt=
-
-◾ 과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188167&searchOpt=ALL&searchTxt=
+◾ 첨단 GPU 약 3천장, 산·학·연 과제 공모 개시
+https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188180&searchOpt=ALL&searchTxt=
 
 [해외]
-◾ 〃2027년, 인간 뛰어넘는 AI 온다〃…술레이만 마이크로소프트 AI 수장, 초지능 통제 경고
-https://www.aitimes.kr/news/articleView.html?idxno=43479
+◾ 구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라
+https://www.etnews.com/20261231000094
+
+◾ 〃인공지능, 기존 암호체계를 위협한다〃…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구
+https://www.aitimes.kr/news/articleView.html?idxno=43513
 
 📚 간행물
-◾ STI Policy Review: Dec 2026 Vol.17
-https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=19&cateCont=A0514&cbIdx=0&searchKey=
+◾ AI·데이터 분야 규제특례에 관한 국내 입법 동향 및 시사점
+https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024716
+
+◾ 데이터 활용 규제환경별 사회적 편익 분석: 개인정보 보호와 AI 발전의 상충을 중심으로
+https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024696
+
+◾ Bank-run 시뮬레이션으로 살펴본 AI 에이전트 시대의 정책과제
+https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024676
+
+◾ NIA가 전망한 2027년 AI·디지털 트렌드
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30346&parentSeq=30346
+
+◾ [디지털서비스 이슈리포트2026-12] AI 시대 클라우드 서비스 경쟁력: 에이전트 기반 AIDC 운영
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30344&parentSeq=30344
+
+◾ [제33권 제4호] OECD AI 원칙에 기반한 국가 AI 역량 성숙도 평가지수 도출 및 활용 방안
+https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=65684&bcIdx=30342&parentSeq=30342
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

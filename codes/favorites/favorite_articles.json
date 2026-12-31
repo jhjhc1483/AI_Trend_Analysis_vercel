@@ -1,328 +1,106 @@
 [
   {
-    "title": "국방기술정보 특화 생성형 AI ‘AHAI’ 개발 완료",
-    "link": "https://www.mnd.go.kr/mnd/160/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDIlMkZEUElNXzEyNjgwNCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
+    "title": "국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43511",
+    "site": "AINEWS",
     "category": "국방",
     "score": 5,
-    "reason": "국방기술정보 특화 생성형 AI ‘AHAI’ 개발 완료로 데이터 활용도 제고",
+    "reason": "국방부가 2027년까지 국방 데이터 민간 개방 및 AI 첨단기술 역량 강화를 추진함",
     "keywords": [
-      "국방기술정보",
-      "AHAI",
-      "생성형 AI"
+      "국방부",
+      "국방 AI",
+      "데이터 개방"
     ]
   },
   {
-    "title": "AI 기반 미래 기지방어체계 가능성 확인",
-    "link": "https://www.mnd.go.kr/mnd/162/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW5kJTJGMTMwMDAwMDQlMkZEUElNXzEyNjgwOSUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2",
-    "site": "MND",
-    "category": "국방",
-    "score": 4,
-    "reason": "AI 기반 미래 기지방어체계 가능성 확인 및 실전 적용 검토",
-    "keywords": [
-      "기지방어체계",
-      "국방 AI"
-    ]
-  },
-  {
-    "title": "대한민국, 독자 AI 넘어 ＇프런티어 AI＇로…민·관 11조원대 출자 추진, 세계 최고 지능에 도전",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43496",
+    "title": "〃AI에 어디까지 맡길 것인가〃…NIA, 2027년 12대 AI·디지털 트렌드 발표",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43501",
     "site": "AINEWS",
     "category": "기관",
-    "score": 5,
-    "reason": "11조 규모 민관 합동 프런티어 AI 프로젝트 추진",
-    "keywords": [
-      "프런티어 AI",
-      "국가 AI 전략"
-    ]
-  },
-  {
-    "title": "인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43486",
-    "site": "AINEWS",
-    "category": "국방",
     "score": 4,
-    "reason": "AI의 이중 위협에 따른 국가 안보 체계 재정립 필요성 제시",
+    "reason": "NIA가 2027년 12대 AI·디지털 트렌드를 발표하며 정책 방향성 제시",
     "keywords": [
-      "국가안보",
-      "AI 보안"
+      "NIA",
+      "디지털 트렌드",
+      "AI 정책"
     ]
   },
   {
-    "title": "〃2027년, 인간 뛰어넘는 AI 온다〃…술레이만 마이크로소프트 AI 수장, 초지능 통제 경고",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43479",
+    "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "카카오가 자율 에이전트 도입에 따른 새로운 AI 윤리 원칙과 승인 의무화 마련",
+    "keywords": [
+      "카카오",
+      "AI 에이전트",
+      "AI 윤리"
+    ]
+  },
+  {
+    "title": "네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43503",
+    "site": "AINEWS",
+    "category": "민간",
+    "score": 3,
+    "reason": "네이버가 소상공인을 위한 매장 관리 AI 에이전트 '버드' 서비스 확장",
+    "keywords": [
+      "네이버",
+      "AI 에이전트",
+      "버드"
+    ]
+  },
+  {
+    "title": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
+    "link": "https://www.etnews.com/20261231000094",
+    "site": "ETNEWS",
+    "category": "해외",
+    "score": 5,
+    "reason": "앤트로픽 등 글로벌 AI 기업을 겨냥한 해킹 공격이 잇따르며 핵심 기술 탈취 위협 고조",
+    "keywords": [
+      "앤트로픽",
+      "AI 해킹",
+      "사이버보안"
+    ]
+  },
+  {
+    "title": "LG전자, CES서 AI 통합 전장 솔루션 ＇LG 온스파이어＇ 공개",
+    "link": "https://www.etnews.com/20261231000002",
+    "site": "ETNEWS",
+    "category": "민간",
+    "score": 4,
+    "reason": "LG전자가 CES 2027에서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+    "keywords": [
+      "LG전자",
+      "온스파이어",
+      "전장 AI"
+    ]
+  },
+  {
+    "title": "첨단 GPU 약 3천장, 산·학·연 과제 공모 개시",
+    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188180&searchOpt=ALL&searchTxt=",
+    "site": "MSIT",
+    "category": "기관",
+    "score": 4,
+    "reason": "과기정통부가 산학연 AI 연구 활성화를 위해 첨단 GPU 3천 장 공모 개시",
+    "keywords": [
+      "과기정통부",
+      "GPU",
+      "AI 인프라"
+    ]
+  },
+  {
+    "title": "〃인공지능, 기존 암호체계를 위협한다〃…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
     "site": "AINEWS",
     "category": "해외",
     "score": 4,
-    "reason": "마이크로소프트 AI 수장의 초지능 통제 및 위험 경고",
+    "reason": "미 국가안보국 등 5개 기관이 AI의 암호체계 위협에 대응하여 양자내성암호 전환 긴급 촉구",
     "keywords": [
-      "마이크로소프트",
-      "초지능",
-      "AI 통제"
-    ]
-  },
-  {
-    "title": "내년 AI로 ‘대체불가 대한민국’ 가속…4.6조 ＇프론티어AI 기업＇ 출범",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=219023",
-    "site": "AITIMES",
-    "category": "기관",
-    "score": 4,
-    "reason": "4.6조 규모 프론티어 AI 기업 출범을 통한 AI 기술 주권 확보",
-    "keywords": [
-      "프론티어 AI",
-      "국가 경쟁력"
-    ]
-  },
-  {
-    "title": "무인수색차량 Block-I 체계개발 완료, 미래 전장 감시·정찰의 새로운 가능성을 열다",
-    "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59754&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
-    "site": "DAPA",
-    "category": "육군",
-    "score": 4,
-    "reason": "무인수색차량 Block-I 체계 개발 완료로 육군 정찰 능력 강화",
-    "keywords": [
-      "무인수색차량",
-      "육군",
-      "체계개발"
-    ]
-  },
-  {
-    "title": "육군합성전장훈련체계(Build-I) 체계개발 성공",
-    "link": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?docSeq=59751&menuSeq=3069&bbsSeq=326&currentPageNo=1&recordCountPerPage=10",
-    "site": "DAPA",
-    "category": "육군",
-    "score": 4,
-    "reason": "육군합성전장훈련체계(Build-I) 개발 성공으로 훈련 효율화",
-    "keywords": [
-      "합성전장훈련체계",
-      "육군",
-      "AI 훈련"
-    ]
-  },
-  {
-    "title": "포티투마루, 병무청 등 6개 공공기관 AX 지원…구독형 반복 매출 확대",
-    "link": "https://www.etnews.com/20261230000464",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "포티투마루의 공공기관 AX 전환 사업 본격화",
-    "keywords": [
-      "포티투마루",
-      "공공 AX"
-    ]
-  },
-  {
-    "title": "연구·행정 돕는 ＇AI 동료＇ 원자력연에...출연연 최초로 온프레미스 AI 에이전트 통합 플랫폼 구축",
-    "link": "https://www.etnews.com/20261230000450",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "원자력연 내 온프레미스 AI 에이전트 통합 플랫폼 구축",
-    "keywords": [
-      "온프레미스 AI",
-      "AI 에이전트"
-    ]
-  },
-  {
-    "title": "美·中 추격할 ＇한국형 프런티어 AI 기업＇ 내년 7월 출범",
-    "link": "https://www.etnews.com/20261230000299",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "한국형 프런티어 AI 기업 내년 7월 출범 확정",
-    "keywords": [
-      "프런티어 AI",
-      "기술 자립"
-    ]
-  },
-  {
-    "title": "과학기술 AI 얼라이언스에 230개 기관 동참",
-    "link": "https://www.etnews.com/20261230000335",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "국내 AI 기술 역량 결집을 위한 산학연 얼라이언스 구축",
-    "keywords": [
-      "과학기술 AI",
-      "얼라이언스"
-    ]
-  },
-  {
-    "title": "래블업, 프롬 스크래치 방식 독자 AI 언어모델 ＇미르＇ 공개",
-    "link": "https://www.etnews.com/20261230000366",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "래블업이 프롬 스크래치 방식의 자체 언어모델 미르 공개",
-    "keywords": [
-      "래블업",
-      "미르",
-      "언어모델"
-    ]
-  },
-  {
-    "title": "[AI·NET 임팩트 2026] SKT, AI-RAN으로 일반 차량 무인주행…완성차 공장으로 실증 확대",
-    "link": "https://www.etnews.com/20261230000364",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "SKT가 AI-RAN을 통해 차량 무인주행 실증 확대",
-    "keywords": [
-      "SKT",
-      "AI-RAN",
-      "무인주행"
-    ]
-  },
-  {
-    "title": "[AI·NET 임팩트 2026] 위즈코어, AI-RAN으로 제철소 휴머노이드 운용",
-    "link": "https://www.etnews.com/20261230000362",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "AI-RAN 기술을 활용한 제조 현장 휴머노이드 운용 실증",
-    "keywords": [
-      "위즈코어",
-      "AI-RAN",
-      "휴머노이드"
-    ]
-  },
-  {
-    "title": "[AI·NET 임팩트 2026] KT, 조선소 피지컬 AI 확대…용접 이어 도장로봇 실증",
-    "link": "https://www.etnews.com/20261230000359",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "KT가 조선소 내 도장로봇에 피지컬 AI 적용 확대",
-    "keywords": [
-      "KT",
-      "피지컬 AI",
-      "조선소"
-    ]
-  },
-  {
-    "title": "BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입",
-    "link": "https://www.etnews.com/20261230000293",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "금융권 최초로 국산 AI 반도체를 도입하여 시스템 고도화",
-    "keywords": [
-      "BNK금융",
-      "AI 반도체"
-    ]
-  },
-  {
-    "title": "더존비즈온·포스코DX, 제조기업 AX 지원…“피지컬 AI·에이전틱 AI과 ERP 결합”",
-    "link": "https://www.etnews.com/20261230000230",
-    "site": "ETNEWS",
-    "category": "민간",
-    "score": 4,
-    "reason": "제조 기업의 AX 전환을 위해 피지컬 AI와 ERP 결합 지원",
-    "keywords": [
-      "더존비즈온",
-      "포스코DX",
-      "피지컬 AI"
-    ]
-  },
-  {
-    "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
-    "link": "https://www.etnews.com/20261230000092",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 3,
-    "reason": "공공분야 AI 에이전트 활용을 위한 상담 가이드라인 배포",
-    "keywords": [
-      "AI 에이전트",
-      "공공분야"
-    ]
-  },
-  {
-    "title": "TTA, AI 에이전트 시대 핵심 보안 표준 개발",
-    "link": "https://www.etnews.com/20261230000183",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "AI 에이전트 시장 확산에 대비한 보안 표준 개발 추진",
-    "keywords": [
-      "TTA",
-      "AI 에이전트",
-      "보안 표준"
-    ]
-  },
-  {
-    "title": "노동부, 일터 AI 윤리원칙 발표…“주요 의사결정은 사람이 주도해야”",
-    "link": "https://www.etnews.com/20261230000131",
-    "site": "ETNEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "정부가 일터 내 AI 윤리 원칙을 발표하며 의사결정 체계 정립",
-    "keywords": [
-      "노동부",
-      "AI 윤리원칙"
-    ]
-  },
-  {
-    "title": "육군의 변화·혁신 선도한 아미타이거 플러스 전투실험",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261231/1/ATCE_CTGR_0050010000/view.do;JSESSIONID_kookbnagWEB=CzLJQVKZgM4FDrS-Gy7QoAZj--9CUAmCqgZ2drtu8TdLcJX9JKK0!296806669",
-    "site": "kookbang",
-    "category": "육군",
-    "score": 5,
-    "reason": "육군의 미래전 혁신을 위한 아미타이거 전투실험 성과",
-    "keywords": [
-      "육군",
-      "아미타이거",
-      "전투실험"
-    ]
-  },
-  {
-    "title": "AI 하이브리드전 대비 사이버방패 재설계할 때",
-    "link": "https://kookbang.dema.mil.kr/newsWeb/20261231/1/ATCE_CTGR_0050030000/view.do;JSESSIONID_kookbnagWEB=CzLJQVKZgM4FDrS-Gy7QoAZj--9CUAmCqgZ2drtu8TdLcJX9JKK0!296806669",
-    "site": "kookbang",
-    "category": "국방",
-    "score": 5,
-    "reason": "AI 기반 하이브리드전 대비 사이버 보안 방패 재설계 필요성",
-    "keywords": [
-      "국방",
-      "AI",
-      "사이버방패"
-    ]
-  },
-  {
-    "title": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188175&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 5,
-    "reason": "대한민국 프론티어 AI 기술 선도를 위한 정부의 본격적 지원",
-    "keywords": [
-      "프론티어 AI",
-      "과기정통부"
-    ]
-  },
-  {
-    "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188174&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 5,
-    "reason": "AI 인프라 강화를 위해 정부가 확보한 GPU 3.3만 장 공급",
-    "keywords": [
-      "GPU",
-      "AI 인프라",
-      "과기정통부"
-    ]
-  },
-  {
-    "title": "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188167&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "기업들이 자율적으로 AI 신뢰성을 검증하도록 안내서 발간",
-    "keywords": [
-      "AI 신뢰성",
-      "인증",
-      "가이드라인"
+      "NSA",
+      "양자내성암호",
+      "AI 보안"
     ]
   }
 ]

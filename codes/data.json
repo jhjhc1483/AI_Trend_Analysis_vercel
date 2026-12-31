@@ -61519,5 +61519,401 @@
       ]
     },
     "briefing": "- 국방기술정보에 특화된 생성형 AI인 ‘AHAI’ 개발이 완료되었습니다.\n- 육군의 미래 전장 감시·정찰을 수행할 무인수색차량 Block-I 체계개발이 완료되었습니다.\n- 육군합성전장훈련체계(Build-I)의 체계개발이 성공적으로 마무리되었습니다."
+  },
+  "27.01.01": {
+    "ai_pick": [
+      {
+        "title": "국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43511",
+        "site": "AINEWS",
+        "category": "국방",
+        "score": 5,
+        "reason": "국방부가 2027년까지 국방 데이터 민간 개방 및 AI 첨단기술 역량 강화를 추진함",
+        "keywords": [
+          "국방부",
+          "국방 AI",
+          "데이터 개방"
+        ]
+      },
+      {
+        "title": "〃AI에 어디까지 맡길 것인가〃…NIA, 2027년 12대 AI·디지털 트렌드 발표",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43501",
+        "site": "AINEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "NIA가 2027년 12대 AI·디지털 트렌드를 발표하며 정책 방향성 제시",
+        "keywords": [
+          "NIA",
+          "디지털 트렌드",
+          "AI 정책"
+        ]
+      },
+      {
+        "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "카카오가 자율 에이전트 도입에 따른 새로운 AI 윤리 원칙과 승인 의무화 마련",
+        "keywords": [
+          "카카오",
+          "AI 에이전트",
+          "AI 윤리"
+        ]
+      },
+      {
+        "title": "네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43503",
+        "site": "AINEWS",
+        "category": "민간",
+        "score": 3,
+        "reason": "네이버가 소상공인을 위한 매장 관리 AI 에이전트 '버드' 서비스 확장",
+        "keywords": [
+          "네이버",
+          "AI 에이전트",
+          "버드"
+        ]
+      },
+      {
+        "title": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
+        "link": "https://www.etnews.com/20261231000094",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "앤트로픽 등 글로벌 AI 기업을 겨냥한 해킹 공격이 잇따르며 핵심 기술 탈취 위협 고조",
+        "keywords": [
+          "앤트로픽",
+          "AI 해킹",
+          "사이버보안"
+        ]
+      },
+      {
+        "title": "LG전자, CES서 AI 통합 전장 솔루션 ＇LG 온스파이어＇ 공개",
+        "link": "https://www.etnews.com/20261231000002",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "LG전자가 CES 2027에서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+        "keywords": [
+          "LG전자",
+          "온스파이어",
+          "전장 AI"
+        ]
+      },
+      {
+        "title": "첨단 GPU 약 3천장, 산·학·연 과제 공모 개시",
+        "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188180&searchOpt=ALL&searchTxt=",
+        "site": "MSIT",
+        "category": "기관",
+        "score": 4,
+        "reason": "과기정통부가 산학연 AI 연구 활성화를 위해 첨단 GPU 3천 장 공모 개시",
+        "keywords": [
+          "과기정통부",
+          "GPU",
+          "AI 인프라"
+        ]
+      },
+      {
+        "title": "〃인공지능, 기존 암호체계를 위협한다〃…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "미 국가안보국 등 5개 기관이 AI의 암호체계 위협에 대응하여 양자내성암호 전환 긴급 촉구",
+        "keywords": [
+          "NSA",
+          "양자내성암호",
+          "AI 보안"
+        ]
+      },
+      {
+        "title": "AI·데이터 분야 규제특례에 관한 국내 입법 동향 및 시사점",
+        "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024716",
+        "site": "KISDI",
+        "category": "간행물",
+        "score": 4,
+        "reason": "AI 및 데이터 분야의 규제 정책 동향을 파악하여 기술 개발 방향을 설정하는 데 필수적임.",
+        "keywords": [
+          "AI 규제",
+          "데이터 정책"
+        ]
+      },
+      {
+        "title": "데이터 활용 규제환경별 사회적 편익 분석: 개인정보 보호와 AI 발전의 상충을 중심으로",
+        "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024696",
+        "site": "KISDI",
+        "category": "간행물",
+        "score": 4,
+        "reason": "개인정보 보호와 AI 발전의 균형을 분석하여 기술 구현 시 법적 가이드라인을 제시함.",
+        "keywords": [
+          "AI 발전",
+          "개인정보 보호"
+        ]
+      },
+      {
+        "title": "Bank-run 시뮬레이션으로 살펴본 AI 에이전트 시대의 정책과제",
+        "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024676",
+        "site": "KISDI",
+        "category": "간행물",
+        "score": 5,
+        "reason": "AI 에이전트 시대의 리스크를 시뮬레이션하여 국방 및 보안 시스템의 정책적 과제를 제시함.",
+        "keywords": [
+          "AI 에이전트",
+          "정책 과제"
+        ]
+      },
+      {
+        "title": "NIA가 전망한 2027년 AI·디지털 트렌드",
+        "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30346&parentSeq=30346",
+        "site": "NIA",
+        "category": "간행물",
+        "score": 5,
+        "reason": "국가 수준의 AI 및 디지털 미래 트렌드를 전망하여 국방 AI 전략 수립의 근거를 제공함.",
+        "keywords": [
+          "AI 트렌드",
+          "디지털 전략"
+        ]
+      },
+      {
+        "title": "[디지털서비스 이슈리포트2026-12] AI 시대 클라우드 서비스 경쟁력: 에이전트 기반 AIDC 운영",
+        "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30344&parentSeq=30344",
+        "site": "NIA",
+        "category": "간행물",
+        "score": 5,
+        "reason": "AI 클라우드 경쟁력을 분석하며 고도화된 AI 인프라 운영 방안을 제시함.",
+        "keywords": [
+          "AIDC",
+          "클라우드 서비스"
+        ]
+      },
+      {
+        "title": "[제33권 제4호] OECD AI 원칙에 기반한 국가 AI 역량 성숙도 평가지수 도출 및 활용 방안",
+        "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=65684&bcIdx=30342&parentSeq=30342",
+        "site": "NIA",
+        "category": "간행물",
+        "score": 4,
+        "reason": "OECD AI 원칙 기반의 역량 평가지수를 통해 국가 및 조직의 AI 수준을 진단할 수 있음.",
+        "keywords": [
+          "AI 역량",
+          "평가 지수"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2027-01-01T04:15:54+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2026-12-31",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 65
+      },
+      "publication_prompt": {
+        "prompt_version": "c1d67fa48d"
+      },
+      "candidates": {
+        "articles": 101,
+        "publications": 15
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 8,
+        "publications": 6
+      }
+    },
+    "categorized": {
+      "국방": [
+        {
+          "title": "국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43511",
+          "site": "AINEWS",
+          "category": "국방",
+          "score": 5,
+          "reason": "국방부가 2027년까지 국방 데이터 민간 개방 및 AI 첨단기술 역량 강화를 추진함",
+          "keywords": [
+            "국방부",
+            "국방 AI",
+            "데이터 개방"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "〃AI에 어디까지 맡길 것인가〃…NIA, 2027년 12대 AI·디지털 트렌드 발표",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43501",
+          "site": "AINEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "NIA가 2027년 12대 AI·디지털 트렌드를 발표하며 정책 방향성 제시",
+          "keywords": [
+            "NIA",
+            "디지털 트렌드",
+            "AI 정책"
+          ]
+        },
+        {
+          "title": "첨단 GPU 약 3천장, 산·학·연 과제 공모 개시",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188180&searchOpt=ALL&searchTxt=",
+          "site": "MSIT",
+          "category": "기관",
+          "score": 4,
+          "reason": "과기정통부가 산학연 AI 연구 활성화를 위해 첨단 GPU 3천 장 공모 개시",
+          "keywords": [
+            "과기정통부",
+            "GPU",
+            "AI 인프라"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "카카오가 자율 에이전트 도입에 따른 새로운 AI 윤리 원칙과 승인 의무화 마련",
+          "keywords": [
+            "카카오",
+            "AI 에이전트",
+            "AI 윤리"
+          ]
+        },
+        {
+          "title": "네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43503",
+          "site": "AINEWS",
+          "category": "민간",
+          "score": 3,
+          "reason": "네이버가 소상공인을 위한 매장 관리 AI 에이전트 '버드' 서비스 확장",
+          "keywords": [
+            "네이버",
+            "AI 에이전트",
+            "버드"
+          ]
+        },
+        {
+          "title": "LG전자, CES서 AI 통합 전장 솔루션 ＇LG 온스파이어＇ 공개",
+          "link": "https://www.etnews.com/20261231000002",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "LG전자가 CES 2027에서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+          "keywords": [
+            "LG전자",
+            "온스파이어",
+            "전장 AI"
+          ]
+        }
+      ],
+      "해외": [
+        {
+          "title": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
+          "link": "https://www.etnews.com/20261231000094",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "앤트로픽 등 글로벌 AI 기업을 겨냥한 해킹 공격이 잇따르며 핵심 기술 탈취 위협 고조",
+          "keywords": [
+            "앤트로픽",
+            "AI 해킹",
+            "사이버보안"
+          ]
+        },
+        {
+          "title": "〃인공지능, 기존 암호체계를 위협한다〃…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "미 국가안보국 등 5개 기관이 AI의 암호체계 위협에 대응하여 양자내성암호 전환 긴급 촉구",
+          "keywords": [
+            "NSA",
+            "양자내성암호",
+            "AI 보안"
+          ]
+        }
+      ],
+      "간행물": [
+        {
+          "title": "AI·데이터 분야 규제특례에 관한 국내 입법 동향 및 시사점",
+          "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024716",
+          "site": "KISDI",
+          "category": "간행물",
+          "score": 4,
+          "reason": "AI 및 데이터 분야의 규제 정책 동향을 파악하여 기술 개발 방향을 설정하는 데 필수적임.",
+          "keywords": [
+            "AI 규제",
+            "데이터 정책"
+          ]
+        },
+        {
+          "title": "데이터 활용 규제환경별 사회적 편익 분석: 개인정보 보호와 AI 발전의 상충을 중심으로",
+          "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024696",
+          "site": "KISDI",
+          "category": "간행물",
+          "score": 4,
+          "reason": "개인정보 보호와 AI 발전의 균형을 분석하여 기술 구현 시 법적 가이드라인을 제시함.",
+          "keywords": [
+            "AI 발전",
+            "개인정보 보호"
+          ]
+        },
+        {
+          "title": "Bank-run 시뮬레이션으로 살펴본 AI 에이전트 시대의 정책과제",
+          "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024676",
+          "site": "KISDI",
+          "category": "간행물",
+          "score": 5,
+          "reason": "AI 에이전트 시대의 리스크를 시뮬레이션하여 국방 및 보안 시스템의 정책적 과제를 제시함.",
+          "keywords": [
+            "AI 에이전트",
+            "정책 과제"
+          ]
+        },
+        {
+          "title": "NIA가 전망한 2027년 AI·디지털 트렌드",
+          "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30346&parentSeq=30346",
+          "site": "NIA",
+          "category": "간행물",
+          "score": 5,
+          "reason": "국가 수준의 AI 및 디지털 미래 트렌드를 전망하여 국방 AI 전략 수립의 근거를 제공함.",
+          "keywords": [
+            "AI 트렌드",
+            "디지털 전략"
+          ]
+        },
+        {
+          "title": "[디지털서비스 이슈리포트2026-12] AI 시대 클라우드 서비스 경쟁력: 에이전트 기반 AIDC 운영",
+          "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30344&parentSeq=30344",
+          "site": "NIA",
+          "category": "간행물",
+          "score": 5,
+          "reason": "AI 클라우드 경쟁력을 분석하며 고도화된 AI 인프라 운영 방안을 제시함.",
+          "keywords": [
+            "AIDC",
+            "클라우드 서비스"
+          ]
+        },
+        {
+          "title": "[제33권 제4호] OECD AI 원칙에 기반한 국가 AI 역량 성숙도 평가지수 도출 및 활용 방안",
+          "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=65684&bcIdx=30342&parentSeq=30342",
+          "site": "NIA",
+          "category": "간행물",
+          "score": 4,
+          "reason": "OECD AI 원칙 기반의 역량 평가지수를 통해 국가 및 조직의 AI 수준을 진단할 수 있음.",
+          "keywords": [
+            "AI 역량",
+            "평가 지수"
+          ]
+        }
+      ]
+    }
   }
 }

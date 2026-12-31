@@ -1,15 +1,74 @@
 [
   {
-    "title": "STI Policy Review: Dec 2026 Vol.17",
-    "link": "https://www.stepi.re.kr/site/stepiko/report/View.do?pageIndex=1&cateTypeCd=STEPI_REPORT&tgtTypeCd=ALL&searchType=&reIdx=19&cateCont=A0514&cbIdx=0&searchKey=",
-    "site": "STEPI",
+    "title": "AI·데이터 분야 규제특례에 관한 국내 입법 동향 및 시사점",
+    "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024716",
+    "site": "KISDI",
     "category": "간행물",
     "score": 4,
-    "reason": "국가 과학기술 정책 방향과 주요 기술 트렌드를 분석하는 핵심 보고서입니다.",
+    "reason": "AI 및 데이터 분야의 규제 정책 동향을 파악하여 기술 개발 방향을 설정하는 데 필수적임.",
     "keywords": [
-      "과학기술 정책",
-      "기술 트렌드",
-      "STEPI"
+      "AI 규제",
+      "데이터 정책"
+    ]
+  },
+  {
+    "title": "데이터 활용 규제환경별 사회적 편익 분석: 개인정보 보호와 AI 발전의 상충을 중심으로",
+    "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024696",
+    "site": "KISDI",
+    "category": "간행물",
+    "score": 4,
+    "reason": "개인정보 보호와 AI 발전의 균형을 분석하여 기술 구현 시 법적 가이드라인을 제시함.",
+    "keywords": [
+      "AI 발전",
+      "개인정보 보호"
+    ]
+  },
+  {
+    "title": "Bank-run 시뮬레이션으로 살펴본 AI 에이전트 시대의 정책과제",
+    "link": "https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024676",
+    "site": "KISDI",
+    "category": "간행물",
+    "score": 5,
+    "reason": "AI 에이전트 시대의 리스크를 시뮬레이션하여 국방 및 보안 시스템의 정책적 과제를 제시함.",
+    "keywords": [
+      "AI 에이전트",
+      "정책 과제"
+    ]
+  },
+  {
+    "title": "NIA가 전망한 2027년 AI·디지털 트렌드",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30346&parentSeq=30346",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 5,
+    "reason": "국가 수준의 AI 및 디지털 미래 트렌드를 전망하여 국방 AI 전략 수립의 근거를 제공함.",
+    "keywords": [
+      "AI 트렌드",
+      "디지털 전략"
+    ]
+  },
+  {
+    "title": "[디지털서비스 이슈리포트2026-12] AI 시대 클라우드 서비스 경쟁력: 에이전트 기반 AIDC 운영",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30344&parentSeq=30344",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 5,
+    "reason": "AI 클라우드 경쟁력을 분석하며 고도화된 AI 인프라 운영 방안을 제시함.",
+    "keywords": [
+      "AIDC",
+      "클라우드 서비스"
+    ]
+  },
+  {
+    "title": "[제33권 제4호] OECD AI 원칙에 기반한 국가 AI 역량 성숙도 평가지수 도출 및 활용 방안",
+    "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=65684&bcIdx=30342&parentSeq=30342",
+    "site": "NIA",
+    "category": "간행물",
+    "score": 4,
+    "reason": "OECD AI 원칙 기반의 역량 평가지수를 통해 국가 및 조직의 AI 수준을 진단할 수 있음.",
+    "keywords": [
+      "AI 역량",
+      "평가 지수"
     ]
   }
 ]
