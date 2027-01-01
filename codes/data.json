@@ -61916,5 +61916,303 @@
       ]
     },
     "briefing": "- 국방부, 2027년까지 AI와 첨단기술을 접목한 국방 역량 강화를 위해 국방 데이터를 민간에 개방하는 방안을 추진합니다.\n- 미 국가안보국 등 5개 기관이 AI 기술의 발달로 기존 암호체계가 위협받음에 따라 양자내성암호로의 전환을 긴급히 촉구했습니다.\n- NIA가 AI·디지털 기술의 급격한 변화에 맞춰 2027년까지 주목해야 할 12대 핵심 트렌드를 발표했습니다."
+  },
+  "27.01.02": {
+    "ai_pick": [
+      {
+        "title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 ＇그록 5’ 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43525",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "일론 머스크의 xAI가 압도적인 GPU 기반 학습 속도로 차세대 모델인 그록 5를 공개함",
+        "keywords": [
+          "xAI",
+          "그록 5",
+          "GPU"
+        ]
+      },
+      {
+        "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
+        "link": "https://www.aitimes.kr/news/articleView.html?idxno=43518",
+        "site": "AINEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "AWS와 엔비디아가 차세대 에이전틱 AI 구축을 위한 통합 전략을 발표하며 생태계 선점 가속화",
+        "keywords": [
+          "AWS",
+          "엔비디아",
+          "에이전틱 AI"
+        ]
+      },
+      {
+        "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 5,
+        "reason": "마이크로소프트가 GPT-6급 보안 성능을 갖춘 모델을 출시하며 추론 비용 효율성을 대폭 개선",
+        "keywords": [
+          "MS",
+          "보안 모델",
+          "GPT-6"
+        ]
+      },
+      {
+        "title": "테슬라, ＇옵티머스 3세대＇ 공개...원격 조종 없이 축구·물체 운반",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+        "site": "AITIMES",
+        "category": "민간",
+        "score": 4,
+        "reason": "테슬라가 원격 조종 없이 스스로 축구와 운반이 가능한 휴머노이드 옵티머스 3세대 공개",
+        "keywords": [
+          "테슬라",
+          "옵티머스",
+          "휴머노이드"
+        ]
+      },
+      {
+        "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+        "site": "AITIMES",
+        "category": "해외",
+        "score": 3,
+        "reason": "AI 칩 시장에서 엔비디아의 압도적 점유율과 구글 TPU의 추격 구도 확인",
+        "keywords": [
+          "엔비디아",
+          "구글",
+          "AI 칩"
+        ]
+      },
+      {
+        "title": "[신년사] 배경훈 부총리 “AI에 국가 미래 달려…국민 체감 성과 내겠다”",
+        "link": "https://www.etnews.com/20261231000165",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "배경훈 부총리가 AI를 국가 미래 핵심 동력으로 규정하고 국민 체감형 성과 창출 강조",
+        "keywords": [
+          "배경훈",
+          "AI 전략",
+          "국가 경쟁력"
+        ]
+      },
+      {
+        "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+        "link": "https://www.etnews.com/20270101000046",
+        "site": "ETNEWS",
+        "category": "기관",
+        "score": 4,
+        "reason": "노태문 삼성전자 사장이 전자정보통신산업진흥회장 취임 후 AI 전환 주도 선언",
+        "keywords": [
+          "노태문",
+          "삼성전자",
+          "AI 전환"
+        ]
+      },
+      {
+        "title": "[AI 선정 2027 핫이슈] ＇AI 반도체 2차 패권전쟁＇·＇피지컬 AI 현장 진입＇ 등",
+        "link": "https://www.etnews.com/20270101000045",
+        "site": "ETNEWS",
+        "category": "민간",
+        "score": 4,
+        "reason": "2027년 AI 산업 핵심 이슈로 AI 반도체 패권과 피지컬 AI의 현장 도입 본격화 전망",
+        "keywords": [
+          "AI 반도체",
+          "피지컬 AI",
+          "2027 트렌드"
+        ]
+      },
+      {
+        "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
+        "link": "https://www.etnews.com/20270101000036",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 5,
+        "reason": "MS AI CEO가 국가 기반시설 해킹 및 AI 통제권 상실 위험에 대한 경고 발표",
+        "keywords": [
+          "MS",
+          "기반시설 해킹",
+          "AI 보안"
+        ]
+      },
+      {
+        "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+        "link": "https://www.etnews.com/20270101000033",
+        "site": "ETNEWS",
+        "category": "해외",
+        "score": 4,
+        "reason": "미국 내 AI 기반 사이버 공격 피해 확산으로 인한 비상사태 선포 및 보안 경각심 고조",
+        "keywords": [
+          "사이버 공격",
+          "미국",
+          "보안 비상사태"
+        ]
+      }
+    ],
+    "ai_meta": {
+      "generated_at": "2027-01-02T04:14:30+09:00",
+      "trigger": "auto",
+      "model": "gemini-3.1-flash-lite",
+      "target_date": "2027-01-01",
+      "article_prompt": {
+        "prompt_version": "1e60c7e808",
+        "fewshot_count": 68,
+        "fewshot_version": "61296da37b",
+        "exclusion_rule_count": 6,
+        "recent_titles_count": 51
+      },
+      "publication_prompt": {},
+      "candidates": {
+        "articles": 82,
+        "publications": 0
+      },
+      "skipped": {
+        "excluded": 0,
+        "duplicate": 0
+      },
+      "selected": {
+        "articles": 10,
+        "publications": 0
+      }
+    },
+    "categorized": {
+      "해외": [
+        {
+          "title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 ＇그록 5’ 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43525",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "일론 머스크의 xAI가 압도적인 GPU 기반 학습 속도로 차세대 모델인 그록 5를 공개함",
+          "keywords": [
+            "xAI",
+            "그록 5",
+            "GPU"
+          ]
+        },
+        {
+          "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43518",
+          "site": "AINEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "AWS와 엔비디아가 차세대 에이전틱 AI 구축을 위한 통합 전략을 발표하며 생태계 선점 가속화",
+          "keywords": [
+            "AWS",
+            "엔비디아",
+            "에이전틱 AI"
+          ]
+        },
+        {
+          "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 5,
+          "reason": "마이크로소프트가 GPT-6급 보안 성능을 갖춘 모델을 출시하며 추론 비용 효율성을 대폭 개선",
+          "keywords": [
+            "MS",
+            "보안 모델",
+            "GPT-6"
+          ]
+        },
+        {
+          "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+          "site": "AITIMES",
+          "category": "해외",
+          "score": 3,
+          "reason": "AI 칩 시장에서 엔비디아의 압도적 점유율과 구글 TPU의 추격 구도 확인",
+          "keywords": [
+            "엔비디아",
+            "구글",
+            "AI 칩"
+          ]
+        },
+        {
+          "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
+          "link": "https://www.etnews.com/20270101000036",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 5,
+          "reason": "MS AI CEO가 국가 기반시설 해킹 및 AI 통제권 상실 위험에 대한 경고 발표",
+          "keywords": [
+            "MS",
+            "기반시설 해킹",
+            "AI 보안"
+          ]
+        },
+        {
+          "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+          "link": "https://www.etnews.com/20270101000033",
+          "site": "ETNEWS",
+          "category": "해외",
+          "score": 4,
+          "reason": "미국 내 AI 기반 사이버 공격 피해 확산으로 인한 비상사태 선포 및 보안 경각심 고조",
+          "keywords": [
+            "사이버 공격",
+            "미국",
+            "보안 비상사태"
+          ]
+        }
+      ],
+      "민간": [
+        {
+          "title": "테슬라, ＇옵티머스 3세대＇ 공개...원격 조종 없이 축구·물체 운반",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+          "site": "AITIMES",
+          "category": "민간",
+          "score": 4,
+          "reason": "테슬라가 원격 조종 없이 스스로 축구와 운반이 가능한 휴머노이드 옵티머스 3세대 공개",
+          "keywords": [
+            "테슬라",
+            "옵티머스",
+            "휴머노이드"
+          ]
+        },
+        {
+          "title": "[AI 선정 2027 핫이슈] ＇AI 반도체 2차 패권전쟁＇·＇피지컬 AI 현장 진입＇ 등",
+          "link": "https://www.etnews.com/20270101000045",
+          "site": "ETNEWS",
+          "category": "민간",
+          "score": 4,
+          "reason": "2027년 AI 산업 핵심 이슈로 AI 반도체 패권과 피지컬 AI의 현장 도입 본격화 전망",
+          "keywords": [
+            "AI 반도체",
+            "피지컬 AI",
+            "2027 트렌드"
+          ]
+        }
+      ],
+      "기관": [
+        {
+          "title": "[신년사] 배경훈 부총리 “AI에 국가 미래 달려…국민 체감 성과 내겠다”",
+          "link": "https://www.etnews.com/20261231000165",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "배경훈 부총리가 AI를 국가 미래 핵심 동력으로 규정하고 국민 체감형 성과 창출 강조",
+          "keywords": [
+            "배경훈",
+            "AI 전략",
+            "국가 경쟁력"
+          ]
+        },
+        {
+          "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+          "link": "https://www.etnews.com/20270101000046",
+          "site": "ETNEWS",
+          "category": "기관",
+          "score": 4,
+          "reason": "노태문 삼성전자 사장이 전자정보통신산업진흥회장 취임 후 AI 전환 주도 선언",
+          "keywords": [
+            "노태문",
+            "삼성전자",
+            "AI 전환"
+          ]
+        }
+      ]
+    }
   }
 }

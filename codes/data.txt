@@ -1,52 +1,38 @@
-📢27.01.01 AI 일일 동향📢
+📢27.01.02 AI 일일 동향📢
 
 📰 오늘의 기사
-[국방]
-◾ 국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화
-https://www.aitimes.kr/news/articleView.html?idxno=43511
-
 [민간]
-◾ “AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련
-https://www.aitimes.kr/news/articleView.html?idxno=43512
+◾ 테슬라, ＇옵티머스 3세대＇ 공개...원격 조종 없이 축구·물체 운반
+https://www.aitimes.com/news/articleView.html?idxno=219089
 
-◾ 네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지
-https://www.aitimes.kr/news/articleView.html?idxno=43503
-
-◾ LG전자, CES서 AI 통합 전장 솔루션 ＇LG 온스파이어＇ 공개
-https://www.etnews.com/20261231000002
+◾ [AI 선정 2027 핫이슈] ＇AI 반도체 2차 패권전쟁＇·＇피지컬 AI 현장 진입＇ 등
+https://www.etnews.com/20270101000045
 
 [기관]
-◾ 〃AI에 어디까지 맡길 것인가〃…NIA, 2027년 12대 AI·디지털 트렌드 발표
-https://www.aitimes.kr/news/articleView.html?idxno=43501
+◾ [신년사] 배경훈 부총리 “AI에 국가 미래 달려…국민 체감 성과 내겠다”
+https://www.etnews.com/20261231000165
 
-◾ 첨단 GPU 약 3천장, 산·학·연 과제 공모 개시
-https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188180&searchOpt=ALL&searchTxt=
+◾ 노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도
+https://www.etnews.com/20270101000046
 
 [해외]
-◾ 구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라
-https://www.etnews.com/20261231000094
+◾ 일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 ＇그록 5’ 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43525
 
-◾ 〃인공지능, 기존 암호체계를 위협한다〃…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구
-https://www.aitimes.kr/news/articleView.html?idxno=43513
+◾ AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개
+https://www.aitimes.kr/news/articleView.html?idxno=43518
 
-📚 간행물
-◾ AI·데이터 분야 규제특례에 관한 국내 입법 동향 및 시사점
-https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024716
+◾ MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1
+https://www.aitimes.com/news/articleView.html?idxno=219087
 
-◾ 데이터 활용 규제환경별 사회적 편익 분석: 개인정보 보호와 AI 발전의 상충을 중심으로
-https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024696
+◾ 엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격
+https://www.aitimes.com/news/articleView.html?idxno=219090
 
-◾ Bank-run 시뮬레이션으로 살펴본 AI 에이전트 시대의 정책과제
-https://www.kisdi.re.kr/report/view.do?key=m2101113024153&masterId=4333446&arrMasterId=4333446&artId=2024676
+◾ MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”
+https://www.etnews.com/20270101000036
 
-◾ NIA가 전망한 2027년 AI·디지털 트렌드
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=82618&bcIdx=30346&parentSeq=30346
-
-◾ [디지털서비스 이슈리포트2026-12] AI 시대 클라우드 서비스 경쟁력: 에이전트 기반 AIDC 운영
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99863&bcIdx=30344&parentSeq=30344
-
-◾ [제33권 제4호] OECD AI 원칙에 기반한 국가 AI 역량 성숙도 평가지수 도출 및 활용 방안
-https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=65684&bcIdx=30342&parentSeq=30342
+◾ AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포
+https://www.etnews.com/20270101000033
 
 
 🎧오디오 듣기 https://ai-trend-analysis.vercel.app/listen

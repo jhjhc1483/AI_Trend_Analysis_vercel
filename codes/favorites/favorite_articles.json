@@ -1,106 +1,132 @@
 [
   {
-    "title": "국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43511",
+    "title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 ＇그록 5’ 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43525",
     "site": "AINEWS",
-    "category": "국방",
+    "category": "해외",
+    "score": 4,
+    "reason": "일론 머스크의 xAI가 압도적인 GPU 기반 학습 속도로 차세대 모델인 그록 5를 공개함",
+    "keywords": [
+      "xAI",
+      "그록 5",
+      "GPU"
+    ]
+  },
+  {
+    "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43518",
+    "site": "AINEWS",
+    "category": "해외",
+    "score": 4,
+    "reason": "AWS와 엔비디아가 차세대 에이전틱 AI 구축을 위한 통합 전략을 발표하며 생태계 선점 가속화",
+    "keywords": [
+      "AWS",
+      "엔비디아",
+      "에이전틱 AI"
+    ]
+  },
+  {
+    "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+    "site": "AITIMES",
+    "category": "해외",
     "score": 5,
-    "reason": "국방부가 2027년까지 국방 데이터 민간 개방 및 AI 첨단기술 역량 강화를 추진함",
+    "reason": "마이크로소프트가 GPT-6급 보안 성능을 갖춘 모델을 출시하며 추론 비용 효율성을 대폭 개선",
     "keywords": [
-      "국방부",
-      "국방 AI",
-      "데이터 개방"
+      "MS",
+      "보안 모델",
+      "GPT-6"
     ]
   },
   {
-    "title": "〃AI에 어디까지 맡길 것인가〃…NIA, 2027년 12대 AI·디지털 트렌드 발표",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43501",
-    "site": "AINEWS",
-    "category": "기관",
-    "score": 4,
-    "reason": "NIA가 2027년 12대 AI·디지털 트렌드를 발표하며 정책 방향성 제시",
-    "keywords": [
-      "NIA",
-      "디지털 트렌드",
-      "AI 정책"
-    ]
-  },
-  {
-    "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
-    "site": "AINEWS",
+    "title": "테슬라, ＇옵티머스 3세대＇ 공개...원격 조종 없이 축구·물체 운반",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+    "site": "AITIMES",
     "category": "민간",
     "score": 4,
-    "reason": "카카오가 자율 에이전트 도입에 따른 새로운 AI 윤리 원칙과 승인 의무화 마련",
+    "reason": "테슬라가 원격 조종 없이 스스로 축구와 운반이 가능한 휴머노이드 옵티머스 3세대 공개",
     "keywords": [
-      "카카오",
-      "AI 에이전트",
-      "AI 윤리"
+      "테슬라",
+      "옵티머스",
+      "휴머노이드"
     ]
   },
   {
-    "title": "네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43503",
-    "site": "AINEWS",
-    "category": "민간",
+    "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+    "site": "AITIMES",
+    "category": "해외",
     "score": 3,
-    "reason": "네이버가 소상공인을 위한 매장 관리 AI 에이전트 '버드' 서비스 확장",
+    "reason": "AI 칩 시장에서 엔비디아의 압도적 점유율과 구글 TPU의 추격 구도 확인",
     "keywords": [
-      "네이버",
-      "AI 에이전트",
-      "버드"
+      "엔비디아",
+      "구글",
+      "AI 칩"
     ]
   },
   {
-    "title": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
-    "link": "https://www.etnews.com/20261231000094",
+    "title": "[신년사] 배경훈 부총리 “AI에 국가 미래 달려…국민 체감 성과 내겠다”",
+    "link": "https://www.etnews.com/20261231000165",
     "site": "ETNEWS",
-    "category": "해외",
-    "score": 5,
-    "reason": "앤트로픽 등 글로벌 AI 기업을 겨냥한 해킹 공격이 잇따르며 핵심 기술 탈취 위협 고조",
+    "category": "기관",
+    "score": 4,
+    "reason": "배경훈 부총리가 AI를 국가 미래 핵심 동력으로 규정하고 국민 체감형 성과 창출 강조",
     "keywords": [
-      "앤트로픽",
-      "AI 해킹",
-      "사이버보안"
+      "배경훈",
+      "AI 전략",
+      "국가 경쟁력"
     ]
   },
   {
-    "title": "LG전자, CES서 AI 통합 전장 솔루션 ＇LG 온스파이어＇ 공개",
-    "link": "https://www.etnews.com/20261231000002",
+    "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+    "link": "https://www.etnews.com/20270101000046",
+    "site": "ETNEWS",
+    "category": "기관",
+    "score": 4,
+    "reason": "노태문 삼성전자 사장이 전자정보통신산업진흥회장 취임 후 AI 전환 주도 선언",
+    "keywords": [
+      "노태문",
+      "삼성전자",
+      "AI 전환"
+    ]
+  },
+  {
+    "title": "[AI 선정 2027 핫이슈] ＇AI 반도체 2차 패권전쟁＇·＇피지컬 AI 현장 진입＇ 등",
+    "link": "https://www.etnews.com/20270101000045",
     "site": "ETNEWS",
     "category": "민간",
     "score": 4,
-    "reason": "LG전자가 CES 2027에서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+    "reason": "2027년 AI 산업 핵심 이슈로 AI 반도체 패권과 피지컬 AI의 현장 도입 본격화 전망",
     "keywords": [
-      "LG전자",
-      "온스파이어",
-      "전장 AI"
+      "AI 반도체",
+      "피지컬 AI",
+      "2027 트렌드"
     ]
   },
   {
-    "title": "첨단 GPU 약 3천장, 산·학·연 과제 공모 개시",
-    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=1&bbsSeqNo=94&nttSeqNo=3188180&searchOpt=ALL&searchTxt=",
-    "site": "MSIT",
-    "category": "기관",
-    "score": 4,
-    "reason": "과기정통부가 산학연 AI 연구 활성화를 위해 첨단 GPU 3천 장 공모 개시",
+    "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
+    "link": "https://www.etnews.com/20270101000036",
+    "site": "ETNEWS",
+    "category": "해외",
+    "score": 5,
+    "reason": "MS AI CEO가 국가 기반시설 해킹 및 AI 통제권 상실 위험에 대한 경고 발표",
     "keywords": [
-      "과기정통부",
-      "GPU",
-      "AI 인프라"
+      "MS",
+      "기반시설 해킹",
+      "AI 보안"
     ]
   },
   {
-    "title": "〃인공지능, 기존 암호체계를 위협한다〃…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
-    "site": "AINEWS",
+    "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+    "link": "https://www.etnews.com/20270101000033",
+    "site": "ETNEWS",
     "category": "해외",
     "score": 4,
-    "reason": "미 국가안보국 등 5개 기관이 AI의 암호체계 위협에 대응하여 양자내성암호 전환 긴급 촉구",
+    "reason": "미국 내 AI 기반 사이버 공격 피해 확산으로 인한 비상사태 선포 및 보안 경각심 고조",
     "keywords": [
-      "NSA",
-      "양자내성암호",
-      "AI 보안"
+      "사이버 공격",
+      "미국",
+      "보안 비상사태"
     ]
   }
 ]
