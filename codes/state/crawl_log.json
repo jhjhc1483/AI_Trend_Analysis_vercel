@@ -5770,8 +5770,8 @@
       "fetched": 0,
       "new": 0,
       "total": 252,
-      "attempts": 2,
-      "error": "[X] 크롤링 중 오류: HTTPError: 500 Server Error: Internal Server Error for url: http://api.scraperapi.com/?api_key=[1번 키]&url=https%3A%2F%2Fwww.iitp.kr%2Fweb%2Flay1%2Fprogram%2FS1T14C61%2Fitfind%2Flist.do%3"
+      "attempts": 3,
+      "error": "[X] 크롤링 중 오류: HTTPError: 500 Server Error: Internal Server Error for url: http://api.scraperapi.com/?api_key=[2번 키]&url=https%3A%2F%2Fwww.iitp.kr%2Fweb%2Flay1%2Fprogram%2FS1T14C61%2Fitfind%2Flist.do%3"
     },
     "STEPI.py": {
       "name": "과학기술정책연구원(STEPI)",
